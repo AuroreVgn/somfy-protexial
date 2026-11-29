@@ -694,7 +694,9 @@ class SomfyProtexial:
 
             if response.status == 200:
                 response_body = await response.text(self.api.get_encoding())
-                _LOGGER.debug("Guess response body omitted (may contain authentication data)")
+                _LOGGER.debug(
+                    "Guess response body omitted (may contain authentication data)"
+                )
                 return response_body
             elif response.status == 302:
                 raise SomfyException("Unavailable, please retry later")
@@ -1043,7 +1045,7 @@ class SomfyProtexial:
 
     async def __close_cover(self):
         form = self.api.get_close_cover_payload()
-        response = await self.__do_call("post", Page.PILOTAGE, data=form)
+        await self.__do_call("post", Page.PILOTAGE, data=form)
         _LOGGER.debug("Cover command response received")
 
     async def stop_cover(self):
