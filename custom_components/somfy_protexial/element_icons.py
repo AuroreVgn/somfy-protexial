@@ -99,7 +99,9 @@ def element_icon_family(element: dict) -> str | None:
         label,
         (
             "tc multi",
+            "tcmulti",
             "tc 4",
+            "tc4",
             "tc 2",
             "tc2",
             "multi-fb",
