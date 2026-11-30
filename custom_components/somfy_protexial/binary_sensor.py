@@ -32,6 +32,8 @@ ELEMENTS_MAPPING = {
     "d. fum": ["battery", "comm", "house", "pause"],
     "tc multi": ["house", "pause"],
     "tc 4": ["house", "pause"],
+    "tc 2": ["house", "pause"],
+    "tc2": ["house", "pause"],
     "sir int": ["battery", "comm", "house", "tamper", "pause"],
     "sir ext": ["battery", "comm", "house", "tamper", "pause"],
     "tr tél": ["battery", "comm", "house", "tamper", "pause"],
