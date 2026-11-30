@@ -31,7 +31,9 @@ ELEMENTS_MAPPING = {
     # robust alias for mojibake/variants
     "d. fum": ["battery", "comm", "house", "pause"],
     "tc multi": ["house", "pause"],
+    "tcmulti": ["house", "pause"],
     "tc 4": ["house", "pause"],
+    "tc4": ["house", "pause"],
     "tc 2": ["house", "pause"],
     "tc2": ["house", "pause"],
     "sir int": ["battery", "comm", "house", "tamper", "pause"],
