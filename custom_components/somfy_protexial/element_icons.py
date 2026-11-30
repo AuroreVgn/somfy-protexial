@@ -100,9 +100,7 @@ def element_icon_family(element: dict) -> str | None:
         (
             "tc multi",
             "tcmulti",
-            "tcmulti",
             "tc 4",
-            "tc4",
             "tc4",
             "tc 2",
             "tc2",
