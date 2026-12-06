@@ -39,6 +39,7 @@ from .const import (
     CONF_NIGHT_ZONES,
     DOMAIN,
     Zone,
+    CONF_SW_VERSION,
 )
 from .protexial import SomfyProtexial
 from .somfy_exception import SomfyAuthError, SomfyException
