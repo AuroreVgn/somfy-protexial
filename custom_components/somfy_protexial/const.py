@@ -8,6 +8,7 @@ from homeassistant.const import EntityCategory
 
 DOMAIN = "somfy_protexial"
 
+CONF_SW_VERSION = "sw_version"
 CONF_API_TYPE = "api_type"
 CONF_CODE = "code"
 CONF_CODES = "codes"
