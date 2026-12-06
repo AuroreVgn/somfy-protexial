@@ -202,7 +202,9 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         manufacturer="Somfy",
         name="Somfy Protexial",
         model="Protexial",
-        sw_version=entry.data.get(CONF_SW_VERSION,),
+        sw_version=entry.data.get(
+            CONF_SW_VERSION,
+        ),
     )
 
     device_info = DeviceInfo(
