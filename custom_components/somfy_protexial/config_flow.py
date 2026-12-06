@@ -37,9 +37,9 @@ from .const import (
     CONF_INSTALLER_PASSWORD,
     CONF_INSTALLER_USERNAME,
     CONF_NIGHT_ZONES,
+    CONF_SW_VERSION,
     DOMAIN,
     Zone,
-    CONF_SW_VERSION,
 )
 from .protexial import SomfyProtexial
 from .somfy_exception import SomfyAuthError, SomfyException
