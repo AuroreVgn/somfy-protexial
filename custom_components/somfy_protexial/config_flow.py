@@ -5,7 +5,6 @@ from urllib.parse import urlparse
 
 from homeassistant import config_entries
 from homeassistant.const import (
-    ATTR_SW_VERSION,
     CONF_PASSWORD,
     CONF_SCAN_INTERVAL,
     CONF_URL,
@@ -226,7 +225,7 @@ class ProtexialConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                         CONF_ARM_CODE: arm_code,
                         CONF_ARM_CODE_REQUIRED: user_input[CONF_ARM_CODE_REQUIRED],
                         CONF_SCAN_INTERVAL: user_input[CONF_SCAN_INTERVAL],
-                        ATTR_SW_VERSION: self.version,
+                        CONF_SW_VERSION: self.version,
                     },
                 )
 
@@ -384,7 +383,7 @@ class ProtexialOptionsFlowHandler(config_entries.OptionsFlow):
                     CONF_SCAN_INTERVAL: self._config_entry.data.get(
                         CONF_SCAN_INTERVAL, 60
                     ),
-                    ATTR_SW_VERSION: self._config_entry.data[ATTR_SW_VERSION],
+                    CONF_SW_VERSION: self._config_entry.data[CONF_SW_VERSION],
                 }
                 self.hass.config_entries.async_update_entry(
                     self._config_entry, data=newData, options=self._config_entry.options
