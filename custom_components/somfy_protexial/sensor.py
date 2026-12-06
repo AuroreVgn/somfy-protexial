@@ -145,7 +145,10 @@ class ProtexialSensor(CoordinatorEntity, SensorEntity):
                 normalized = str(value).strip().lower()
                 if normalized.startswith("k"):
                     normalized = normalized[1:]
-                self._native_value = int(normalized)
+                if normalized == "missing":
+                    self._native_value = "missing"
+                else:
+                    self._native_value = int(normalized)
             except (ValueError, TypeError):
                 _LOGGER.warning(
                     "Unexpected GSM signal value '%s' for sensor '%s'",
