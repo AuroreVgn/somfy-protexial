@@ -36,7 +36,8 @@
           "night_zones": "Inserisci zona/e notte",
           "home_zones": "Inserisci zona/e casa",
           "arm_code": "Codice di inserimento opzionale di 4 cifre",
-          "scan_interval": "Intervallo di aggiornamento in secondi — 0 disabilita l'aggiornamento automatico",
+          "scan_interval": "Intervallo di aggiornamento con allarme inserito, in secondi — 0 disabilita l'aggiornamento automatico",
+          "idle_scan_interval": "Intervallo di aggiornamento con allarme disinserito, in secondi — 0 disabilita l'aggiornamento automatico",
           "installer_username": "Nome utente installatore (opzionale)",
           "installer_password": "Password installatore (opzionale)",
           "arm_code_required": "Richiedi il codice per l’inserimento (il disinserimento resta protetto)"
@@ -219,7 +220,10 @@
     },
     "number": {
       "refresh_interval": {
-        "name": "Intervallo di aggiornamento"
+        "name": "Intervallo di aggiornamento (inserito)"
+      },
+      "refresh_interval_idle": {
+        "name": "Intervallo di aggiornamento (disinserito)"
       },
       "entry_delay": {
         "name": "Ritardo di ingresso"

@@ -193,7 +193,14 @@ Les modes d'armement utilisent les zones définies dans la centrale :
 
 **Code d'armement :** si un code est configuré, il reste requis pour le désarmement. L'option **Code requis pour l'armement** détermine s'il doit également être demandé lors de l'armement.
 
-**Intervalle de rafraîchissement :** configurable de `0` à 86 400 secondes, avec 60 secondes par défaut. La valeur `0` désactive l'actualisation automatique ; le bouton **Actualiser les données** permet alors de lancer une synchronisation manuelle.
+**Intervalles de rafraîchissement :** deux intervalles configurables de `0` à 86 400 secondes :
+- **alarme activée** (au moins une zone armée) : 60 secondes par défaut ;
+- **alarme désactivée** : 86 400 secondes (24 h) par défaut, pour préserver les piles de la centrale.
+
+L'intégration bascule automatiquement de l'un à l'autre après chaque actualisation. La valeur `0` désactive l'actualisation automatique ; le bouton **Actualiser les données** permet alors de lancer une synchronisation manuelle. Les deux valeurs sont aussi exposées sous forme d'entités `number`.
+
+> [!NOTE]
+> Un armement/désarmement depuis Home Assistant est pris en compte immédiatement. En revanche, un armement réalisé hors de Home Assistant (clavier, télécommande, application Somfy) alors que l'alarme est désactivée ne sera détecté qu'à la prochaine actualisation (au plus tard après l'intervalle « alarme désactivée ») ou via le bouton **Actualiser les données**.
 
 > [!WARNING]
 > Un intervalle très court sollicite fortement l'ancienne interface web de la centrale. Il n'est pas recommandé de descendre inutilement sous la valeur par défaut.

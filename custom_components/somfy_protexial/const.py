@@ -19,12 +19,17 @@ CONF_NIGHT_ZONES = "night_zones"
 CONF_HOME_ZONES = "home_zones"
 CONF_INSTALLER_USERNAME = "installer_username"
 CONF_INSTALLER_PASSWORD = "installer_password"
+CONF_IDLE_SCAN_INTERVAL = "idle_scan_interval"
+
+DEFAULT_SCAN_INTERVAL = 60
+DEFAULT_IDLE_SCAN_INTERVAL = 86400
+MAX_SCAN_INTERVAL = 86400
 
 API = "api"
 COORDINATOR = "coordinator"
 DEVICE_INFO = "device_info"
 REFRESH_ELEMENTS = "refresh_elements"
-REFRESH_INTERVAL_STORE = "refresh_interval_store"
+POLLING = "polling"
 
 CHALLENGE_REGEX = r"\b[A-F][1-5]\b"
 

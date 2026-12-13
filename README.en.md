@@ -186,9 +186,9 @@ Icons match those used by the corresponding binary sensors.
 | Compatible elements only | **Yes** |
 
 #### 🔄 Dynamic refresh interval (version 2.1):
-The integration's refresh interval is also available as a `number` entity. Its value can be changed directly from the interface or by an automation to dynamically adapt how often the control panel is queried in order to [reduce its battery consumption](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
+The integration's refresh intervals (armed and disarmed) are also available as `number` entities. Its value can be changed directly from the interface or by an automation to dynamically adapt how often the control panel is queried in order to [reduce its battery consumption](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
-The selected value is preserved after reloading the integration or restarting Home Assistant.
+The selected values are preserved after reloading the integration or restarting Home Assistant.
 
 
 #### ⚙️ Control panel general settings (version 2.1):
@@ -285,9 +285,16 @@ The available arming modes are based on the zones configured in your Somfy alarm
 
 **Arm/Disarm Code:** If you specify a code, it always remains required for disarming. The **Require code for arming** option lets you choose whether it must also be entered when arming.
 
-**Refresh interval:** From 0 second* to 24 hours (86,400 seconds). The default is 60 seconds (using a shorter interval is not recommended, as the alarm web interface tends to become unstable).
+**Refresh intervals:** two intervals, each from 0 second* to 24 hours (86,400 seconds):
+- **armed** (at least one zone armed): default 60 seconds (using a shorter interval is not recommended, as the alarm web interface tends to become unstable);
+- **disarmed**: default 86,400 seconds (24 h), to save the control panel batteries.
+
+The integration switches automatically between them after each refresh.
 *Setting `0` disables automatic refresh. The **Refresh data** button can then be used to force a manual synchronization at any time.
-This value can then be changed dynamically using a `number` entity.
+Both values can then be changed dynamically using `number` entities.
+
+> [!NOTE]
+> Arming/disarming from Home Assistant is picked up immediately. Arming from outside Home Assistant (keypad, remote, Somfy app) while disarmed is only detected at the next refresh (at most after the disarmed interval) or with the **Refresh data** button.
 
 **Installer account (optional):** enter the Installer username (default: `i`) and password only if you want to use the `(PAUSE)` switches to pause or reactivate individual elements. Normal alarm control continues to use the **User** account. The Installer account is also required for date/time read and synchronization and for the general control panel settings described above.
 <a name="toc-section-5"></a>
