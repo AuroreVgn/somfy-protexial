@@ -1,0 +1,14 @@
+# Local Home Assistant for development: `scripts/develop` or `docker compose up`
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:${HA_VERSION:-2026.12.2}
+    container_name: ha-somfy-dev
+    ports:
+      - "8123:8123"
+      - "5678:5678" # debugpy
+    volumes:
+      - ./config:/config
+      - ./custom_components/somfy_protexial:/config/custom_components/somfy_protexial
+    environment:
+      - TZ=Europe/Paris
+    restart: "no"

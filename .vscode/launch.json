@@ -16,6 +16,21 @@
           "remoteRoot": "."
         }
       ],
+    },
+    {
+      "name": "debugpy: Attach Docker",
+      "type": "debugpy",
+      "request": "attach",
+      "connect": {
+        "port": 5678,
+        "host": "localhost",
+      },
+      "pathMappings": [
+        {
+          "localRoot": "${workspaceFolder}/custom_components/somfy_protexial",
+          "remoteRoot": "/config/custom_components/somfy_protexial"
+        }
+      ],
     }
   ]
 }
