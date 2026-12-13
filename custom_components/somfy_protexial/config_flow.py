@@ -229,8 +229,12 @@ class ProtexialConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                         CONF_HOME_ZONES: home_zones,
                         CONF_ARM_CODE: arm_code,
                         CONF_ARM_CODE_REQUIRED: user_input[CONF_ARM_CODE_REQUIRED],
-                        CONF_SCAN_INTERVAL: user_input[CONF_SCAN_INTERVAL],
-                        CONF_IDLE_SCAN_INTERVAL: user_input[CONF_IDLE_SCAN_INTERVAL],
+                        CONF_SCAN_INTERVAL: user_input.get(
+                            CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL
+                        ),
+                        CONF_IDLE_SCAN_INTERVAL: user_input.get(
+                            CONF_IDLE_SCAN_INTERVAL, DEFAULT_IDLE_SCAN_INTERVAL
+                        ),
                         CONF_SW_VERSION: self.version,
                     },
                 )
@@ -268,7 +272,10 @@ class ProtexialConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                     vol.Optional(CONF_INSTALLER_PASSWORD): TextSelector(
                         TextSelectorConfig(type=TextSelectorType.PASSWORD)
                     ),
-                    vol.Required(
+                    # Optional (with default) rather than Required: the HA
+                    # frontend reserves an empty hint line under required
+                    # number inputs, which adds extra spacing in the form.
+                    vol.Optional(
                         CONF_SCAN_INTERVAL, default=DEFAULT_SCAN_INTERVAL
                     ): NumberSelector(
                         NumberSelectorConfig(
@@ -278,7 +285,7 @@ class ProtexialConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                             step=1,
                         )
                     ),
-                    vol.Required(
+                    vol.Optional(
                         CONF_IDLE_SCAN_INTERVAL, default=DEFAULT_IDLE_SCAN_INTERVAL
                     ): NumberSelector(
                         NumberSelectorConfig(
