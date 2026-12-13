@@ -54,11 +54,11 @@ Or use the `pre-commit` settings implemented in this repository
 
 This custom component is based on [integration_blueprint template](https://github.com/custom-components/integration_blueprint).
 
-It comes with development environment in a container, easy to launch
-if you use Visual Studio Code. With this container you will have a stand alone
-Home Assistant instance running and already configured with the included
-[`.devcontainer/configuration.yaml`](./.devcontainer/configuration.yaml)
-file.
+It comes with a Docker based development environment: `scripts/develop`
+(`docker compose up`) starts a stand alone Home Assistant instance with the
+integration loaded, configured with the included
+[`config/configuration.yaml`](./config/configuration.yaml) file.
+See [DEVELOPMENT.md](./DEVELOPMENT.md) for details.
 
 You can use the `pre-commit` settings implemented in this repository to have
 linting tool checking your contributions (see deicated section below).
