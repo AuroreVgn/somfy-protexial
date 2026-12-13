@@ -220,10 +220,10 @@
     },
     "number": {
       "refresh_interval": {
-        "name": "Aktualisierungsintervall (scharf)"
+        "name": "Intervall scharf"
       },
       "refresh_interval_idle": {
-        "name": "Aktualisierungsintervall (unscharf)"
+        "name": "Intervall unscharf"
       },
       "entry_delay": {
         "name": "Eingangsverzögerung"

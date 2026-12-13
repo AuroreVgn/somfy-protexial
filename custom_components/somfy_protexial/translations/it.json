@@ -220,10 +220,10 @@
     },
     "number": {
       "refresh_interval": {
-        "name": "Intervallo di aggiornamento (inserito)"
+        "name": "Intervallo allarme inserito"
       },
       "refresh_interval_idle": {
-        "name": "Intervallo di aggiornamento (disinserito)"
+        "name": "Intervallo allarme disinserito"
       },
       "entry_delay": {
         "name": "Ritardo di ingresso"

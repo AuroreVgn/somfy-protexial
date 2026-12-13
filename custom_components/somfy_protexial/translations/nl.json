@@ -220,10 +220,10 @@
     },
     "number": {
       "refresh_interval": {
-        "name": "Vernieuwingsinterval (ingeschakeld)"
+        "name": "Interval alarm ingeschakeld"
       },
       "refresh_interval_idle": {
-        "name": "Vernieuwingsinterval (uitgeschakeld)"
+        "name": "Interval alarm uitgeschakeld"
       },
       "entry_delay": {
         "name": "Inloopvertraging"

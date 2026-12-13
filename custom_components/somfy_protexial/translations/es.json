@@ -220,10 +220,10 @@
     },
     "number": {
       "refresh_interval": {
-        "name": "Intervalo de actualización (alarma activada)"
+        "name": "Intervalo alarma activada"
       },
       "refresh_interval_idle": {
-        "name": "Intervalo de actualización (alarma desactivada)"
+        "name": "Intervalo alarma desactivada"
       },
       "entry_delay": {
         "name": "Temporización de entrada"
