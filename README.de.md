@@ -110,14 +110,14 @@ Die Sprache der Weboberfläche der Alarmzentrale ist unabhängig von der in Home
 | `cover.rollladen` | Öffnen, Schließen und Stoppen. Keine Positionssteuerung. | Nein |
 | `light.lichter` | Ein/Aus (der Status wird von der Integration verwaltet. Es kann nicht erkannt werden, ob das Licht über eine Fernbedienung, einen Schalter oder eine andere Integration geschaltet wurde.) | Nein |
 | `binary_sensor.batterie` | Zusammengefasster Batteriestatus | Nein |
-| `binary_sensor.bewegung` | Status der Alarmzentrale | Nein |
-| `binary_sensor.turen_oder_fenster` | Status der Funkverbindung | Nein |
-| `binary_sensor.sabotageschutz` | Status der GSM-Verbindung | Nein |
-| `binary_sensor.kommunikation_zentrale_sensoren` | Status der Bewegungserkennung | Nein |
-| `binary_sensor.gsm_kommunikation` | Status von Türen und Fenstern | Nein |
+| `binary_sensor.sabotageschutz` | Status der Alarmzentrale | Nein |
+| `binary_sensor.kommunikation_zentrale_sensoren` | Status der Funkverbindung | Nein |
+| `binary_sensor.gsm_kommunikation` | Status der GSM-Verbindung | Nein |
+| `binary_sensor.bewegung` | Status der Bewegungserkennung | Nein |
+| `binary_sensor.turen_oder_fenster` | Status von Türen und Fenstern | Nein |
 | `binary_sensor.kamera` | Status der Kameraverbindung |  Nein |
-| `sensor.gsm_anbieter` | GSM-Signalstärke (/5) | Nein |
-| `sensor.gsm_signal_5` | GSM-Netzbetreiber | Nein |
+| `sensor.gsm_signal_5` | GSM-Signalstärke (/5) | Nein |
+| `sensor.gsm_anbieter` | GSM-Netzbetreiber | Nein |
 | `sensor.letzte_synchronisierung` | Letzte Synchronisierung mit der Alarmanlage (der letzte Wert wird nach einem Neustart wiederhergestellt) | Nein |
 | `sensor.datum_und_uhrzeit_der_zentrale` | Zuletzt direkt aus der Zentrale gelesene Datums- und Uhrzeitangabe (letzter Wert wird nach einem Neustart wiederhergestellt) | Nein |
 | `sensor.ereignisprotokoll` | Die 10 neuesten Ereignisse aus dem Protokoll der Zentrale. Der Zustand entspricht dem letzten Ereignis und das Attribut `events` enthält die detaillierte Liste | Nein |
@@ -152,10 +152,10 @@ Die Attribute sind im Menü **„Details“** sichtbar.
 
 | Entität | Beschreibung | Installateurcode erforderlich |
 | ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
-| `button.daten_aktualisieren` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
-| `button.batteriefehler_zurucksetzen` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
-| `button.alarmfehler_zurucksetzen` | Batteriestörungen zurücksetzen | Nein |
-| `button.funkverbindungsfehler_zurucksetzen` | Aktualisierung der Daten | Nein |
+| `button.alarmfehler_zurucksetzen` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
+| `button.funkverbindungsfehler_zurucksetzen` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
+| `button.batteriefehler_zurucksetzen` | Batteriestörungen zurücksetzen | Nein |
+| `button.daten_aktualisieren` | Aktualisierung der Daten | Nein |
 | `button.datum_und_uhrzeit_der_zentrale_lesen` | Liest Datum und Uhrzeit, die aktuell in der Zentrale gespeichert sind | Ja |
 | `button.datum_und_uhrzeit_der_zentrale_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | Ja |
 | `button.anlern_speicher_offnen` * | **Speicher öffnen** — Versetzt die Zentrale für 2 Minuten in den Pausenmodus, etwa zum Batteriewechsel; ermöglicht auch das Anlernen neuer Geräte. | Ja |
