@@ -156,7 +156,7 @@ Os atributos podem ser consultados no menu **"Detalhes"**.
 | `button.reinitialiser_defaut_alarme` | Repor falhas de alarme (movimento, abertura e sabotagem) | Não |
 | `button.reinitialiser_defaut_liaison_radio` | Repor falhas de comunicação por rádio entre a central e os sensores | Não |
 | `button.reinitialiser_defaut_piles` | Repor falhas das baterias | Não |
-| `button.refresh` | | Não |
+| `button.refresh` | Atualiza os dados da central | Não |
 | `button.ler_data_e_hora_da_central` | Lê a data e a hora atualmente guardadas na central | Não |
 | `button.sincronizar_data_e_hora` | Sincroniza a data e a hora da central com a data e hora locais do Home Assistant | Não |
 | `button.memory_open` * | **Abertura da memória** — Coloca a central em pausa durante 2 minutos para manutenção, como a substituição das pilhas; também permite emparelhar novos dispositivos. | Sim |
