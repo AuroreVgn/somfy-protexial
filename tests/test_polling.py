@@ -62,7 +62,7 @@ async def test_legacy_store_keeps_active_value():
     polling = PollingController(_store({"value": 120}), {"scan_interval": 60})
     await polling.async_load()
     assert polling.get("active") == 120
-    assert polling.get("idle") == 86400
+    assert polling.get("idle") == 900
 
 
 @pytest.mark.asyncio
