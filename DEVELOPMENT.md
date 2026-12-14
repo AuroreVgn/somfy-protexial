@@ -1,28 +1,60 @@
-# Comment développer cette intégration
+# Developing this integration
 
-## Pré-requis
-- Docker Desktop (démarré)
-- Visual Studio Code (optionnel, pour le debug)
+[Version française](./DEVELOPMENT.fr.md)
 
-## Préparer l'environnement
-1. Fork le repository [`somfy-protexial`](https://github.com/the8tre/somfy-protexial)
-2. Clone le repository en local
+## Prerequisites
+- Docker Desktop (running)
+- Visual Studio Code (optional, for debugging)
 
-## Lancer Home Assistant
+## Prepare the environment
+1. Fork the [`somfy-protexial` repository](https://github.com/the8tre/somfy-protexial).
+2. Clone your fork locally.
+
+## Start Home Assistant
+
 ```bash
-scripts/develop          # équivalent à : docker compose up
+scripts/develop          # equivalent to: docker compose up
 ```
-Ou depuis VS Code : **Tasks: Run Task** → **Run Home Assistant on port 8123**.
 
-- Utilise l'image officielle `ghcr.io/home-assistant/home-assistant` (version par défaut dans `docker-compose.yml`, modifiable : `HA_VERSION=2026.12.2 scripts/develop`).
-- `config/` est monté comme configuration HA et `custom_components/somfy_protexial` directement dans le container : après une modification du code, `docker compose restart` suffit.
-- Ouvrir http://localhost:8123, créer le compte, puis ajouter **Somfy Protexial** dans Paramètres → Appareils et services.
-- Logs : `docker compose logs -f`.
-- Arrêt : Ctrl-C ou `docker compose down` (la déconnexion de la centrale est effectuée à l'arrêt de HA).
+Or from VS Code: **Tasks: Run Task** → **Run Home Assistant on port 8123**.
+
+### Choose the Home Assistant version
+
+The default version is defined in `docker-compose.yml` (currently `2026.12.2`). You can override it with the `HA_VERSION` environment variable:
+
+```bash
+# Default stable version defined in docker-compose.yml
+scripts/develop
+
+# Latest Home Assistant development build (Core dev branch)
+HA_VERSION=dev scripts/develop
+
+# Latest beta build
+HA_VERSION=beta scripts/develop
+
+# A specific stable version
+HA_VERSION=2026.12.2 scripts/develop
+```
+
+The `dev` and `beta` tags are moving targets: the image they refer to can change over time. The `dev` image follows Home Assistant Core development and may contain breaking changes or regressions. Use a specific version when you need reproducible tests.
+
+### Environment details
+- Uses the official `ghcr.io/home-assistant/home-assistant` image.
+- `config/` is mounted as the Home Assistant configuration directory, and `custom_components/somfy_protexial` is mounted directly into the container. After changing integration code, `docker compose restart` is sufficient.
+- Open http://localhost:8123, create the account, then add **Somfy Protexial** from Settings → Devices & services.
+- Logs: `docker compose logs -f`.
+- Stop with Ctrl-C or `docker compose down`.
 
 > [!WARNING]
-> Une instance locale branchée sur votre vraie centrale l'interroge en plus de votre Home Assistant habituel (consommation des piles, sessions concurrentes). Arrêtez l'une des deux instances pendant vos essais.
+> If the local instance is connected to your real alarm, it will poll the alarm in addition to your usual Home Assistant instance. This can increase battery usage and cause concurrent sessions. Stop one instance while testing.
 
-## Debugger l'intégration
-1. Home Assistant doit être en train de tourner (`scripts/develop`)
-2. Dans VS Code, exécuter le profil de lancement **debugpy: Attach Docker** (port 5678)
+## Debug the integration
+
+1. Make sure Home Assistant is running with `scripts/develop`.
+2. In VS Code, select **Run and Debug** and start the **debugpy: Attach Docker** configuration (port 5678).
+
+> [!NOTE]
+> The debugpy server is enabled in the supplied Home Assistant configuration and the VS Code attach profile is provided. However, the actual connection from VS Code has not yet been tested. Successful debugger attachment therefore remains to be verified.
+
+You can set breakpoints in the integration files under `custom_components/somfy_protexial`.
+
