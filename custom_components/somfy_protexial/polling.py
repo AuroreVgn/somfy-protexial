@@ -2,7 +2,7 @@
 
 Two intervals are maintained:
 - ``active``: used while at least one zone is armed (default 60s).
-- ``idle``: used while the alarm is fully disarmed (default 24h), to limit
+- ``idle``: used while the alarm is fully disarmed (default 15 min), to limit
   the number of requests sent to the control panel and save its batteries.
 
 The coordinator interval is switched after every status refresh depending on
