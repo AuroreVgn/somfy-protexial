@@ -285,9 +285,15 @@ Le diverse modalità di inserimento utilizzano le zone configurate nella central
 
 **Codice di inserimento/disinserimento:** se specifichi un codice, resta sempre obbligatorio per il disinserimento. L’opzione **Richiedi il codice per l’inserimento** permette di scegliere se deve essere richiesto anche durante l’inserimento.
 
-**Intervallo di aggiornamento:** da 0 secondi* a 24 ore (86.400 secondi). Il valore predefinito è 60 secondi (non è consigliabile impostare un intervallo inferiore, poiché l'interfaccia web dell'allarme tende a diventare instabile).
-*Il valore `0` disabilita l'aggiornamento automatico. Il pulsante **Aggiorna dati** consente di forzare una sincronizzazione manuale in qualsiasi momento.
-Questo valore può essere modificato dinamicamente in seguito tramite un'entità `number`.
+**Intervalli di aggiornamento:** due intervalli, ciascuno da 0 secondi* a 24 ore (86.400 secondi):
+- **allarme inserito** (almeno una zona inserita): predefinito 60 secondi (un intervallo più breve non è consigliato, perché l'interfaccia web della centrale potrebbe diventare instabile);
+- **allarme disinserito**: predefinito 900 secondi (15 min), per ridurre il consumo delle batterie della centrale.
+
+L'integrazione passa automaticamente da un intervallo all'altro dopo ogni aggiornamento.
+*Il valore `0` disabilita l'aggiornamento automatico. Il pulsante **Aggiorna dati** consente di forzare una sincronizzazione manuale in qualsiasi momento. Entrambi i valori possono essere modificati dinamicamente tramite due entità `number`.
+
+> [!NOTE]
+> L'inserimento e il disinserimento tramite Home Assistant vengono rilevati immediatamente. Se l'allarme viene inserito al di fuori di Home Assistant (tastiera, telecomando o app Somfy) mentre è disinserito, la modifica viene rilevata solo al successivo aggiornamento (al massimo dopo l'intervallo previsto per l'allarme disinserito) oppure premendo il pulsante **Aggiorna dati**.
 
 **Account Installatore (opzionale):** inserire il nome utente (predefinito `i`) e la password Installatore solo se si desidera utilizzare gli switch `(PAUSA)` per mettere in pausa o riattivare singoli elementi. Il normale controllo dell'allarme continua a utilizzare l'account **Utente**. L’account Installatore è necessario anche per leggere e sincronizzare data/ora e per le impostazioni generali della centrale descritte sopra.
 <a name="toc-section-5"></a>
