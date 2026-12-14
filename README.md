@@ -51,8 +51,8 @@ Cette intégration permet d'utiliser une centrale d'alarme **Somfy Protexial, Pr
 
 Le projet vise notamment à prolonger la durée de vie de ces centrales et à anticiper :
 
-- 📵 [l'arrêt de la 2G](https://github.com/AuroreVgn/somfy-protexial/wiki/Arr%C3%AAt-de-la-2G-et-des-serveurs-alarmsomfy.eu-%E2%80%90-%C3%A9tude-d'impact-et-solution), en permettant de remplacer une partie des alertes GSM par des notifications Home Assistant, y compris des alertes critiques
-- ☁️ l'évolution ou l'arrêt des services distants historiques Somfy, l'intégration communiquant directement avec la centrale sur le réseau local
+- 📵 **l'arrêt de la 2G**, en permettant de remplacer une partie des alertes GSM par des notifications Home Assistant, y compris des alertes critiques
+- ☁️ **l'évolution ou l'arrêt des services distants historiques Somfy**, l'intégration communiquant directement avec la centrale sur le réseau local
 
 > [!TIP]
 > 📚 La documentation détaillée, les guides, automatisations et solutions de dépannage sont regroupés dans le **[Wiki du projet](https://github.com/AuroreVgn/somfy-protexial/wiki)**.
