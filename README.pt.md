@@ -111,16 +111,16 @@ O idioma da interface web da central é independente do idioma utilizado no Home
 | `alarm_control_panel.alarme` | Suporta os modos `armed_away`, `armed_home` e `armed_night` | Não |
 | `cover.estores` | Abrir, fechar e parar. O controlo de posição não é suportado. | Não |
 | `light.luzes` | Ligar/desligar (o estado é mantido pela integração. Não é possível saber se as luzes foram ligadas ou desligadas através de um comando, interruptor ou outra integração). | Não |
-| `binary_sensor.bateria` | Estado agregado das baterias | Não |
-| `binary_sensor.central` | Estado da central | Não |
-| `binary_sensor.comunicacao_radio` | Estado da comunicação por rádio | Não |
-| `binary_sensor.comunicacao_gsm` | Estado da comunicação GSM | Não |
-| `binary_sensor.movimento_detetado` | Estado da deteção de movimento | Não |
-| `binary_sensor.porta_ou_janela` | Estado de portas e janelas | Não |
-| `binary_sensor.camera` | Estado da ligação da câmara | Não |
-| `sensor.sinal_gsm_5` | Intensidade do sinal GSM (/5) | Não |
-| `sensor.operador_gsm` | Operador GSM | Não |
-| `sensor.ultima_sincronizacao_alarme` | Última sincronização com o alarme (o último valor é restaurado após um reinício) | Não |
+| `binary_sensor.pilha` | Estado agregado das baterias | Não |
+| `binary_sensor.movimento` | Estado da central | Não |
+| `binary_sensor.portas_ou_janelas` | Estado da comunicação por rádio | Não |
+| `binary_sensor.autoprotecao` | Estado da comunicação GSM | Não |
+| `binary_sensor.comunicacao_central_sensores` | Estado da deteção de movimento | Não |
+| `binary_sensor.comunicacao_gsm` | Estado de portas e janelas | Não |
+| `binary_sensor.camara` | Estado da ligação da câmara | Não |
+| `sensor.operador_gsm` | Intensidade do sinal GSM (/5) | Não |
+| `sensor.sinal_gsm_5` | Operador GSM | Não |
+| `sensor.ultima_sincronizacao` | Última sincronização com o alarme (o último valor é restaurado após um reinício) | Não |
 | `sensor.data_e_hora_da_central` | Última data e hora lidas diretamente da central (o último valor é restaurado após um reinício) | Não |
 | `sensor.registo_de_eventos` | Os 10 eventos mais recentes do registo da central. O estado corresponde ao último evento e o atributo `events` contém a lista detalhada | Não |
 
@@ -154,14 +154,14 @@ Os atributos podem ser consultados no menu **"Detalhes"**.
 
 | Entidade | Descrição | Código de instalador necessário |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `button.repor_falhas_alarme` | Repor falhas de alarme (movimento, abertura e sabotagem) | Não |
-| `button.repor_falhas_ligacao_radio` | Repor falhas de comunicação por rádio entre a central e os sensores | Não |
-| `button.repor_falhas_bateria` | Repor falhas das baterias | Não |
-| `button.refresh` | Atualiza os dados da central | Não |
-| `button.ler_data_e_hora_da_central` | Lê a data e a hora atualmente guardadas na central | Sim |
-| `button.sincronizar_data_e_hora` | Sincroniza a data e a hora da central com a data e hora locais do Home Assistant | Sim |
-| `button.memory_open` * | **Abertura da memória** — Coloca a central em pausa durante 2 minutos para manutenção, como a substituição das pilhas; também permite emparelhar novos dispositivos. | Sim |
-| `button.memory_close` * | **Fecho da memória** — Termina o modo de memória/pausa da central. | Sim |
+| `button.atualizar_dados` | Repor falhas de alarme (movimento, abertura e sabotagem) | Não |
+| `button.repor_erro_das_pilhas` | Repor falhas de comunicação por rádio entre a central e os sensores | Não |
+| `button.repor_erro_do_alarme` | Repor falhas das baterias | Não |
+| `button.repor_erro_da_ligacao_de_radio` | Atualiza os dados da central | Não |
+| `button.ler_a_data_e_a_hora_da_central` | Lê a data e a hora atualmente guardadas na central | Sim |
+| `button.sincronizar_a_data_e_a_hora_da_central` | Sincroniza a data e a hora da central com a data e hora locais do Home Assistant | Sim |
+| `button.abrir_memoria_de_emparelhamento` * | **Abertura da memória** — Coloca a central em pausa durante 2 minutos para manutenção, como a substituição das pilhas; também permite emparelhar novos dispositivos. | Sim |
+| `button.fechar_memoria_de_emparelhamento` * | **Fecho da memória** — Termina o modo de memória/pausa da central. | Sim |
 
 
 
@@ -198,10 +198,10 @@ Se as credenciais de **Instalador** estiverem configuradas, a integração tamb�
 
 | Entidade | Descrição | Parâmetro Somfy | Código de instalador necessário |
 | ------ | ----------- | --------------- | :---: |
-| `number.temporizacao_de_entrada` | Temporização de entrada, de 1 a 60 segundos | `tempoentree` | Sim |
+| `number.intervalo_de_atualizacao` | Temporização de entrada, de 1 a 60 segundos | `tempoentree` | Sim |
 | `switch.ding_dong_na_sirene_interior` | Ativa ou desativa o DING DONG na sirene interior | `kiela` | Sim |
-| `switch.bip_do_transmissor` | Ativa ou desativa o bip do transmissor | `bipontransmiter` | Sim |
-| `select.nivel_dos_bips_das_sirenes` | Nível dos bips: Baixo, Médio ou Alto | `biplevel` | Sim |
+| `switch.sinal_sonoro_do_transmissor` | Ativa ou desativa o bip do transmissor | `bipontransmiter` | Sim |
+| `select.nivel_dos_sinais_sonoros_das_sirenes` | Nível dos bips: Baixo, Médio ou Alto | `biplevel` | Sim |
 | `select.nivel_sonoro_das_sirenes` | Nível sonoro das sirenes: Baixo, Médio ou Alto | `sirenlevel` | Sim |
 
 As alterações são efetuadas através da conta **Instalador**. Antes de cada escrita, a integração volta a ler o formulário de configuração atual da central e altera apenas a definição solicitada, preservando todas as restantes definições.
