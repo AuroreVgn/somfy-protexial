@@ -47,6 +47,15 @@ Als je deze integratie nuttig vindt en de ontwikkeling en het onderhoud ervan wi
 
 <a name="toc-section-2"></a>
 
+🔀 Deze integratie is een **bijgewerkte fork** van de oorspronkelijke integratie van [the8tre](https://github.com/the8tre).
+
+De belangrijkste doelstellingen van deze integratie zijn:
+
+- anticiperen op de **uitschakeling van het 2G-netwerk** door een betrouwbaar alternatief te bieden zonder het volledige alarmsysteem te hoeven vervangen. Inbraakmeldingen (of meldingen van andere gebeurtenissen) kunnen rechtstreeks via Home Assistant en de smartphone-app worden verzonden, inclusief kritieke meldingen (die ook doorkomen wanneer de telefoon op stil staat).
+- rekening houden met de [**uitschakeling van de Somfy Protexial-/Protexiom-servers**](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/223), hoewel de verwachte impact zeer beperkt is.
+
+Deze integratie maakt het mogelijk Somfy Protexial-, Protexiom- en Protexial IO-alarmcentrales met Home Assistant te verbinden.
+
 ### Geteste modellen
 
 | Model | Status | Elementen pauzeren |
@@ -145,9 +154,9 @@ De attributen zijn zichtbaar in het menu **"Details"**.
 | `button.reinitialiser_defaut_alarme` | Alarmfouten resetten (beweging, opening en sabotage) | Nee |
 | `button.reinitialiser_defaut_liaison_radio` | Radioverbindingsfouten tussen de centrale en de sensoren resetten | Nee |
 | `button.reinitialiser_defaut_piles` | Batterijfouten resetten | Nee |
-| `button.refresh` | | Nee |
-| `button.datum_en_tijd_van_de_centrale_lezen` | Leest de datum en tijd die momenteel in de centrale zijn opgeslagen | Nee |
-| `button.datum_en_tijd_synchroniseren` | Synchroniseert datum en tijd van de centrale met de lokale datum en tijd van Home Assistant | Nee |
+| `button.refresh` | Werkt de gegevens van de centrale bij | Nee |
+| `button.datum_en_tijd_van_de_centrale_lezen` | Leest de datum en tijd die momenteel in de centrale zijn opgeslagen | Ja |
+| `button.datum_en_tijd_synchroniseren` | Synchroniseert datum en tijd van de centrale met de lokale datum en tijd van Home Assistant | Ja |
 | `button.memory_open` * | **Geheugen openen** — Zet de centrale 2 minuten in de pauzestand voor onderhoud, zoals het vervangen van batterijen; maakt ook het koppelen van nieuwe apparaten mogelijk. | Ja |
 | `button.memory_close` * | **Geheugen sluiten** — Beëindigt de geheugen-/pauzestand van de centrale. | Ja |
 
