@@ -107,19 +107,19 @@ La lingua dell'interfaccia web della centrale è indipendente dalla lingua utili
 
 | Entità | Descrizione | Codice installatore richiesto |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `alarm_control_panel.alarme` | Supporta le modalità `armed_away`, `armed_home` e `armed_night` | No |
-| `cover.volets` | Apertura, chiusura e arresto. Il controllo della posizione non è supportato. | No |
-| `light.lumieres` | Accensione/spegnimento (lo stato viene mantenuto dall'integrazione. Non è possibile sapere se le luci sono state controllate tramite telecomando, interruttore o un'altra integrazione). | No |
-| `binary_sensor.batterie` | Stato aggregato delle batterie | No |
-| `binary_sensor.boitier` | Stato della centrale | No |
-| `binary_sensor.communication_radio` | Stato della comunicazione radio | No |
-| `binary_sensor.communication_gsm` | Stato della comunicazione GSM | No |
-| `binary_sensor.mouvement_detecte` | Stato del rilevamento di movimento | No |
-| `binary_sensor.porte_ou_fenetre` | Stato di porte e finestre | No |
+| `alarm_control_panel.allarme` | Supporta le modalità `armed_away`, `armed_home` e `armed_night` | No |
+| `cover.tapparelle` | Apertura, chiusura e arresto. Il controllo della posizione non è supportato. | No |
+| `light.luci` | Accensione/spegnimento (lo stato viene mantenuto dall'integrazione. Non è possibile sapere se le luci sono state controllate tramite telecomando, interruttore o un'altra integrazione). | No |
+| `binary_sensor.batteria` | Stato aggregato delle batterie | No |
+| `binary_sensor.centralina` | Stato della centrale | No |
+| `binary_sensor.comunicazione_radio` | Stato della comunicazione radio | No |
+| `binary_sensor.comunicazione_gsm` | Stato della comunicazione GSM | No |
+| `binary_sensor.movimento_rilevato` | Stato del rilevamento di movimento | No |
+| `binary_sensor.porta_o_finestra` | Stato di porte e finestre | No |
 | `binary_sensor.camera` | Stato della connessione della telecamera | No |
-| `sensor.signal_gsm_5` | Intensità del segnale GSM (/5) | No |
-| `sensor.operateur_gsma` | Operatore GSM | No |
-| `sensor.alarme_derniere_sync` | Ultima sincronizzazione con l'allarme (l'ultimo valore viene ripristinato dopo un riavvio) | No |
+| `sensor.segnale_gsm_5` | Intensità del segnale GSM (/5) | No |
+| `sensor.operatore_gsm` | Operatore GSM | No |
+| `sensor.ultima_sincronizzazione_allarme` | Ultima sincronizzazione con l'allarme (l'ultimo valore viene ripristinato dopo un riavvio) | No |
 | `sensor.data_e_ora_della_centrale` | Ultima data e ora lette direttamente dalla centrale (l’ultimo valore viene ripristinato dopo un riavvio) | No |
 | `sensor.registro_eventi` | I 10 eventi più recenti del registro della centrale. Lo stato corrisponde all’ultimo evento e l’attributo `events` contiene l’elenco dettagliato | No |
 
@@ -134,11 +134,11 @@ La lingua dell'interfaccia web della centrale è indipendente dalla lingua utili
 | `binary_sensor.dm_image_mvt_xxx` | Rilevatore di movimento con acquisizione immagini - Attributi: batteria, comunicazione con la centrale, errore, manomissione, sospeso | No | Sì, se supportato |
 | `binary_sensor.dm_mvt_xxx` | Rilevatore di movimento - Attributi: batteria, comunicazione con la centrale, errore, manomissione, sospeso | No | Sì, se supportato |
 | `binary_sensor.tr_tel_xxx` | Centrale di allarme - Attributi: batteria, comunicazione con la centrale, errore, manomissione | No | Non disponibile |
-| `binary_sensor.clavier_clv_xxx` | Tastiera - Attributi: batteria, comunicazione con la centrale, errore, manomissione, sospeso | No | Sì, se supportato |
+| `binary_sensor.tastiera_clv_xxx` | Tastiera - Attributi: batteria, comunicazione con la centrale, errore, manomissione, sospeso | No | Sì, se supportato |
 | `binary_sensor.cl_lcd_clv_xxx` | Tastiera LCD - Attributi: batteria, comunicazione con la centrale, errore, manomissione, sospeso | No | Sì, se supportato |
 | `binary_sensor.sir_ext_xxx` | Sirena esterna - Attributi: batteria, comunicazione con la centrale, errore, manomissione, sospeso | No | Sì, se supportato |
 | `binary_sensor.sir_int_xxx` | Sirena interna - Attributi: batteria, comunicazione con la centrale, errore, manomissione, sospeso | No | Sì, se supportato |
-| `binary_sensor.d_fumee_fumee_xxx` | Rilevatore di fumo - Attributi: batteria, comunicazione con la centrale, errore, sospeso | No | Sì, se supportato |
+| `binary_sensor.rilevatore_fumo_xxx` | Rilevatore di fumo - Attributi: batteria, comunicazione con la centrale, errore, sospeso | No | Sì, se supportato |
 | `binary_sensor.tc_multi_tlcmd_xxx` | Telecomando multicanale - Attributi: comunicazione con la centrale, sospeso | No | Sì, se supportato |
 | `binary_sensor.tc_4_tlcmd_xxx` | Telecomando allarme multizona - Attributi: comunicazione con la centrale, sospeso | No | Sì, se supportato |
 | `binary_sensor.badge_bdg_axxx` | Badge RFID - Attributi: comunicazione con la centrale, sospeso | No | Sì, se supportato |
@@ -153,9 +153,9 @@ Gli attributi sono visibili nel menu **"Dettagli"**.
 
 | Entità | Descrizione | Codice installatore richiesto |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `button.reinitialiser_defaut_alarme` | Ripristina gli errori di allarme (movimento, apertura e manomissione) | No |
-| `button.reinitialiser_defaut_liaison_radio` | Ripristina gli errori di comunicazione radio tra la centrale e i sensori | No |
-| `button.reinitialiser_defaut_piles` | Ripristina gli errori delle batterie | No |
+| `button.reimposta_guasti_allarme` | Ripristina gli errori di allarme (movimento, apertura e manomissione) | No |
+| `button.reimposta_guasti_collegamento_radio` | Ripristina gli errori di comunicazione radio tra la centrale e i sensori | No |
+| `button.reimposta_guasti_batteria` | Ripristina gli errori delle batterie | No |
 | `button.refresh` | Aggiorna i dati della centrale | No |
 | `button.leggi_data_e_ora_della_centrale` | Legge la data e l’ora attualmente memorizzate nella centrale | Sì |
 | `button.sincronizza_data_e_ora` | Sincronizza data e ora della centrale con data e ora locali di Home Assistant | Sì |
