@@ -156,7 +156,7 @@ Attributes are available in the **Details** panel.
 | `button.reinitialiser_defaut_alarme` | Reset alarm faults (motion, intrusion, tamper) | No |
 | `button.reinitialiser_defaut_liaison_radio` | Reset radio communication faults between the control panel and sensors | No |
 | `button.reinitialiser_defaut_piles` | Reset battery faults | No |
-| `button.refresh` | Reset battery faults | No |
+| `button.refresh` | Refreshes the data from the control panel | No |
 | `button.read_control_panel_date_and_time` | Reads the date and time currently stored in the control panel | Yes |
 | `button.synchronize_date_and_time` | Synchronizes the control panel date and time with Home Assistant local date and time | Yes |
 | `button.memory_open` * | **Open memory** — Puts the central unit into pause mode for up to 2 minutes for maintenance, including battery replacement; also allows device pairing. | Yes |
