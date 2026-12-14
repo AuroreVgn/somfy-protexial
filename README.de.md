@@ -106,19 +106,19 @@ Die Sprache der Weboberfläche der Alarmzentrale ist unabhängig von der in Home
 
 | Entität | Beschreibung | Installateurcode erforderlich |
 | ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
-| `alarm_control_panel.alarme` | Unterstützt die Modi `armed_away`, `armed_home` und `armed_night` | Nein |
-| `cover.volets` | Öffnen, Schließen und Stoppen. Keine Positionssteuerung. | Nein |
-| `light.lumieres` | Ein/Aus (der Status wird von der Integration verwaltet. Es kann nicht erkannt werden, ob das Licht über eine Fernbedienung, einen Schalter oder eine andere Integration geschaltet wurde.) | Nein |
+| `alarm_control_panel.alarm` | Unterstützt die Modi `armed_away`, `armed_home` und `armed_night` | Nein |
+| `cover.rolllaeden` | Öffnen, Schließen und Stoppen. Keine Positionssteuerung. | Nein |
+| `light.lichter` | Ein/Aus (der Status wird von der Integration verwaltet. Es kann nicht erkannt werden, ob das Licht über eine Fernbedienung, einen Schalter oder eine andere Integration geschaltet wurde.) | Nein |
 | `binary_sensor.batterie` | Zusammengefasster Batteriestatus | Nein |
-| `binary_sensor.boitier` | Status der Alarmzentrale | Nein |
-| `binary_sensor.communication_radio` | Status der Funkverbindung | Nein |
-| `binary_sensor.communication_gsm` | Status der GSM-Verbindung | Nein |
-| `binary_sensor.mouvement_detecte` | Status der Bewegungserkennung | Nein |
-| `binary_sensor.porte_ou_fenetre` | Status von Türen und Fenstern | Nein |
+| `binary_sensor.zentrale` | Status der Alarmzentrale | Nein |
+| `binary_sensor.funkverbindung` | Status der Funkverbindung | Nein |
+| `binary_sensor.gsm_verbindung` | Status der GSM-Verbindung | Nein |
+| `binary_sensor.bewegung_erkannt` | Status der Bewegungserkennung | Nein |
+| `binary_sensor.tuer_oder_fenster` | Status von Türen und Fenstern | Nein |
 | `binary_sensor.camera` | Status der Kameraverbindung |  Nein |
 | `sensor.signal_gsm_5` | GSM-Signalstärke (/5) | Nein |
-| `sensor.operateur_gsma` | GSM-Netzbetreiber | Nein |
-| `sensor.alarme_derniere_sync` | Letzte Synchronisierung mit der Alarmanlage (der letzte Wert wird nach einem Neustart wiederhergestellt) | Nein |
+| `sensor.gsm_anbieter` | GSM-Netzbetreiber | Nein |
+| `sensor.letzte_alarmsynchronisierung` | Letzte Synchronisierung mit der Alarmanlage (der letzte Wert wird nach einem Neustart wiederhergestellt) | Nein |
 | `sensor.datum_und_uhrzeit_der_zentrale` | Zuletzt direkt aus der Zentrale gelesene Datums- und Uhrzeitangabe (letzter Wert wird nach einem Neustart wiederhergestellt) | Nein |
 | `sensor.ereignisprotokoll` | Die 10 neuesten Ereignisse aus dem Protokoll der Zentrale. Der Zustand entspricht dem letzten Ereignis und das Attribut `events` enthält die detaillierte Liste | Nein |
 
@@ -133,11 +133,11 @@ Die Sprache der Weboberfläche der Alarmzentrale ist unabhängig von der in Home
 | `binary_sensor.dm_image_mvt_xxx` | Bewegungsmelder mit Bildaufnahme – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.dm_mvt_xxx` | Bewegungsmelder – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.tr_tel_xxx` | Alarmzentrale – Batterie, Verbindung zur Zentrale, Fehler, Sabotage | Nein | Nicht verfügbar |
-| `binary_sensor.clavier_clv_xxx` | Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.tastatur_clv_xxx` | Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.cl_lcd_clv_xxx` | LCD-Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.sir_ext_xxx` | Außensirene – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.sir_int_xxx` | Innensirene – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
-| `binary_sensor.d_fumee_fumee_xxx` | Rauchmelder – Batterie, Verbindung zur Zentrale, Fehler, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.rauchmelder_xxx` | Rauchmelder – Batterie, Verbindung zur Zentrale, Fehler, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.tc_multi_tlcmd_xxx` | Mehrkanal-Fernbedienung – Verbindung zur Zentrale, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.tc_4_tlcmd_xxx` | Mehrzonen-Fernbedienung – Verbindung zur Zentrale, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.badge_bdg_axxx` | RFID-Badge – Verbindung zur Zentrale, pausiert | Nein | Ja, falls unterstützt |
@@ -152,9 +152,9 @@ Die Attribute sind im Menü **„Details“** sichtbar.
 
 | Entität | Beschreibung | Installateurcode erforderlich |
 | ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
-| `button.reinitialiser_defaut_alarme` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
-| `button.reinitialiser_defaut_liaison_radio` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
-| `button.reinitialiser_defaut_piles` | Batteriestörungen zurücksetzen | Nein |
+| `button.alarmstoerungen_zuruecksetzen` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
+| `button.funkverbindungsfehler_zuruecksetzen` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
+| `button.batteriefehler_zuruecksetzen` | Batteriestörungen zurücksetzen | Nein |
 | `button.refresh` | Aktualisierung der Daten | Nein |
 | `button.datum_und_uhrzeit_der_zentrale_lesen` | Liest Datum und Uhrzeit, die aktuell in der Zentrale gespeichert sind | Ja |
 | `button.datum_und_uhrzeit_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | Ja |
