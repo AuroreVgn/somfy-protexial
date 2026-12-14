@@ -120,7 +120,7 @@ The alarm panel interface language is independent from the language used by Home
 | `sensor.signal_gsm_5` | GSM signal strength (/5) | No |
 | `sensor.operateur_gsma` | GSM operator | No |
 | `sensor.alarme_derniere_sync` | Last synchronization with the alarm (last value is restored after a restart) | No |
-| `sensor.control_panel_date_and_time` | Last date and time read directly from the control panel (last value restored after a restart) | Yes |
+| `sensor.control_panel_date_and_time` | Last date and time read directly from the control panel (last value restored after a restart) | No |
 | `sensor.event_journal` | 10 most recent events from the control panel journal. The state is the latest event and the `events` attribute contains the detailed list | No |
 
 #### The following binary sensors are created to represent every alarm device and expose their attributes:
@@ -195,7 +195,7 @@ The selected value is preserved after reloading the integration or restarting Ho
 
 When **Installer** credentials are configured, the integration can also read and modify several general control panel settings from Home Assistant. Entities are created only when the corresponding setting is available on the control panel.
 
-| Entité | Description | Paramètre Somfy | Installer code required |
+| Entity | Description | Somfy parameter | Installer code required |
 | ------ | ----------- | --------------- | :---: |
 | `number.entry_delay` | Entry delay, from 1 to 60 seconds | `tempoentree` | Yes |
 | `switch.ding_dong_on_indoor_siren` | Enables or disables DING DONG on the indoor siren | `kiela` | Yes |
