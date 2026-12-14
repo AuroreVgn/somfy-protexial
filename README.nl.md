@@ -171,7 +171,7 @@ Wanneer **Installateur**-gegevens zijn ingesteld, maakt de integratie voor elk c
 - **ON**: element actief
 - **OFF**: element gepauzeerd
 De opdracht gebruikt tijdelijk het **Installateur**-account en maakt daarna automatisch opnieuw verbinding met het **Gebruiker**-account.
-De pagina *Elementenlijst* van de **Installateur**-gebruiker wordt gedetecteerd met een fallback tussen `/fr/i_listelmt.htm` en `/i_listelmt.htm` voor betere compatibiliteit tussen verschillende generaties centrales.
+De pagina *Elementenlijst* van de **Installateur**-gebruiker wordt gedetecteerd met een terugvaloptie tussen `/fr/i_listelmt.htm` en `/i_listelmt.htm` voor betere compatibiliteit tussen verschillende generaties centrales.
 
 ⚠️ Als de URL op jouw centrale anders is, laat het me weten zodat ik de integratie kan bijwerken.
 
@@ -193,7 +193,7 @@ De gekozen waarde blijft behouden na het herladen van de integratie of een herst
 
 Wanneer **Installateur**-gegevens zijn ingesteld, kan de integratie ook verschillende algemene instellingen van de centrale vanuit Home Assistant lezen en wijzigen. Entiteiten worden alleen aangemaakt als de bijbehorende instelling op de centrale beschikbaar is.
 
-| Entité | Description | Paramètre Somfy | Installateurscode vereist |
+| Entiteit | Beschrijving | Somfy-parameter | Installateurscode vereist |
 | ------ | ----------- | --------------- | :---: |
 | `number.ingangsvertraging` | Ingangsvertraging van 1 tot 60 seconden | `tempoentree` | Ja |
 | `switch.ding_dong_op_binnensirene` | Schakelt DING DONG op de binnensirene in of uit | `kiela` | Ja |
