@@ -195,7 +195,7 @@ Les modes d'armement utilisent les zones définies dans la centrale :
 
 **Intervalles de rafraîchissement :** deux intervalles configurables de `0` à 86 400 secondes :
 - **alarme activée** (au moins une zone armée) : 60 secondes par défaut ;
-- **alarme désactivée** : 86 400 secondes (24 h) par défaut, pour préserver les piles de la centrale.
+- **alarme désactivée** : 900 secondes (15 min) par défaut, pour préserver les piles de la centrale.
 
 L'intégration bascule automatiquement de l'un à l'autre après chaque actualisation. La valeur `0` désactive l'actualisation automatique ; le bouton **Actualiser les données** permet alors de lancer une synchronisation manuelle. Les deux valeurs sont aussi exposées sous forme d'entités `number`.
 
