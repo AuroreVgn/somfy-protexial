@@ -186,7 +186,7 @@ Os ícones correspondem aos dos respetivos sensores binários.
 | --- | :---: |
 | Apenas elementos compatíveis | **Sim** |
 
-#### 🔄 Intervalo de atualização dinâmico:
+#### 🔄 Intervalos de atualização dinâmicos:
 Os intervalos de atualização para os estados de alarme ativado e desativado também estão disponíveis como duas entidades `number`. Os seus valores podem ser alterados diretamente na interface ou através de uma automatização para adaptar dinamicamente a frequência de consulta da central e assim [reduzir o consumo das pilhas](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 O valor selecionado é mantido após recarregar a integração ou reiniciar o Home Assistant.
