@@ -288,7 +288,7 @@ The available arming modes are based on the zones configured in your Somfy alarm
 
 **Refresh intervals:** two intervals, each from 0 second* to 24 hours (86,400 seconds):
 - **armed** (at least one zone armed): default 60 seconds (using a shorter interval is not recommended, as the alarm web interface tends to become unstable);
-- **disarmed**: default 86,400 seconds (24 h), to save the control panel batteries.
+- **disarmed**: default 900 seconds (15 min), to save the control panel batteries.
 
 The integration switches automatically between them after each refresh.
 *Setting `0` disables automatic refresh. The **Refresh data** button can then be used to force a manual synchronization at any time.
