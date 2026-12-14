@@ -53,7 +53,4 @@ The `dev` and `beta` tags are moving targets: the image they refer to can change
 1. Make sure Home Assistant is running with `scripts/develop`.
 2. In VS Code, select **Run and Debug** and start the **debugpy: Attach Docker** configuration (port 5678).
 
-> [!NOTE]
-> The debugpy server is enabled in the supplied Home Assistant configuration and the VS Code attach profile is provided. However, the actual connection from VS Code has not yet been tested. Successful debugger attachment therefore remains to be verified.
-
 You can set breakpoints in the integration files under `custom_components/somfy_protexial`.
