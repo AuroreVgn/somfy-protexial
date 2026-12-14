@@ -57,4 +57,3 @@ Les tags `dev` et `beta` sont évolutifs : l'image correspondante peut changer a
 > Le serveur debugpy est activé dans la configuration Home Assistant fournie et le profil de connexion VS Code est présent. En revanche, la connexion effective depuis VS Code n'a pas encore été testée. Le bon fonctionnement de l'attachement du debugger reste donc à valider.
 
 Vous pouvez placer des points d'arrêt dans les fichiers de l'intégration, sous `custom_components/somfy_protexial`.
-
