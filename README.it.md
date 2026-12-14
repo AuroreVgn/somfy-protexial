@@ -185,7 +185,7 @@ Le icone corrispondono a quelle dei relativi sensori binari.
 | Solo elementi compatibili | **Sì** |
 
 #### 🔄 Intervallo di aggiornamento dinamico:
-L'intervallo di aggiornamento dell'integrazione è disponibile anche come entità `number`. Il suo valore può essere modificato direttamente dall'interfaccia o tramite un'automazione per adattare dinamicamente la frequenza di interrogazione della centrale e [ridurne il consumo delle batterie](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
+L'intervallo di aggiornamento dell'integrazione è disponibile anche come entità `number`. Il suo valore può essere modificato direttamente dall'interfaccia o tramite un'automazione per adattare dinamicamente la frequenza di interrogazione della centrale e [ridurre il consumo delle batterie](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 Il valore selezionato viene conservato dopo il ricaricamento dell’integrazione o il riavvio di Home Assistant.
 
@@ -194,7 +194,7 @@ Il valore selezionato viene conservato dopo il ricaricamento dell’integrazione
 
 Se sono configurate le credenziali **Installatore**, l’integrazione consente anche di leggere e modificare diverse impostazioni generali della centrale da Home Assistant. Le entità vengono create solo se l’impostazione corrispondente è disponibile sulla centrale.
 
-| Entité | Description | Paramètre Somfy | Codice installatore richiesto |
+| Entità | Descrizione | Parametro Somfy | Codice installatore richiesto |
 | ------ | ----------- | --------------- | :---: |
 | `number.ritardo_di_ingresso` | Ritardo di ingresso, da 1 a 60 secondi | `tempoentree` | Sì |
 | `switch.ding_dong_sulla_sirena_interna` | Attiva o disattiva DING DONG sulla sirena interna | `kiela` | Sì |
