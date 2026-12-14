@@ -47,7 +47,7 @@ Si esta integración te resulta útil y deseas apoyar su desarrollo y mantenimie
 
 <a name="toc-section-2"></a>
 
-🔀 Esta versión 2.2.x es un **fork actualizado** de la integración original de [the8tre](https://github.com/the8tre).
+🔀 Esta integración es un **fork actualizado** de la integración original de [the8tre](https://github.com/the8tre).
 
 Los principales objetivos de esta integración son anticiparse a:
 
@@ -164,7 +164,7 @@ Los atributos pueden consultarse en el menú **"Detalles"**.
 
 *Los ID de entidad son ejemplos; Home Assistant puede generar ID localizados. Se necesitan credenciales de instalador y la alarma desactivada. La central no dispone de interruptor PAUSA ni de un estado de memoria consultable.
 
-#### ⏸️ Pausa / reactivación de elementos (versión 2.1):
+#### ⏸️ Pausa / reactivación de elementos:
 
 Si se configuran las credenciales de **Instalador**, la integración crea un switch `(PAUSA)` para cada elemento compatible en la categoría **Diagnóstico** del dispositivo.
 
@@ -185,13 +185,13 @@ Los iconos coinciden con los de los sensores binarios correspondientes.
 | --- | :---: |
 | Solo elementos compatibles | **Sí** |
 
-#### 🔄 Intervalo de actualización dinámico (versión 2.1):
+#### 🔄 Intervalo de actualización dinámico:
 El intervalo de actualización de la integración también está disponible como una entidad `number`. Su valor puede modificarse directamente desde la interfaz o mediante una automatización para adaptar dinámicamente la frecuencia de consulta de la central y así [reducir el consumo de sus pilas](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 El valor seleccionado se conserva después de recargar la integración o reiniciar Home Assistant.
 
 
-#### ⚙️ Ajustes generales de la central (versión 2.1):
+#### ⚙️ Ajustes generales de la central:
 
 Si se configuran las credenciales de **Instalador**, la integración también permite leer y modificar varios ajustes generales de la central desde Home Assistant. Las entidades solo se crean si el ajuste correspondiente está disponible en la central.
 
@@ -207,7 +207,7 @@ Los cambios se realizan mediante la cuenta **Instalador**. Antes de cada escritu
 
 El botón **Leer fecha y hora de la central** lee la hora realmente almacenada en la central y actualiza el sensor dedicado. **Sincronizar fecha y hora** copia la fecha y hora locales de Home Assistant a la central. Estas funciones también utilizan la cuenta **Instalador**.
 
-#### 📜 Registro de eventos (versión 2.2.0):
+#### 📜 Registro de eventos:
 
 La integración expone el **registro de eventos** de la central mediante un sensor dedicado. Los **10 eventos más recientes** están disponibles en el atributo `events` con la fecha, la hora, el evento, el elemento relacionado y el código Somfy. El estado del sensor corresponde al último evento.
 

@@ -49,7 +49,7 @@ If you find this integration useful and would like to support its development an
 
 ## ℹ️ About
 
-🔀 This 2.2.x version is an **updated fork** of the original integration by [the8tre](https://github.com/the8tre).
+🔀 This integration is an **updated fork** of the original integration by [the8tre](https://github.com/the8tre).
 
 The main objectives of this integration are to anticipate:
 
@@ -166,7 +166,7 @@ Attributes are available in the **Details** panel.
 
 *The displayed entity IDs are examples; Home Assistant may generate localized IDs. These commands require installer credentials and a disarmed alarm. The central unit does not expose a PAUSE switch or a readable memory state.
 
-#### ⏸️ Pausing / reactivating elements (version 2.1):
+#### ⏸️ Pausing / reactivating elements:
 
 When **Installer** credentials are configured, the integration creates a `(PAUSE)` switch for each compatible element in the device **Diagnostic** category.
 
@@ -185,13 +185,13 @@ Icons match those used by the corresponding binary sensors.
 | --- | :---: |
 | Compatible elements only | **Yes** |
 
-#### 🔄 Dynamic refresh interval (version 2.1):
+#### 🔄 Dynamic refresh interval:
 The integration's refresh interval is also available as a `number` entity. Its value can be changed directly from the interface or by an automation to dynamically adapt how often the control panel is queried in order to [reduce its battery consumption](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 The selected value is preserved after reloading the integration or restarting Home Assistant.
 
 
-#### ⚙️ Control panel general settings (version 2.1):
+#### ⚙️ Control panel general settings:
 
 When **Installer** credentials are configured, the integration can also read and modify several general control panel settings from Home Assistant. Entities are created only when the corresponding setting is available on the control panel.
 
@@ -207,7 +207,7 @@ Changes are made using the **Installer** account. Before each write, the integra
 
 The **Read control panel date and time** button reads the time actually stored in the control panel and updates the dedicated sensor. The **Synchronize date and time** button copies Home Assistant local date and time to the control panel. These functions also use the **Installer** account.
 
-#### 📜 Event journal (version 2.2.0):
+#### 📜 Event journal:
 
 The integration exposes the control panel **event journal** through a dedicated sensor. The **10 most recent events** are available in the `events` attribute with date, time, event, related element and Somfy code. The sensor state is the latest event.
 

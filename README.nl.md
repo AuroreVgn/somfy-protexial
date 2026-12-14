@@ -47,7 +47,7 @@ Als je deze integratie nuttig vindt en de ontwikkeling en het onderhoud ervan wi
 
 <a name="toc-section-2"></a>
 
-## 🆕 Nieuw in versie 2.2.2
+## 🆕 Nieuw
 
 - **[Protexiom 2008 (#30)](https://github.com/AuroreVgn/somfy-protexial/issues/30) :** verbeterde detectie van de aanmeldpagina op oudere Protexiom en Protexiom ALT centrales. De integratie controleert eerst `/login.htm` en het authenticatiekenmerk, vóór de meertalige pagina's. Reeds herkende oudere centrales slaan deze controles over. **Nog te testen op een echte Protexiom 2008.**
 - **PAUZE:** de PAUZE-schakelaar voor de centrale is verwijderd omdat de webinterface deze functie niet aanbiedt; andere compatibele elementen behouden deze functie.
@@ -56,7 +56,7 @@ Als je deze integratie nuttig vindt en de ontwikkeling en het onderhoud ervan wi
 - **Deze twee knoppen zijn alleen beschikbaar als de installateurscode in de integratie is ingesteld.**
 - **Belangrijk:** gebruik deze opdrachten alleen wanneer het alarm uitgeschakeld is. Er is geen werkelijke open-/geslotenstatus beschikbaar.
 
-### Vorige versie — 2.2.1
+### Vorige versie
 
 - 🌍 **Meertalige compatibiliteit:** automatische detectie van de taal van de webinterface van de alarmcentrale en ondersteuning voor gelokaliseerde paden (`/fr/`, `/de/`, `/gb/`, `/sp/`, `/it/`, `/nl/`), met behoud van paden zonder taalprefix voor de betreffende modellen.
 - 📋 **Gebeurtenislogboek:** detectie van afgebroken HTML-antwoorden, opnieuw proberen te lezen en behoud van de laatst geldige gebeurtenissen als verversen mislukt.
@@ -67,7 +67,7 @@ Als je deze integratie nuttig vindt en de ontwikkeling en het onderhoud ervan wi
 Dank aan @benztown711 voor tests en feedback met een Duitstalige Protexial ©2010 `v7_9`.
 
 
-🔀 Deze versie 2.0.x is een **bijgewerkte fork** van de oorspronkelijke integratie van [the8tre](https://github.com/the8tre).
+🔀 Deze integratie is een **bijgewerkte fork** van de oorspronkelijke integratie van [the8tre](https://github.com/the8tre).
 
 De belangrijkste doelstellingen van deze integratie zijn:
 
@@ -184,7 +184,7 @@ De attributen zijn zichtbaar in het menu **"Details"**.
 
 *De entiteits-ID's zijn voorbeelden; Home Assistant kan gelokaliseerde ID's maken. Installateursgegevens en een uitgeschakeld alarm zijn vereist. De centrale heeft geen PAUZE-schakelaar en geen uitleesbare geheugenstatus.
 
-#### ⏸️ Elementen pauzeren / opnieuw activeren (versie 2.1):
+#### ⏸️ Elementen pauzeren / opnieuw activeren:
 
 Wanneer **Installateur**-gegevens zijn ingesteld, maakt de integratie voor elk compatibel element een `(PAUZE)`-schakelaar aan in de apparaatcategorie **Diagnostiek**.
 
@@ -203,13 +203,13 @@ De pictogrammen komen overeen met die van de bijbehorende binaire sensoren.
 | --- | :---: |
 | Alleen compatibele elementen | **Ja** |
 
-#### 🔄 Dynamisch vernieuwingsinterval (versie 2.1):
+#### 🔄 Dynamisch vernieuwingsinterval:
 Het vernieuwingsinterval van de integratie is ook beschikbaar als een `number`-entiteit. De waarde kan rechtstreeks via de interface of door een automatisering worden gewijzigd om dynamisch aan te passen hoe vaak de centrale wordt uitgelezen en zo het [batterijverbruik te beperken](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 De gekozen waarde blijft behouden na het herladen van de integratie of een herstart van Home Assistant.
 
 
-#### ⚙️ Algemene instellingen van de centrale (versie 2.1):
+#### ⚙️ Algemene instellingen van de centrale:
 
 Wanneer **Installateur**-gegevens zijn ingesteld, kan de integratie ook verschillende algemene instellingen van de centrale vanuit Home Assistant lezen en wijzigen. Entiteiten worden alleen aangemaakt als de bijbehorende instelling op de centrale beschikbaar is.
 
@@ -225,7 +225,7 @@ Wijzigingen worden uitgevoerd via het **Installateur**-account. Voor elke schrij
 
 De knop **Datum en tijd van de centrale lezen** leest de werkelijk in de centrale opgeslagen tijd en werkt de speciale sensor bij. **Datum en tijd synchroniseren** kopieert de lokale datum en tijd van Home Assistant naar de centrale. Ook deze functies gebruiken het **Installateur**-account.
 
-#### 📜 Gebeurtenissenlogboek (versie 2.2.0):
+#### 📜 Gebeurtenissenlogboek:
 
 De integratie stelt het **gebeurtenissenlogboek** van de centrale beschikbaar via een aparte sensor. De **10 meest recente gebeurtenissen** zijn beschikbaar in het attribuut `events`, met datum, tijd, gebeurtenis, betrokken element en Somfy-code. De sensorstatus is de meest recente gebeurtenis.
 

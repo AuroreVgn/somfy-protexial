@@ -48,7 +48,7 @@ Se questa integrazione ti è utile e desideri supportarne lo sviluppo e la manut
 
 <a name="toc-section-2"></a>
 
-🔀 Questa versione 2.2.x è un **fork aggiornato** dell'integrazione originale di [the8tre](https://github.com/the8tre).
+🔀 Questa integrazione è un **fork aggiornato** dell'integrazione originale di [the8tre](https://github.com/the8tre).
 
 Gli obiettivi principali di questa integrazione sono:
 
@@ -165,7 +165,7 @@ Gli attributi sono visibili nel menu **"Dettagli"**.
 
 *Gli ID delle entità sono esempi; Home Assistant può generarne di localizzati. Sono necessarie le credenziali installatore e l'allarme disinserito. La centrale non dispone di un interruttore PAUSA né di uno stato memoria leggibile.
 
-#### ⏸️ Pausa / riattivazione degli elementi (versione 2.1):
+#### ⏸️ Pausa / riattivazione degli elementi:
 
 Se sono configurate le credenziali **Installatore**, l'integrazione crea uno switch `(PAUSA)` per ogni elemento compatibile nella categoria **Diagnostica** del dispositivo.
 
@@ -184,13 +184,13 @@ Le icone corrispondono a quelle dei relativi sensori binari.
 | --- | :---: |
 | Solo elementi compatibili | **Sì** |
 
-#### 🔄 Intervallo di aggiornamento dinamico (versione 2.1):
+#### 🔄 Intervallo di aggiornamento dinamico:
 L'intervallo di aggiornamento dell'integrazione è disponibile anche come entità `number`. Il suo valore può essere modificato direttamente dall'interfaccia o tramite un'automazione per adattare dinamicamente la frequenza di interrogazione della centrale e [ridurne il consumo delle batterie](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 Il valore selezionato viene conservato dopo il ricaricamento dell’integrazione o il riavvio di Home Assistant.
 
 
-#### ⚙️ Impostazioni generali della centrale (versione 2.1):
+#### ⚙️ Impostazioni generali della centrale:
 
 Se sono configurate le credenziali **Installatore**, l’integrazione consente anche di leggere e modificare diverse impostazioni generali della centrale da Home Assistant. Le entità vengono create solo se l’impostazione corrispondente è disponibile sulla centrale.
 
@@ -206,7 +206,7 @@ Le modifiche vengono effettuate tramite l’account **Installatore**. Prima di o
 
 Il pulsante **Leggi data e ora della centrale** legge l’ora realmente memorizzata nella centrale e aggiorna il sensore dedicato. **Sincronizza data e ora** copia la data e l’ora locali di Home Assistant nella centrale. Anche queste funzioni utilizzano l’account **Installatore**.
 
-#### 📜 Registro eventi (versione 2.2.0):
+#### 📜 Registro eventi:
 
 L’integrazione espone il **registro eventi** della centrale tramite un sensore dedicato. I **10 eventi più recenti** sono disponibili nell’attributo `events` con data, ora, evento, elemento interessato e codice Somfy. Lo stato del sensore corrisponde all’evento più recente.
 

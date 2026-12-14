@@ -45,7 +45,7 @@ Wenn diese Integration für dich nützlich ist und du ihre Entwicklung und Pfleg
 
 <a name="toc-section-2"></a>
 
-🔀 Diese Version 2.2.x ist ein **aktualisierter Fork** der ursprünglichen Integration von [the8tre](https://github.com/the8tre).
+🔀 Diese Integration ist ein **aktualisierter Fork** der ursprünglichen Integration von [the8tre](https://github.com/the8tre).
 
 Die Hauptziele dieser Integration sind:
 
