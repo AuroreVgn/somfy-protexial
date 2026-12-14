@@ -11,6 +11,7 @@
 
 > [!NOTE]
 > 📚 Die ausführliche Projektdokumentation ist im [Wiki](https://github.com/AuroreVgn/somfy-protexial/wiki) verfügbar und wird derzeit auf Französisch gepflegt.
+> Diese README-Datei wurde mit Unterstützung von KI übersetzt. Die französische README-Datei ist die maßgebliche Referenz.
 
 ## 🏠 Meine Home Assistant-Projekte
 
@@ -34,7 +35,7 @@ Wenn diese Integration für dich nützlich ist und du ihre Entwicklung und Pfleg
 
 ## 📑 Inhaltsverzeichnis
 
-- [ℹ️ Über diese Integration](#toc-section-1)
+- [ℹ️ Über diese Integration](#toc-section-2)
 - [📦 Installation](#toc-section-3)
 - [⚙️ Konfiguration](#toc-section-4)
 - [⚠️ Hinweise](#toc-section-5)
@@ -43,9 +44,11 @@ Wenn diese Integration für dich nützlich ist und du ihre Entwicklung und Pfleg
 
 <a name="toc-section-1"></a>
 
+## ℹ️ Über diese Integration
+
 <a name="toc-section-2"></a>
 
-🔀 Diese Version 2.2.x ist ein **aktualisierter Fork** der ursprünglichen Integration von [the8tre](https://github.com/the8tre).
+🔀 Diese Integration ist ein **aktualisierter Fork** der ursprünglichen Integration von [the8tre](https://github.com/the8tre).
 
 Die Hauptziele dieser Integration sind:
 
@@ -56,17 +59,17 @@ Diese Integration ermöglicht die Anbindung einer Somfy Protexial-, Protexiom- o
 
 ### Getestete Modelle
 
-| Modell | Version | Status | Elemente pausieren |
-| -------------- | --------------- | ------------------ | ------------------ |
-| Protexial IO | `2013 (v10_13)` | :white_check_mark: | :white_check_mark: |
-| Protexiom 5000 | `2013 (v10_3)` | :white_check_mark:  |
-| Protexiom 600 | `2008` | ✅ | ✅ |
-| Protexial | `2013 (v10_13)` | :white_check_mark:  |
-| Protexial | `2013 (v10_14)` | :white_check_mark:  |
-| Protexial | `2013 (v10_15)` | :white_check_mark: | :white_check_mark: |
-| Protexial | `2010 (v7_9)` | :white_check_mark:  |
-| Protexial | `2010 (v8_1)` | :white_check_mark:  |
-| Protexial | `2008` | :white_check_mark:  |
+| Modell | Status | Elemente pausieren |
+| -------------- | ------------------ | ------------------ |
+| Protexial IO | :white_check_mark: | :white_check_mark: |
+| Protexiom 5000 | :white_check_mark:  |
+| Protexiom 600 | ✅ | ✅ |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark: | :white_check_mark: |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
 
 ⚠️ Dass ein Modell hier nicht aufgeführt ist, bedeutet **nicht**, dass es nicht unterstützt wird. Es wurde möglicherweise lediglich noch nicht getestet oder gemeldet.
 
@@ -103,19 +106,19 @@ Die Sprache der Weboberfläche der Alarmzentrale ist unabhängig von der in Home
 
 | Entität | Beschreibung | Installateurcode erforderlich |
 | ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
-| `alarm_control_panel.alarme` | Unterstützt die Modi `armed_away`, `armed_home` und `armed_night` | Nein |
-| `cover.volets` | Öffnen, Schließen und Stoppen. Keine Positionssteuerung. | Nein |
-| `light.lumieres` | Ein/Aus (der Status wird von der Integration verwaltet. Es kann nicht erkannt werden, ob das Licht über eine Fernbedienung, einen Schalter oder eine andere Integration geschaltet wurde.) | Nein |
+| `alarm_control_panel.alarm` | Unterstützt die Modi `armed_away`, `armed_home` und `armed_night` | Nein |
+| `cover.rollladen` | Öffnen, Schließen und Stoppen. Keine Positionssteuerung. | Nein |
+| `light.lichter` | Ein/Aus (der Status wird von der Integration verwaltet. Es kann nicht erkannt werden, ob das Licht über eine Fernbedienung, einen Schalter oder eine andere Integration geschaltet wurde.) | Nein |
 | `binary_sensor.batterie` | Zusammengefasster Batteriestatus | Nein |
-| `binary_sensor.boitier` | Status der Alarmzentrale | Nein |
-| `binary_sensor.communication_radio` | Status der Funkverbindung | Nein |
-| `binary_sensor.communication_gsm` | Status der GSM-Verbindung | Nein |
-| `binary_sensor.mouvement_detecte` | Status der Bewegungserkennung | Nein |
-| `binary_sensor.porte_ou_fenetre` | Status von Türen und Fenstern |ein |
-| `binary_sensor.camera` | Status der Kameraverbindung |  Nein |
-| `sensor.signal_gsm_5` | GSM-Signalstärke (/5) | Nein |
-| `sensor.operateur_gsma` | GSM-Netzbetreiber | Nein |
-| `sensor.alarme_derniere_sync` | Letzte Synchronisierung mit der Alarmanlage (der letzte Wert wird nach einem Neustart wiederhergestellt) | Nein |
+| `binary_sensor.sabotageschutz` | Status der Alarmzentrale | Nein |
+| `binary_sensor.kommunikation_zentrale_sensoren` | Status der Funkverbindung | Nein |
+| `binary_sensor.gsm_kommunikation` | Status der GSM-Verbindung | Nein |
+| `binary_sensor.bewegung` | Status der Bewegungserkennung | Nein |
+| `binary_sensor.turen_oder_fenster` | Status von Türen und Fenstern | Nein |
+| `binary_sensor.kamera` | Status der Kameraverbindung |  Nein |
+| `sensor.gsm_signal_5` | GSM-Signalstärke (/5) | Nein |
+| `sensor.gsm_anbieter` | GSM-Netzbetreiber | Nein |
+| `sensor.letzte_synchronisierung` | Letzte Synchronisierung mit der Alarmanlage (der letzte Wert wird nach einem Neustart wiederhergestellt) | Nein |
 | `sensor.datum_und_uhrzeit_der_zentrale` | Zuletzt direkt aus der Zentrale gelesene Datums- und Uhrzeitangabe (letzter Wert wird nach einem Neustart wiederhergestellt) | Nein |
 | `sensor.ereignisprotokoll` | Die 10 neuesten Ereignisse aus dem Protokoll der Zentrale. Der Zustand entspricht dem letzten Ereignis und das Attribut `events` enthält die detaillierte Liste | Nein |
 
@@ -130,11 +133,11 @@ Die Sprache der Weboberfläche der Alarmzentrale ist unabhängig von der in Home
 | `binary_sensor.dm_image_mvt_xxx` | Bewegungsmelder mit Bildaufnahme – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.dm_mvt_xxx` | Bewegungsmelder – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.tr_tel_xxx` | Alarmzentrale – Batterie, Verbindung zur Zentrale, Fehler, Sabotage | Nein | Nicht verfügbar |
-| `binary_sensor.clavier_clv_xxx` | Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.tastatur_clv_xxx` | Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.cl_lcd_clv_xxx` | LCD-Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.sir_ext_xxx` | Außensirene – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.sir_int_xxx` | Innensirene – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
-| `binary_sensor.d_fumee_fumee_xxx` | Rauchmelder – Batterie, Verbindung zur Zentrale, Fehler, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.rauchmelder_xxx` | Rauchmelder – Batterie, Verbindung zur Zentrale, Fehler, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.tc_multi_tlcmd_xxx` | Mehrkanal-Fernbedienung – Verbindung zur Zentrale, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.tc_4_tlcmd_xxx` | Mehrzonen-Fernbedienung – Verbindung zur Zentrale, pausiert | Nein | Ja, falls unterstützt |
 | `binary_sensor.badge_bdg_axxx` | RFID-Badge – Verbindung zur Zentrale, pausiert | Nein | Ja, falls unterstützt |
@@ -148,15 +151,15 @@ Die Attribute sind im Menü **„Details“** sichtbar.
 #### Unterstützte Schaltflächen
 
 | Entität | Beschreibung | Installateurcode erforderlich |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| 
-| `button.reinitialiser_defaut_alarme` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
-| `button.reinitialiser_defaut_liaison_radio` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
-| `button.reinitialiser_defaut_piles` | Batteriestörungen zurücksetzen | Nein |
-| `button.refresh` | Aktualisierung der Daten | Nein |
-| `button.datum_und_uhrzeit_der_zentrale_lesen` | Liest Datum und Uhrzeit, die aktuell in der Zentrale gespeichert sind | Nein |
-| `button.datum_und_uhrzeit_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | Nein |
-| `button.memory_open` * | **Speicher öffnen** — Versetzt die Zentrale für 2 Minuten in den Pausenmodus, etwa zum Batteriewechsel; ermöglicht auch das Anlernen neuer Geräte. | Ja |
-| `button.memory_close` * | **Speicher schließen** — Beendet den Speicher-/Pausenmodus der Zentrale. | Ja |
+| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
+| `button.alarmfehler_zurucksetzen` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
+| `button.funkverbindungsfehler_zurucksetzen` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
+| `button.batteriefehler_zurucksetzen` | Batteriestörungen zurücksetzen | Nein |
+| `button.daten_aktualisieren` | Aktualisierung der Daten | Nein |
+| `button.datum_und_uhrzeit_der_zentrale_lesen` | Liest Datum und Uhrzeit, die aktuell in der Zentrale gespeichert sind | Ja |
+| `button.datum_und_uhrzeit_der_zentrale_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | Ja |
+| `button.anlern_speicher_offnen` * | **Speicher öffnen** — Versetzt die Zentrale für 2 Minuten in den Pausenmodus, etwa zum Batteriewechsel; ermöglicht auch das Anlernen neuer Geräte. | Ja |
+| `button.anlern_speicher_schliessen` * | **Speicher schließen** — Beendet den Speicher-/Pausenmodus der Zentrale. | Ja |
 
 
 
@@ -193,11 +196,11 @@ Wenn **Installateur**-Zugangsdaten konfiguriert sind, kann die Integration auße
 
 | Entität | Beschreibung | Somfy-Parameter | Installateurcode erforderlich |
 | ------ | ----------- | --------------- | :---: |
-| `number.eingangsverzoegerung` | Eingangsverzögerung von 1 bis 60 Sekunden | `tempoentree` | Ja |
+| `number.eingangsverzogerung` | Eingangsverzögerung von 1 bis 60 Sekunden | `tempoentree` | Ja |
 | `switch.ding_dong_auf_innensirene` | Aktiviert oder deaktiviert DING DONG auf der Innensirene | `kiela` | Ja |
-| `switch.signalton_am_sender` | Aktiviert oder deaktiviert den Signalton am Sender | `bipontransmiter` | Ja |
-| `select.signaltonlautstaerke_der_sirenen` | Signaltonlautstärke: Niedrig, Mittel oder Hoch | `biplevel` | Ja |
-| `select.sirenenlautstaerke` | Sirenenlautstärke: Niedrig, Mittel oder Hoch | `sirenlevel` | Ja |
+| `switch.signalton_des_ubertragungsgerats` | Aktiviert oder deaktiviert den Signalton am Sender | `bipontransmiter` | Ja |
+| `select.signaltonlautstarke_der_sirenen` | Signaltonlautstärke: Niedrig, Mittel oder Hoch | `biplevel` | Ja |
+| `select.sirenenlautstarke` | Sirenenlautstärke: Niedrig, Mittel oder Hoch | `sirenlevel` | Ja |
 
 Änderungen erfolgen über das **Installateur**-Konto. Vor jedem Schreibvorgang liest die Integration das aktuelle Konfigurationsformular der Zentrale und ändert nur die angeforderte Einstellung, damit alle anderen Einstellungen erhalten bleiben.
 
