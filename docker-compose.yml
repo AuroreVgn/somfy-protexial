@@ -5,7 +5,7 @@ services:
     container_name: ha-somfy-dev
     ports:
       - "8123:8123"
-      - "5678:5678" # debugpy
+      - "127.0.0.1:5678:5678" # debugpy (local machine only)
     volumes:
       - ./config:/config
       - ./custom_components/somfy_protexial:/config/custom_components/somfy_protexial
