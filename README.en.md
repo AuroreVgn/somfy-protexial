@@ -186,7 +186,7 @@ Icons match those used by the corresponding binary sensors.
 | --- | :---: |
 | Compatible elements only | **Yes** |
 
-#### 🔄 Dynamic refresh interval:
+#### 🔄 Dynamic refresh intervals:
 The active and disarmed refresh intervals are also available as two `number` entities. Their values can be changed directly from the interface or by an automation to dynamically adapt how often the control panel is queried in order to [reduce its battery consumption](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 The selected values are preserved after reloading the integration or restarting Home Assistant.
