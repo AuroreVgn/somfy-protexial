@@ -151,7 +151,7 @@ Die Attribute sind im Menü **„Details“** sichtbar.
 #### Unterstützte Schaltflächen
 
 | Entität | Beschreibung | Installateurcode erforderlich |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| 
+| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
 | `button.reinitialiser_defaut_alarme` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
 | `button.reinitialiser_defaut_liaison_radio` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
 | `button.reinitialiser_defaut_piles` | Batteriestörungen zurücksetzen | Nein |
