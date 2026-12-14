@@ -36,7 +36,8 @@
           "night_zones": "Arm night zone(s)",
           "home_zones": "Arm home zone(s)",
           "arm_code": "Optional 4 digits arm code",
-          "scan_interval": "Refresh interval in seconds — 0 disables automatic refresh",
+          "scan_interval": "Refresh interval when armed, in seconds — 0 disables automatic refresh",
+          "idle_scan_interval": "Refresh interval when disarmed, in seconds — 0 disables automatic refresh",
           "installer_username": "Installer username (optional)",
           "installer_password": "Installer password (optional)",
           "arm_code_required": "Require code for arming (disarming remains protected)"
@@ -219,7 +220,10 @@
     },
     "number": {
       "refresh_interval": {
-        "name": "Refresh interval"
+        "name": "Refresh interval (armed)"
+      },
+      "refresh_interval_idle": {
+        "name": "Refresh interval (disarmed)"
       },
       "entry_delay": {
         "name": "Entry delay"

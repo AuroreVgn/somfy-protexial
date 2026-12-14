@@ -186,10 +186,10 @@ Los iconos coinciden con los de los sensores binarios correspondientes.
 | --- | :---: |
 | Solo elementos compatibles | **Sí** |
 
-#### 🔄 Intervalo de actualización dinámico:
-El intervalo de actualización de la integración también está disponible como una entidad `number`. Su valor puede modificarse directamente desde la interfaz o mediante una automatización para adaptar dinámicamente la frecuencia de consulta de la central y así [reducir el consumo de sus pilas](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
+#### 🔄 Intervalos de actualización dinámicos:
+Los intervalos de actualización para los estados de alarma armada y desarmada también están disponibles como dos entidades `number`. Sus valores pueden modificarse directamente desde la interfaz o mediante una automatización para adaptar dinámicamente la frecuencia de consulta de la central y así [reducir el consumo de sus pilas](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
-El valor seleccionado se conserva después de recargar la integración o reiniciar Home Assistant.
+Los valores seleccionados se conservan después de recargar la integración o reiniciar Home Assistant.
 
 
 #### ⚙️ Ajustes generales de la central:
@@ -286,9 +286,15 @@ Los distintos modos de armado utilizan las zonas configuradas en la central Somf
 
 **Código de armado/desarmado:** si especificas un código, seguirá siendo siempre obligatorio para desarmar. La opción **Exigir código para armar** permite elegir si también debe introducirse al armar.
 
-**Intervalo de actualización:** de 0 segundos* a 24 horas (86.400 segundos). El valor predeterminado es 60 segundos (no se recomienda utilizar un intervalo menor, ya que la interfaz web de la alarma tiende a volverse inestable).
-*El valor `0` desactiva la actualización automática. El botón **Actualizar datos** permite forzar una sincronización manual en cualquier momento.
-Este valor puede modificarse dinámicamente posteriormente mediante una entidad `number`.
+**Intervalos de actualización:** dos intervalos, cada uno de 0 segundos* a 24 horas (86.400 segundos):
+- **alarma armada** (al menos una zona armada): 60 segundos por defecto (no se recomienda un intervalo menor, ya que la interfaz web de la alarma puede volverse inestable);
+- **alarma desarmada**: 900 segundos (15 min) por defecto, para ahorrar batería de la central.
+
+La integración cambia automáticamente entre ambos intervalos después de cada actualización.
+*El valor `0` desactiva la actualización automática. El botón **Actualizar datos** permite forzar una sincronización manual en cualquier momento. Ambos valores pueden modificarse dinámicamente mediante dos entidades `number`.
+
+> [!NOTE]
+> El armado y desarmado desde Home Assistant se detecta inmediatamente. Si la alarma se arma fuera de Home Assistant (teclado, mando a distancia o aplicación Somfy) mientras está desarmada, el cambio solo se detectará en la siguiente actualización (como máximo tras el intervalo de actualización con la alarma desarmada) o al pulsar el botón **Actualizar datos**.
 
 **Cuenta de Instalador (opcional):** introduce el nombre de usuario (por defecto `i`) y la contraseña del Instalador únicamente si deseas utilizar los switches `(PAUSA)` para pausar o reactivar elementos individualmente. El control normal de la alarma sigue utilizando la cuenta **Usuario**. La cuenta de Instalador también es necesaria para leer y sincronizar la fecha/hora y para los ajustes generales de la central descritos anteriormente.
 <a name="toc-section-5"></a>

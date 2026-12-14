@@ -36,7 +36,8 @@
           "night_zones": "Nachtzone(s) inschakelen",
           "home_zones": "Thuiszone(s) inschakelen",
           "arm_code": "Optionele 4-cijferige inschakelcode",
-          "scan_interval": "Vernieuwingsinterval in seconden — 0 schakelt automatische vernieuwing uit",
+          "scan_interval": "Vernieuwingsinterval bij ingeschakeld alarm, in seconden — 0 schakelt automatische vernieuwing uit",
+          "idle_scan_interval": "Vernieuwingsinterval bij uitgeschakeld alarm, in seconden — 0 schakelt automatische vernieuwing uit",
           "installer_username": "Gebruikersnaam installateur (optioneel)",
           "installer_password": "Wachtwoord installateur (optioneel)",
           "arm_code_required": "Code vereisen voor inschakelen (uitschakelen blijft beveiligd)"
@@ -219,7 +220,10 @@
     },
     "number": {
       "refresh_interval": {
-        "name": "Vernieuwingsinterval"
+        "name": "Interval alarm ingeschakeld"
+      },
+      "refresh_interval_idle": {
+        "name": "Interval alarm uitgeschakeld"
       },
       "entry_delay": {
         "name": "Inloopvertraging"

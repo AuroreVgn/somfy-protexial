@@ -2,17 +2,16 @@
 
 from __future__ import annotations
 
-from datetime import timedelta
 import logging
 
 from homeassistant.components.number import NumberEntity, NumberMode
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import CONF_SCAN_INTERVAL, EntityCategory, UnitOfTime
+from homeassistant.const import EntityCategory, UnitOfTime
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
-from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 
-from .const import API, COORDINATOR, DEVICE_INFO, DOMAIN, REFRESH_INTERVAL_STORE
+from .const import API, DEVICE_INFO, DOMAIN, MAX_SCAN_INTERVAL, POLLING
+from .polling import IntervalKind, PollingController
 from .somfy_exception import SomfyException
 
 _LOGGER = logging.getLogger(__name__)
@@ -28,11 +27,12 @@ async def async_setup_entry(
     api = data[API]
     entities: list[NumberEntity] = [
         SomfyRefreshIntervalNumber(
-            coordinator=data[COORDINATOR],
+            polling=data[POLLING],
             entry=entry,
             device_info=data[DEVICE_INFO],
-            store=data[REFRESH_INTERVAL_STORE],
+            kind=kind,
         )
+        for kind in ("active", "idle")
     ]
 
     if api.installer_username and api.installer_password:
@@ -54,55 +54,48 @@ async def async_setup_entry(
 
 
 class SomfyRefreshIntervalNumber(NumberEntity):
-    """Control the coordinator automatic refresh interval."""
+    """Control one of the coordinator automatic refresh intervals.
+
+    ``kind="active"`` is used while the alarm is armed, ``kind="idle"`` while
+    it is fully disarmed.
+    """
 
     _attr_has_entity_name = True
-    _attr_translation_key = "refresh_interval"
-    _attr_icon = "mdi:timer-refresh-outline"
     _attr_entity_category = EntityCategory.CONFIG
     _attr_native_min_value = 0
-    _attr_native_max_value = 86400
+    _attr_native_max_value = MAX_SCAN_INTERVAL
     _attr_native_step = 1
     _attr_native_unit_of_measurement = UnitOfTime.SECONDS
     _attr_mode = NumberMode.BOX
+    _attr_should_poll = False
 
     def __init__(
-        self, coordinator: DataUpdateCoordinator, entry: ConfigEntry, device_info, store
+        self,
+        polling: PollingController,
+        entry: ConfigEntry,
+        device_info,
+        kind: IntervalKind,
     ) -> None:
-        self._coordinator = coordinator
-        self._entry = entry
-        self._store = store
+        self._polling = polling
+        self._kind = kind
         self._attr_device_info = device_info
-        self._attr_unique_id = f"{entry.entry_id}_refresh_interval"
-        self._configured_interval = int(entry.data.get(CONF_SCAN_INTERVAL, 60))
+        if kind == "active":
+            # Keep the historical unique_id so the existing entity is preserved.
+            self._attr_unique_id = f"{entry.entry_id}_refresh_interval"
+            self._attr_translation_key = "refresh_interval"
+            self._attr_icon = "mdi:timer-refresh-outline"
+        else:
+            self._attr_unique_id = f"{entry.entry_id}_refresh_interval_idle"
+            self._attr_translation_key = "refresh_interval_idle"
+            self._attr_icon = "mdi:timer-sand"
 
-    async def async_added_to_hass(self) -> None:
-        await super().async_added_to_hass()
-        stored = await self._store.async_load()
-        if isinstance(stored, dict):
-            stored = stored.get("value")
-        try:
-            interval = int(stored)
-        except (TypeError, ValueError):
-            interval = self._configured_interval
-        if not self.native_min_value <= interval <= self.native_max_value:
-            interval = self._configured_interval
-        self._attr_native_value = interval
-        self._apply_interval(interval)
+    @property
+    def native_value(self) -> int:
+        return self._polling.get(self._kind)
 
     async def async_set_native_value(self, value: float) -> None:
-        interval = int(value)
-        self._attr_native_value = interval
-        self._apply_interval(interval)
-        await self._store.async_save({"value": interval})
+        await self._polling.async_set(self._kind, int(value))
         self.async_write_ha_state()
-
-    def _apply_interval(self, interval: int) -> None:
-        self._coordinator.update_interval = (
-            None if interval == 0 else timedelta(seconds=interval)
-        )
-        if self._coordinator.data is not None:
-            self._coordinator.async_set_updated_data(self._coordinator.data)
 
 
 class SomfyEntryDelayNumber(NumberEntity):

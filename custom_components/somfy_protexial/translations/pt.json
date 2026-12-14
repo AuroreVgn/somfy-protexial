@@ -36,7 +36,8 @@
           "night_zones": "Ativar zona(s) noturna(s)",
           "home_zones": "Ativar zona(s) em casa",
           "arm_code": "Código de ativação opcional de 4 dígitos",
-          "scan_interval": "Intervalo de atualização em segundos — 0 desativa a atualização automática",
+          "scan_interval": "Intervalo de atualização com o alarme ativado, em segundos — 0 desativa a atualização automática",
+          "idle_scan_interval": "Intervalo de atualização com o alarme desativado, em segundos — 0 desativa a atualização automática",
           "installer_username": "Nome de utilizador do instalador (opcional)",
           "installer_password": "Palavra-passe do instalador (opcional)",
           "arm_code_required": "Exigir código para ativar (a desativação continua protegida)"
@@ -219,7 +220,10 @@
     },
     "number": {
       "refresh_interval": {
-        "name": "Intervalo de atualização"
+        "name": "Intervalo alarme ativado"
+      },
+      "refresh_interval_idle": {
+        "name": "Intervalo alarme desativado"
       },
       "entry_delay": {
         "name": "Temporização de entrada"
