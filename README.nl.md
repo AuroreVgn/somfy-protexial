@@ -196,7 +196,7 @@ Wanneer **Installateur**-gegevens zijn ingesteld, kan de integratie ook verschil
 
 | Entiteit | Beschrijving | Somfy-parameter | Installateurscode vereist |
 | ------ | ----------- | --------------- | :---: |
-| `number.vernieuwingsinterval` | Ingangsvertraging van 1 tot 60 seconden | `tempoentree` | Ja |
+| `number.inloopvertraging` | Ingangsvertraging van 1 tot 60 seconden | `tempoentree` | Ja |
 | `switch.ding_dong_op_binnensirene` | Schakelt DING DONG op de binnensirene in of uit | `kiela` | Ja |
 | `switch.pieptoon_van_de_zender` | Schakelt de pieptoon op de zender in of uit | `bipontransmiter` | Ja |
 | `select.pieptoonniveau_van_de_sirenes` | Pieptoonniveau: Laag, Gemiddeld of Hoog | `biplevel` | Ja |
