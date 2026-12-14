@@ -109,18 +109,18 @@ The alarm panel interface language is independent from the language used by Home
 | Entity | Description | Installer code required |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
 | `alarm_control_panel.alarm` | Supports `armed_away`, `armed_home`, `armed_night` modes | No |
-| `cover.shutters` | Open, close and stop. Position control is not supported | No |
+| `cover.covers` | Open, close and stop. Position control is not supported | No |
 | `light.lights` | On/Off (state maintained by the integration. It cannot detect whether the lights were switched using another method such as a remote control, wall switch or another integration.) | No |
 | `binary_sensor.battery` | Aggregated battery status | No |
-| `binary_sensor.control_panel` | Control panel status | No |
-| `binary_sensor.radio_connection` | Radio communication status | No |
-| `binary_sensor.gsm_connection` | GSM communication status | No |
-| `binary_sensor.motion_detected` | Motion detection status | No |
-| `binary_sensor.door_or_window` | Door or window status | No |
+| `binary_sensor.motion` | Control panel status | No |
+| `binary_sensor.doors_or_windows` | Radio communication status | No |
+| `binary_sensor.selfprotection` | GSM communication status | No |
+| `binary_sensor.central_sensors_communication` | Motion detection status | No |
+| `binary_sensor.gsm_communication` | Door or window status | No |
 | `binary_sensor.camera` | Camera connection status | No |
-| `sensor.gsm_signal_5` | GSM signal strength (/5) | No |
-| `sensor.gsm_operator` | GSM operator | No |
-| `sensor.last_alarm_sync` | Last synchronization with the alarm (last value is restored after a restart) | No |
+| `sensor.gsm_provider` | GSM signal strength (/5) | No |
+| `sensor.gsm_signal_5` | GSM operator | No |
+| `sensor.last_sync` | Last synchronization with the alarm (last value is restored after a restart) | No |
 | `sensor.control_panel_date_and_time` | Last date and time read directly from the control panel (last value restored after a restart) | No |
 | `sensor.event_journal` | 10 most recent events from the control panel journal. The state is the latest event and the `events` attribute contains the detailed list | No |
 
@@ -154,14 +154,14 @@ Attributes are available in the **Details** panel.
 
 | Entity | Description | Installer code required |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `button.reset_alarm_faults` | Reset alarm faults (motion, intrusion, tamper) | No |
-| `button.reset_radio_connection_faults` | Reset radio communication faults between the control panel and sensors | No |
-| `button.reset_battery_faults` | Reset battery faults | No |
-| `button.refresh` | Refreshes the data from the control panel | No |
+| `button.refresh_data` | Reset alarm faults (motion, intrusion, tamper) | No |
+| `button.reset_battery_error` | Reset radio communication faults between the control panel and sensors | No |
+| `button.reset_alarm_error` | Reset battery faults | No |
+| `button.reset_radio_link_error` | Refreshes the data from the control panel | No |
 | `button.read_control_panel_date_and_time` | Reads the date and time currently stored in the control panel | Yes |
-| `button.synchronize_date_and_time` | Synchronizes the control panel date and time with Home Assistant local date and time | Yes |
-| `button.memory_open` * | **Open memory** — Puts the central unit into pause mode for up to 2 minutes for maintenance, including battery replacement; also allows device pairing. | Yes |
-| `button.memory_close` * | **Close memory** — Ends the central unit's memory/pause mode. | Yes |
+| `button.synchronize_control_panel_date_and_time` | Synchronizes the control panel date and time with Home Assistant local date and time | Yes |
+| `button.open_pairing_memory` * | **Open memory** — Puts the central unit into pause mode for up to 2 minutes for maintenance, including battery replacement; also allows device pairing. | Yes |
+| `button.close_pairing_memory` * | **Close memory** — Ends the central unit's memory/pause mode. | Yes |
 
 
 
@@ -198,11 +198,11 @@ When **Installer** credentials are configured, the integration can also read and
 
 | Entity | Description | Somfy parameter | Installer code required |
 | ------ | ----------- | --------------- | :---: |
-| `number.entry_delay` | Entry delay, from 1 to 60 seconds | `tempoentree` | Yes |
+| `number.refresh_interval` | Entry delay, from 1 to 60 seconds | `tempoentree` | Yes |
 | `switch.ding_dong_on_indoor_siren` | Enables or disables DING DONG on the indoor siren | `kiela` | Yes |
 | `switch.transmitter_beep` | Enables or disables the transmitter beep | `bipontransmiter` | Yes |
 | `select.siren_beep_level` | Siren beep level: Low, Medium or High | `biplevel` | Yes |
-| `select.siren_ringing_level` | Siren ringing level: Low, Medium or High | `sirenlevel` | Yes |
+| `select.siren_sound_level` | Siren ringing level: Low, Medium or High | `sirenlevel` | Yes |
 
 Changes are made using the **Installer** account. Before each write, the integration reads the current control panel configuration form and changes only the requested setting in order to preserve all other settings.
 
