@@ -12,6 +12,7 @@
 
 > [!NOTE]
 > 📚 La documentazione dettagliata del progetto è disponibile nella [Wiki](https://github.com/AuroreVgn/somfy-protexial/wiki), attualmente mantenuta in francese.
+> Questo README è stato tradotto con l’aiuto dell’IA. Il README in francese è la versione di riferimento.
 
 ## 🏠 I miei progetti Home Assistant
 
