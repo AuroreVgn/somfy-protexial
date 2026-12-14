@@ -198,7 +198,7 @@ Se as credenciais de **Instalador** estiverem configuradas, a integração tamb�
 
 | Entidade | Descrição | Parâmetro Somfy | Código de instalador necessário |
 | ------ | ----------- | --------------- | :---: |
-| `number.intervalo_de_atualizacao` | Temporização de entrada, de 1 a 60 segundos | `tempoentree` | Sim |
+| `number.temporizacao_de_entrada` | Temporização de entrada, de 1 a 60 segundos | `tempoentree` | Sim |
 | `switch.ding_dong_na_sirene_interior` | Ativa ou desativa o DING DONG na sirene interior | `kiela` | Sim |
 | `switch.sinal_sonoro_do_transmissor` | Ativa ou desativa o bip do transmissor | `bipontransmiter` | Sim |
 | `select.nivel_dos_sinais_sonoros_das_sirenes` | Nível dos bips: Baixo, Médio ou Alto | `biplevel` | Sim |
