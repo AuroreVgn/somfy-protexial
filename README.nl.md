@@ -53,7 +53,7 @@ Als je deze integratie nuttig vindt en de ontwikkeling en het onderhoud ervan wi
 De belangrijkste doelstellingen van deze integratie zijn:
 
 - anticiperen op de **uitschakeling van het 2G-netwerk** door een betrouwbaar alternatief te bieden zonder het volledige alarmsysteem te hoeven vervangen. Inbraakmeldingen (of meldingen van andere gebeurtenissen) kunnen rechtstreeks via Home Assistant en de smartphone-app worden verzonden, inclusief kritieke meldingen (die ook doorkomen wanneer de telefoon op stil staat).
-- rekening houden met de [**uitschakeling van de Somfy Protexial-/Protexiom-servers**](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/223), hoewel de verwachte impact zeer beperkt is.
+- rekening houden met de **uitschakeling van de Somfy Protexial-/Protexiom-servers**, hoewel de verwachte impact zeer beperkt is.
 
 Deze integratie maakt het mogelijk Somfy Protexial-, Protexiom- en Protexial IO-alarmcentrales met Home Assistant te verbinden.
 
