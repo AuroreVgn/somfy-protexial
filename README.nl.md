@@ -106,19 +106,19 @@ De taal van de webinterface van de centrale staat los van de taal die in Home As
 
 | Entiteit | Beschrijving | Installateurscode vereist |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `alarm_control_panel.alarme` | Ondersteunt de modi `armed_away`, `armed_home` en `armed_night` | Nee |
-| `cover.volets` | Openen, sluiten en stoppen. Positieregeling wordt niet ondersteund. | Nee |
-| `light.lumieres` | Aan/uit (de status wordt door de integratie bijgehouden. Er kan niet worden vastgesteld of de verlichting via een afstandsbediening, schakelaar of een andere integratie is bediend). | Nee |
-| `binary_sensor.batterie` | Gecombineerde batterijstatus | Nee |
-| `binary_sensor.boitier` | Status van de alarmcentrale | Nee |
-| `binary_sensor.communication_radio` | Status van de radioverbinding | Nee |
-| `binary_sensor.communication_gsm` | Status van de GSM-verbinding | Nee |
-| `binary_sensor.mouvement_detecte` | Status van bewegingsdetectie | Nee |
-| `binary_sensor.porte_ou_fenetre` | Status van deuren en ramen | Nee |
+| `alarm_control_panel.alarm` | Ondersteunt de modi `armed_away`, `armed_home` en `armed_night` | Nee |
+| `cover.rolluiken` | Openen, sluiten en stoppen. Positieregeling wordt niet ondersteund. | Nee |
+| `light.verlichting` | Aan/uit (de status wordt door de integratie bijgehouden. Er kan niet worden vastgesteld of de verlichting via een afstandsbediening, schakelaar of een andere integratie is bediend). | Nee |
+| `binary_sensor.batterij` | Gecombineerde batterijstatus | Nee |
+| `binary_sensor.alarmcentrale` | Status van de alarmcentrale | Nee |
+| `binary_sensor.radioverbinding` | Status van de radioverbinding | Nee |
+| `binary_sensor.gsm_verbinding` | Status van de GSM-verbinding | Nee |
+| `binary_sensor.beweging_gedetecteerd` | Status van bewegingsdetectie | Nee |
+| `binary_sensor.deur_of_raam` | Status van deuren en ramen | Nee |
 | `binary_sensor.camera` | Status van de cameraverbinding | Nee |
-| `sensor.signal_gsm_5` | GSM-signaalsterkte (/5) | Nee |
-| `sensor.operateur_gsma` | GSM-provider | Nee |
-| `sensor.alarme_derniere_sync` | Laatste synchronisatie met het alarm (de laatste waarde wordt na een herstart hersteld) | Nee |
+| `sensor.gsm_signaal_5` | GSM-signaalsterkte (/5) | Nee |
+| `sensor.gsm_provider` | GSM-provider | Nee |
+| `sensor.laatste_alarmsynchronisatie` | Laatste synchronisatie met het alarm (de laatste waarde wordt na een herstart hersteld) | Nee |
 | `sensor.datum_en_tijd_van_de_centrale` | Laatste datum en tijd die rechtstreeks uit de centrale zijn gelezen (laatste waarde wordt na een herstart hersteld) | Nee |
 | `sensor.gebeurtenissenlogboek` | De 10 meest recente gebeurtenissen uit het logboek van de centrale. De status is de laatste gebeurtenis en het attribuut `events` bevat de gedetailleerde lijst | Nee |
 
@@ -133,11 +133,11 @@ De taal van de webinterface van de centrale staat los van de taal die in Home As
 | `binary_sensor.dm_image_mvt_xxx` | Bewegingsmelder met beeldopname - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
 | `binary_sensor.dm_mvt_xxx` | Bewegingsmelder - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
 | `binary_sensor.tr_tel_xxx` | Alarmcentrale - Attributen: batterij, verbinding met de centrale, fout, sabotage | Nee | Niet beschikbaar |
-| `binary_sensor.clavier_clv_xxx` | Toetsenbord - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.toetsenbord_clv_xxx` | Toetsenbord - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
 | `binary_sensor.cl_lcd_clv_xxx` | LCD-toetsenbord - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
 | `binary_sensor.sir_ext_xxx` | Buitensirene - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
 | `binary_sensor.sir_int_xxx` | Binnensirene - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
-| `binary_sensor.d_fumee_fumee_xxx` | Rookmelder - Attributen: batterij, verbinding met de centrale, fout, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.rookmelder_xxx` | Rookmelder - Attributen: batterij, verbinding met de centrale, fout, gepauzeerd | Nee | Ja, indien ondersteund |
 | `binary_sensor.tc_multi_tlcmd_xxx` | Meerkanaals afstandsbediening - Attributen: verbinding met de centrale, gepauzeerd | Nee | Ja, indien ondersteund |
 | `binary_sensor.tc_4_tlcmd_xxx` | Afstandsbediening voor meerdere alarmzones - Attributen: verbinding met de centrale, gepauzeerd | Nee | Ja, indien ondersteund |
 | `binary_sensor.badge_bdg_axxx` | RFID-badge - Attributen: verbinding met de centrale, gepauzeerd | Nee | Ja, indien ondersteund |
@@ -152,9 +152,9 @@ De attributen zijn zichtbaar in het menu **"Details"**.
 
 | Entiteit | Beschrijving | Installateurscode vereist |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `button.reinitialiser_defaut_alarme` | Alarmfouten resetten (beweging, opening en sabotage) | Nee |
-| `button.reinitialiser_defaut_liaison_radio` | Radioverbindingsfouten tussen de centrale en de sensoren resetten | Nee |
-| `button.reinitialiser_defaut_piles` | Batterijfouten resetten | Nee |
+| `button.alarmstoringen_resetten` | Alarmfouten resetten (beweging, opening en sabotage) | Nee |
+| `button.fout_radioverbinding_resetten` | Radioverbindingsfouten tussen de centrale en de sensoren resetten | Nee |
+| `button.batterijfouten_resetten` | Batterijfouten resetten | Nee |
 | `button.refresh` | Werkt de gegevens van de centrale bij | Nee |
 | `button.datum_en_tijd_van_de_centrale_lezen` | Leest de datum en tijd die momenteel in de centrale zijn opgeslagen | Ja |
 | `button.datum_en_tijd_synchroniseren` | Synchroniseert datum en tijd van de centrale met de lokale datum en tijd van Home Assistant | Ja |
