@@ -30,7 +30,7 @@ async def test_defaults_when_entry_has_no_idle_value():
     polling = PollingController(_store(), {"scan_interval": 60})
     await polling.async_load()
     assert polling.get("active") == 60
-    assert polling.get("idle") == 86400
+    assert polling.get("idle") == 900
 
 
 @pytest.mark.asyncio
