@@ -284,9 +284,15 @@ Die verschiedenen Scharfschaltungsmodi basieren auf den in der Somfy-Zentrale ko
 
 **Scharf-/Unscharf-Code:** Wenn Sie einen Code angeben, bleibt er zum Unscharfschalten immer erforderlich. Mit der Option **Code zum Scharfschalten erforderlich** können Sie festlegen, ob er auch beim Scharfschalten eingegeben werden muss.
 
-**Aktualisierungsintervall:** von 0 Sekunden* bis 24 Stunden (86.400 Sekunden). Standardwert: 60 Sekunden (ein kürzeres Intervall wird nicht empfohlen, da die Weboberfläche der Alarmanlage sonst instabil werden kann).
-*Der Wert `0` deaktiviert die automatische Aktualisierung. Mit der Schaltfläche **Daten aktualisieren** kann jederzeit eine manuelle Synchronisierung erzwungen werden.
-Dieser Wert kann anschließend über eine `number`-Entität dynamisch geändert werden.
+**Aktualisierungsintervalle:** zwei Intervalle, jeweils von 0 Sekunden* bis 24 Stunden (86.400 Sekunden):
+- **scharfgeschaltet** (mindestens eine Zone scharf): Standardwert 60 Sekunden (ein kürzeres Intervall wird nicht empfohlen, da die Weboberfläche der Alarmanlage instabil werden kann);
+- **unscharfgeschaltet**: Standardwert 900 Sekunden (15 Minuten), um die Batterien der Zentrale zu schonen.
+
+Die Integration wechselt nach jeder Aktualisierung automatisch zwischen diesen beiden Intervallen.
+*Der Wert `0` deaktiviert die automatische Aktualisierung. Mit der Schaltfläche **Daten aktualisieren** kann jederzeit eine manuelle Synchronisierung erzwungen werden. Beide Werte können anschließend dynamisch über zwei `number`-Entitäten geändert werden.
+
+> [!NOTE]
+> Das Scharf- und Unscharfschalten über Home Assistant wird sofort übernommen. Wird die Alarmanlage im unscharfen Zustand außerhalb von Home Assistant (über Tastatur, Fernbedienung oder Somfy-App) scharfgeschaltet, wird dies erst bei der nächsten Aktualisierung erkannt (spätestens nach Ablauf des Intervalls für den unscharfgeschalteten Zustand) oder durch Betätigen der Schaltfläche **Daten aktualisieren**.
 
 **Installateur-Konto (optional):** Benutzername (Standard: `i`) und Passwort des Installateurs nur eintragen, wenn die `(PAUSE)`-Schalter zum Pausieren oder Reaktivieren einzelner Elemente verwendet werden sollen. Die normale Alarmsteuerung verwendet weiterhin das **Benutzer**-Konto. Das Installateur-Konto wird außerdem zum Lesen und Synchronisieren von Datum/Uhrzeit sowie für die oben beschriebenen allgemeinen Zentraleneinstellungen benötigt.
 <a name="toc-section-5"></a>
