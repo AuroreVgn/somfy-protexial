@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "debugpy: Attach Local",
+      "name": "debugpy: Attach Docker",
       "type": "debugpy",
       "request": "attach",
       "connect": {
@@ -12,8 +12,8 @@
       },
       "pathMappings": [
         {
-          "localRoot": "${workspaceFolder}",
-          "remoteRoot": "."
+          "localRoot": "${workspaceFolder}/custom_components/somfy_protexial",
+          "remoteRoot": "/config/custom_components/somfy_protexial"
         }
       ],
     }

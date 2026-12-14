@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Start a local Home Assistant (Docker) with this integration loaded.
+# Override the version with: HA_VERSION=2026.12.2 scripts/develop
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+exec docker compose up "$@"
