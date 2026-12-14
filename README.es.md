@@ -195,7 +195,7 @@ El valor seleccionado se conserva después de recargar la integración o reinici
 
 Si se configuran las credenciales de **Instalador**, la integración también permite leer y modificar varios ajustes generales de la central desde Home Assistant. Las entidades solo se crean si el ajuste correspondiente está disponible en la central.
 
-| Entité | Description | Paramètre Somfy | Código de instalador necesario |
+| Entidad | Descripción | Parámetro Somfy | Código de instalador necesario |
 | ------ | ----------- | --------------- | :---: |
 | `number.temporizacion_de_entrada` | Temporización de entrada, de 1 a 60 segundos | `tempoentree` | Sí |
 | `switch.ding_dong_en_sirena_interior` | Activa o desactiva DING DONG en la sirena interior | `kiela` | Sí |
