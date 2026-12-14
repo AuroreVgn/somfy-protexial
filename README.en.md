@@ -55,7 +55,7 @@ If you find this integration useful and would like to support its development an
 The main objectives of this integration are to anticipate:
 
 - the **shutdown of the 2G network** by providing a reliable alternative without having to replace the entire alarm system, allowing intrusion (or any other) alerts to be sent directly through Home Assistant and the smartphone application, including critical notifications (i.e. notifications that bypass silent mode).
-- the [**shutdown of the Somfy Protexial/Protexiom servers**](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/223) (although the impact is expected to be very limited).
+- the **shutdown of the Somfy Protexial/Protexiom servers** (although the impact is expected to be very limited).
 
 This integration provides an interface with Somfy Protexial, Protexiom and Protexial IO alarm control panels.
 
