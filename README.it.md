@@ -197,7 +197,7 @@ Se sono configurate le credenziali **Installatore**, l’integrazione consente a
 
 | Entità | Descrizione | Parametro Somfy | Codice installatore richiesto |
 | ------ | ----------- | --------------- | :---: |
-| `number.intervallo_di_aggiornamento` | Ritardo di ingresso, da 1 a 60 secondi | `tempoentree` | Sì |
+| `number.ritardo_di_ingresso` | Ritardo di ingresso, da 1 a 60 secondi | `tempoentree` | Sì |
 | `switch.ding_dong_sulla_sirena_interna` | Attiva o disattiva DING DONG sulla sirena interna | `kiela` | Sì |
 | `switch.segnale_acustico_del_trasmettitore` | Attiva o disattiva il segnale acustico del trasmettitore | `bipontransmiter` | Sì |
 | `select.livello_dei_segnali_acustici_delle_sirene` | Livello dei bip: Basso, Medio o Alto | `biplevel` | Sì |
