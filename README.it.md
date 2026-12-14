@@ -111,14 +111,14 @@ La lingua dell'interfaccia web della centrale è indipendente dalla lingua utili
 | `cover.tapparelle` | Apertura, chiusura e arresto. Il controllo della posizione non è supportato. | No |
 | `light.luci` | Accensione/spegnimento (lo stato viene mantenuto dall'integrazione. Non è possibile sapere se le luci sono state controllate tramite telecomando, interruttore o un'altra integrazione). | No |
 | `binary_sensor.batteria` | Stato aggregato delle batterie | No |
-| `binary_sensor.movimento` | Stato della centrale | No |
-| `binary_sensor.porte_o_finestre` | Stato della comunicazione radio | No |
-| `binary_sensor.autoprotezione` | Stato della comunicazione GSM | No |
-| `binary_sensor.comunicazione_centrale_sensori` | Stato del rilevamento di movimento | No |
-| `binary_sensor.comunicazione_gsm` | Stato di porte e finestre | No |
+| `binary_sensor.autoprotezione` | Stato della centrale | No |
+| `binary_sensor.comunicazione_centrale_sensori` | Stato della comunicazione radio | No |
+| `binary_sensor.comunicazione_gsm` | Stato della comunicazione GSM | No |
+| `binary_sensor.movimento` | Stato del rilevamento di movimento | No |
+| `binary_sensor.porte_o_finestre` | Stato di porte e finestre | No |
 | `binary_sensor.telecamera` | Stato della connessione della telecamera | No |
-| `sensor.operatore_gsm` | Intensità del segnale GSM (/5) | No |
-| `sensor.segnale_gsm_5` | Operatore GSM | No |
+| `sensor.segnale_gsm_5` | Intensità del segnale GSM (/5) | No |
+| `sensor.operatore_gsm` | Operatore GSM | No |
 | `sensor.ultima_sincronizzazione` | Ultima sincronizzazione con l'allarme (l'ultimo valore viene ripristinato dopo un riavvio) | No |
 | `sensor.data_e_ora_della_centrale` | Ultima data e ora lette direttamente dalla centrale (l’ultimo valore viene ripristinato dopo un riavvio) | No |
 | `sensor.registro_eventi` | I 10 eventi più recenti del registro della centrale. Lo stato corrisponde all’ultimo evento e l’attributo `events` contiene l’elenco dettagliato | No |
@@ -153,10 +153,10 @@ Gli attributi sono visibili nel menu **"Dettagli"**.
 
 | Entità | Descrizione | Codice installatore richiesto |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `button.aggiorna_dati` | Ripristina gli errori di allarme (movimento, apertura e manomissione) | No |
-| `button.reimposta_errore_batterie` | Ripristina gli errori di comunicazione radio tra la centrale e i sensori | No |
-| `button.reimposta_errore_allarme` | Ripristina gli errori delle batterie | No |
-| `button.reimposta_errore_collegamento_radio` | Aggiorna i dati della centrale | No |
+| `button.reimposta_errore_allarme` | Ripristina gli errori di allarme (movimento, apertura e manomissione) | No |
+| `button.reimposta_errore_collegamento_radio` | Ripristina gli errori di comunicazione radio tra la centrale e i sensori | No |
+| `button.reimposta_errore_batterie` | Ripristina gli errori delle batterie | No |
+| `button.aggiorna_dati` | Aggiorna i dati della centrale | No |
 | `button.leggi_data_e_ora_della_centrale` | Legge la data e l’ora attualmente memorizzate nella centrale | Sì |
 | `button.sincronizza_data_e_ora_della_centrale` | Sincronizza data e ora della centrale con data e ora locali di Home Assistant | Sì |
 | `button.apri_memoria_di_abbinamento` * | **Apertura della memoria** — Mette la centrale in pausa per 2 minuti per la manutenzione, come la sostituzione delle batterie; permette anche l'abbinamento di nuovi dispositivi. | Sì |
