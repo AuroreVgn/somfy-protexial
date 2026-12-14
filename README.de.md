@@ -34,7 +34,7 @@ Wenn diese Integration für dich nützlich ist und du ihre Entwicklung und Pfleg
 
 ## 📑 Inhaltsverzeichnis
 
-- [ℹ️ Über diese Integration](#toc-section-1)
+- [ℹ️ Über diese Integration](#toc-section-2)
 - [📦 Installation](#toc-section-3)
 - [⚙️ Konfiguration](#toc-section-4)
 - [⚠️ Hinweise](#toc-section-5)
@@ -42,6 +42,8 @@ Wenn diese Integration für dich nützlich ist und du ihre Entwicklung und Pfleg
 - [🙏 Danksagung](#toc-section-7)
 
 <a name="toc-section-1"></a>
+
+## ℹ️ Über diese Integration
 
 <a name="toc-section-2"></a>
 
