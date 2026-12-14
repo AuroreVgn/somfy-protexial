@@ -284,9 +284,15 @@ De verschillende inschakelmodi zijn gebaseerd op de zones die in de Somfy-alarmc
 
 **In-/uitschakelcode:** als je een code opgeeft, blijft deze altijd vereist voor het uitschakelen. Met de optie **Code vereisen voor inschakelen** kun je kiezen of de code ook bij het inschakelen moet worden ingevoerd.
 
-**Vernieuwingsinterval:** van 0 seconden* tot 24 uur (86.400 seconden). Standaard 60 seconden (een korter interval wordt niet aanbevolen, omdat de webinterface van het alarm dan instabiel kan worden).
-*De waarde `0` schakelt automatisch vernieuwen uit. Met de knop **Gegevens vernieuwen** kan op elk moment handmatig een synchronisatie worden uitgevoerd.
-Deze waarde kan daarna dynamisch worden gewijzigd via een `number`-entiteit.
+**Vernieuwingsintervallen:** twee intervallen, elk van 0 seconden* tot 24 uur (86.400 seconden):
+- **alarm ingeschakeld** (ten minste één zone ingeschakeld): standaard 60 seconden (een korter interval wordt niet aanbevolen, omdat de webinterface van het alarm instabiel kan worden);
+- **alarm uitgeschakeld**: standaard 900 seconden (15 min), om het batterijverbruik van de centrale te beperken.
+
+De integratie schakelt na elke vernieuwing automatisch tussen beide intervallen.
+*De waarde `0` schakelt automatisch vernieuwen uit. Met de knop **Gegevens vernieuwen** kan op elk moment handmatig een synchronisatie worden uitgevoerd. Beide waarden kunnen daarna dynamisch worden gewijzigd via twee `number`-entiteiten.
+
+> [!NOTE]
+> In- en uitschakelen via Home Assistant wordt onmiddellijk verwerkt. Als het alarm buiten Home Assistant wordt ingeschakeld (via het toetsenbord, een afstandsbediening of de Somfy-app) terwijl het uitgeschakeld is, wordt de wijziging pas bij de volgende vernieuwing gedetecteerd (uiterlijk na het interval voor de uitgeschakelde status) of wanneer je op **Gegevens vernieuwen** drukt.
 
 **Installateur-account (optioneel):** vul de gebruikersnaam (standaard `i`) en het wachtwoord van de Installateur alleen in als je de `(PAUZE)`-schakelaars wilt gebruiken om afzonderlijke elementen te pauzeren of opnieuw te activeren. De normale alarmbediening blijft het **Gebruiker**-account gebruiken. Het Installateur-account is ook vereist voor het lezen en synchroniseren van datum/tijd en voor de hierboven beschreven algemene instellingen van de centrale.
 <a name="toc-section-5"></a>
