@@ -155,9 +155,9 @@ Gli attributi sono visibili nel menu **"Dettagli"**.
 | `button.reinitialiser_defaut_alarme` | Ripristina gli errori di allarme (movimento, apertura e manomissione) | No |
 | `button.reinitialiser_defaut_liaison_radio` | Ripristina gli errori di comunicazione radio tra la centrale e i sensori | No |
 | `button.reinitialiser_defaut_piles` | Ripristina gli errori delle batterie | No |
-| `button.reresh` |  | No |
-| `button.leggi_data_e_ora_della_centrale` | Legge la data e l’ora attualmente memorizzate nella centrale | No |
-| `button.sincronizza_data_e_ora` | Sincronizza data e ora della centrale con data e ora locali di Home Assistant | No |
+| `button.refresh` | Aggiorna i dati della centrale | No |
+| `button.leggi_data_e_ora_della_centrale` | Legge la data e l’ora attualmente memorizzate nella centrale | Sì |
+| `button.sincronizza_data_e_ora` | Sincronizza data e ora della centrale con data e ora locali di Home Assistant | Sì |
 | `button.memory_open` * | **Apertura della memoria** — Mette la centrale in pausa per 2 minuti per la manutenzione, come la sostituzione delle batterie; permette anche l'abbinamento di nuovi dispositivi. | Sì |
 | `button.memory_close` * | **Chiusura della memoria** — Termina la modalità memoria/pausa della centrale. | Sì |
 
