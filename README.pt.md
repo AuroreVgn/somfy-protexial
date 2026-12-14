@@ -173,7 +173,7 @@ Se as credenciais de **Instalador** estiverem configuradas, a integração cria 
 - **ON**: elemento ativo
 - **OFF**: elemento em pausa
 O comando utiliza temporariamente a conta **Instalador** e depois volta a ligar automaticamente a conta **Utilizador**.
-A página *Lista de elementos* do utilizador **Instalador** é detetada com fallback entre `/fr/i_listelmt.htm` e `/i_listelmt.htm` para melhorar a compatibilidade entre gerações de centrais.
+A página *Lista de elementos* do utilizador **Instalador** é detetada com um mecanismo alternativo entre `/fr/i_listelmt.htm` e `/i_listelmt.htm` para melhorar a compatibilidade entre gerações de centrais.
 
 ⚠️ Se o URL da sua central for diferente, informe-me para que eu possa atualizar a integração.
 
@@ -195,7 +195,7 @@ O valor selecionado é mantido após recarregar a integração ou reiniciar o Ho
 
 Se as credenciais de **Instalador** estiverem configuradas, a integração também permite ler e alterar várias definições gerais da central através do Home Assistant. As entidades só são criadas se a definição correspondente estiver disponível na central.
 
-| Entité | Description | Paramètre Somfy | Código de instalador necessário |
+| Entidade | Descrição | Parâmetro Somfy | Código de instalador necessário |
 | ------ | ----------- | --------------- | :---: |
 | `number.temporizacao_de_entrada` | Temporização de entrada, de 1 a 60 segundos | `tempoentree` | Sim |
 | `switch.ding_dong_na_sirene_interior` | Ativa ou desativa o DING DONG na sirene interior | `kiela` | Sim |
