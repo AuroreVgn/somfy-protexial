@@ -184,7 +184,7 @@ De pictogrammen komen overeen met die van de bijbehorende binaire sensoren.
 | --- | :---: |
 | Alleen compatibele elementen | **Ja** |
 
-#### 🔄 Dynamisch vernieuwingsinterval:
+#### 🔄 Dynamische vernieuwingsintervallen:
 De vernieuwingsintervallen voor de ingeschakelde en uitgeschakelde alarmstatus zijn ook beschikbaar als twee `number`-entiteiten. De waarden kunnen rechtstreeks via de interface of door een automatisering worden gewijzigd om dynamisch aan te passen hoe vaak de centrale wordt uitgelezen en zo het [batterijverbruik te beperken](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 De gekozen waarde blijft behouden na het herladen van de integratie of een herstart van Home Assistant.
