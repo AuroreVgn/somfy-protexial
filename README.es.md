@@ -110,14 +110,14 @@ El idioma de la interfaz web de la central es independiente del idioma utilizado
 | `cover.persianas` | Abrir, cerrar y detener. No admite control de posición. | No |
 | `light.luces` | Encendido/apagado (el estado es mantenido por la integración. No es posible detectar si las luces se han encendido o apagado mediante un mando a distancia, un interruptor u otra integración). | No |
 | `binary_sensor.bateria` | Estado agregado de las baterías | No |
-| `binary_sensor.movimiento` | Estado de la central | No |
-| `binary_sensor.puertas_o_ventanas` | Estado de la comunicación por radio | No |
-| `binary_sensor.autoproteccion` | Estado de la comunicación GSM | No |
-| `binary_sensor.comunicacion_central_sensores` | Estado de detección de movimiento | No |
-| `binary_sensor.comunicacion_gsm` | Estado de puertas y ventanas | No |
+| `binary_sensor.autoproteccion` | Estado de la central | No |
+| `binary_sensor.comunicacion_central_sensores` | Estado de la comunicación por radio | No |
+| `binary_sensor.comunicacion_gsm` | Estado de la comunicación GSM | No |
+| `binary_sensor.movimiento` | Estado de detección de movimiento | No |
+| `binary_sensor.puertas_o_ventanas` | Estado de puertas y ventanas | No |
 | `binary_sensor.camara` | Estado de conexión de la cámara | No |
-| `sensor.operador_gsm` | Intensidad de la señal GSM (/5) | No |
-| `sensor.senal_gsm_5` | Operador GSM | No |
+| `sensor.senal_gsm_5` | Intensidad de la señal GSM (/5) | No |
+| `sensor.operador_gsm` | Operador GSM | No |
 | `sensor.ultima_sincronizacion` | Última sincronización con la alarma (el último valor se restaura después de un reinicio) | No |
 | `sensor.fecha_y_hora_de_la_central` | Última fecha y hora leídas directamente de la central (el último valor se restaura después de un reinicio) | No |
 | `sensor.registro_de_eventos` | Los 10 eventos más recientes del registro de la central. El estado corresponde al último evento y el atributo `events` contiene la lista detallada | No |
@@ -152,10 +152,10 @@ Los atributos pueden consultarse en el menú **"Detalles"**.
 
 | Entidad | Descripción | Código de instalador necesario |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `button.actualizar_datos` | Restablecer los fallos de alarma (movimiento, apertura y sabotaje) | No |
-| `button.restablecer_fallo_de_baterias` | Restablecer los fallos de comunicación por radio entre la central y los sensores | No |
-| `button.restablecer_fallo_de_alarma` | Restablecer los fallos de batería | No |
-| `button.restablecer_fallo_del_enlace_de_radio` | Actualiza los datos de la central | No |
+| `button.restablecer_fallo_de_alarma` | Restablecer los fallos de alarma (movimiento, apertura y sabotaje) | No |
+| `button.restablecer_fallo_del_enlace_de_radio` | Restablecer los fallos de comunicación por radio entre la central y los sensores | No |
+| `button.restablecer_fallo_de_baterias` | Restablecer los fallos de batería | No |
+| `button.actualizar_datos` | Actualiza los datos de la central | No |
 | `button.leer_la_fecha_y_la_hora_de_la_central` | Lee la fecha y la hora almacenadas actualmente en la central | Sí |
 | `button.sincronizar_la_fecha_y_la_hora_de_la_central` | Sincroniza la fecha y la hora de la central con la fecha y hora locales de Home Assistant | Sí |
 | `button.abrir_memoria_de_emparejamiento` * | **Apertura de memoria** — Pone la central en pausa durante 2 minutos para mantenimiento, como el cambio de pilas; también permite emparejar nuevos dispositivos. | Sí |
