@@ -110,14 +110,14 @@ De taal van de webinterface van de centrale staat los van de taal die in Home As
 | `cover.rolluiken` | Openen, sluiten en stoppen. Positieregeling wordt niet ondersteund. | Nee |
 | `light.lichten` | Aan/uit (de status wordt door de integratie bijgehouden. Er kan niet worden vastgesteld of de verlichting via een afstandsbediening, schakelaar of een andere integratie is bediend). | Nee |
 | `binary_sensor.batterij` | Gecombineerde batterijstatus | Nee |
-| `binary_sensor.beweging` | Status van de alarmcentrale | Nee |
-| `binary_sensor.deuren_of_ramen` | Status van de radioverbinding | Nee |
-| `binary_sensor.sabotagebeveiliging` | Status van de GSM-verbinding | Nee |
-| `binary_sensor.communicatie_centrale_sensoren` | Status van bewegingsdetectie | Nee |
-| `binary_sensor.gsm_communicatie` | Status van deuren en ramen | Nee |
+| `binary_sensor.sabotagebeveiliging` | Status van de alarmcentrale | Nee |
+| `binary_sensor.communicatie_centrale_sensoren` | Status van de radioverbinding | Nee |
+| `binary_sensor.gsm_communicatie` | Status van de GSM-verbinding | Nee |
+| `binary_sensor.beweging` | Status van bewegingsdetectie | Nee |
+| `binary_sensor.deuren_of_ramen` | Status van deuren en ramen | Nee |
 | `binary_sensor.camera` | Status van de cameraverbinding | Nee |
-| `sensor.gsm_provider` | GSM-signaalsterkte (/5) | Nee |
-| `sensor.gsm_signaal_5` | GSM-provider | Nee |
+| `sensor.gsm_signaal_5` | GSM-signaalsterkte (/5) | Nee |
+| `sensor.gsm_provider` | GSM-provider | Nee |
 | `sensor.laatste_synchronisatie` | Laatste synchronisatie met het alarm (de laatste waarde wordt na een herstart hersteld) | Nee |
 | `sensor.datum_en_tijd_van_de_centrale` | Laatste datum en tijd die rechtstreeks uit de centrale zijn gelezen (laatste waarde wordt na een herstart hersteld) | Nee |
 | `sensor.gebeurtenissenlogboek` | De 10 meest recente gebeurtenissen uit het logboek van de centrale. De status is de laatste gebeurtenis en het attribuut `events` bevat de gedetailleerde lijst | Nee |
@@ -152,10 +152,10 @@ De attributen zijn zichtbaar in het menu **"Details"**.
 
 | Entiteit | Beschrijving | Installateurscode vereist |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `button.gegevens_vernieuwen` | Alarmfouten resetten (beweging, opening en sabotage) | Nee |
-| `button.batterijfout_resetten` | Radioverbindingsfouten tussen de centrale en de sensoren resetten | Nee |
-| `button.alarmfout_resetten` | Batterijfouten resetten | Nee |
-| `button.radioverbindingsfout_resetten` | Werkt de gegevens van de centrale bij | Nee |
+| `button.alarmfout_resetten` | Alarmfouten resetten (beweging, opening en sabotage) | Nee |
+| `button.radioverbindingsfout_resetten` | Radioverbindingsfouten tussen de centrale en de sensoren resetten | Nee |
+| `button.batterijfout_resetten` | Batterijfouten resetten | Nee |
+| `button.gegevens_vernieuwen` | Werkt de gegevens van de centrale bij | Nee |
 | `button.datum_en_tijd_van_de_centrale_lezen` | Leest de datum en tijd die momenteel in de centrale zijn opgeslagen | Ja |
 | `button.datum_en_tijd_van_de_centrale_synchroniseren` | Synchroniseert datum en tijd van de centrale met de lokale datum en tijd van Home Assistant | Ja |
 | `button.koppelgeheugen_openen` * | **Geheugen openen** — Zet de centrale 2 minuten in de pauzestand voor onderhoud, zoals het vervangen van batterijen; maakt ook het koppelen van nieuwe apparaten mogelijk. | Ja |
