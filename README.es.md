@@ -53,7 +53,7 @@ Si esta integración te resulta útil y deseas apoyar su desarrollo y mantenimie
 Los principales objetivos de esta integración son anticiparse a:
 
 - el **apagado de la red 2G**, proporcionando una alternativa fiable sin necesidad de sustituir todo el sistema de alarma, permitiendo recibir alertas de intrusión (u otros eventos) directamente en Home Assistant y en la aplicación móvil mediante notificaciones críticas (es decir, notificaciones que suenan incluso con el teléfono en silencio).
-- el [**cierre de los servidores de Somfy Protexial/Protexiom**](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/223) (aunque se espera que el impacto sea muy limitado).
+- el **cierre de los servidores de Somfy Protexial/Protexiom** (aunque se espera que el impacto sea muy limitado).
 
 Esta integración proporciona la comunicación con las centrales de alarma Somfy Protexial, Protexiom y Protexial IO.
 
