@@ -58,7 +58,7 @@ The main objectives of this integration are to anticipate:
 
 This integration provides an interface with Somfy Protexial, Protexiom and Protexial IO alarm control panels.
 
-Tested models:
+### Tested models
 
 | Model | Status | Element pause |
 | -------------- | ------------------ | ------------------ |
