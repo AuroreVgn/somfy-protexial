@@ -113,7 +113,7 @@ Die Sprache der Weboberfläche der Alarmzentrale ist unabhängig von der in Home
 | `binary_sensor.communication_radio` | Status der Funkverbindung | Nein |
 | `binary_sensor.communication_gsm` | Status der GSM-Verbindung | Nein |
 | `binary_sensor.mouvement_detecte` | Status der Bewegungserkennung | Nein |
-| `binary_sensor.porte_ou_fenetre` | Status von Türen und Fenstern |ein |
+| `binary_sensor.porte_ou_fenetre` | Status von Türen und Fenstern | Nein |
 | `binary_sensor.camera` | Status der Kameraverbindung |  Nein |
 | `sensor.signal_gsm_5` | GSM-Signalstärke (/5) | Nein |
 | `sensor.operateur_gsma` | GSM-Netzbetreiber | Nein |
