@@ -57,4 +57,3 @@ The `dev` and `beta` tags are moving targets: the image they refer to can change
 > The debugpy server is enabled in the supplied Home Assistant configuration and the VS Code attach profile is provided. However, the actual connection from VS Code has not yet been tested. Successful debugger attachment therefore remains to be verified.
 
 You can set breakpoints in the integration files under `custom_components/somfy_protexial`.
-
