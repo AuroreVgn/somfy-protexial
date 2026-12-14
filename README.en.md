@@ -112,14 +112,14 @@ The alarm panel interface language is independent from the language used by Home
 | `cover.covers` | Open, close and stop. Position control is not supported | No |
 | `light.lights` | On/Off (state maintained by the integration. It cannot detect whether the lights were switched using another method such as a remote control, wall switch or another integration.) | No |
 | `binary_sensor.battery` | Aggregated battery status | No |
-| `binary_sensor.motion` | Control panel status | No |
-| `binary_sensor.doors_or_windows` | Radio communication status | No |
-| `binary_sensor.selfprotection` | GSM communication status | No |
-| `binary_sensor.central_sensors_communication` | Motion detection status | No |
-| `binary_sensor.gsm_communication` | Door or window status | No |
+| `binary_sensor.selfprotection` | Control panel status | No |
+| `binary_sensor.central_sensors_communication` | Radio communication status | No |
+| `binary_sensor.gsm_communication` | GSM communication status | No |
+| `binary_sensor.motion` | Motion detection status | No |
+| `binary_sensor.doors_or_windows` | Door or window status | No |
 | `binary_sensor.camera` | Camera connection status | No |
-| `sensor.gsm_provider` | GSM signal strength (/5) | No |
-| `sensor.gsm_signal_5` | GSM operator | No |
+| `sensor.gsm_signal_5` | GSM signal strength (/5) | No |
+| `sensor.gsm_provider` | GSM operator | No |
 | `sensor.last_sync` | Last synchronization with the alarm (last value is restored after a restart) | No |
 | `sensor.control_panel_date_and_time` | Last date and time read directly from the control panel (last value restored after a restart) | No |
 | `sensor.event_journal` | 10 most recent events from the control panel journal. The state is the latest event and the `events` attribute contains the detailed list | No |
@@ -154,10 +154,10 @@ Attributes are available in the **Details** panel.
 
 | Entity | Description | Installer code required |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `button.refresh_data` | Reset alarm faults (motion, intrusion, tamper) | No |
-| `button.reset_battery_error` | Reset radio communication faults between the control panel and sensors | No |
-| `button.reset_alarm_error` | Reset battery faults | No |
-| `button.reset_radio_link_error` | Refreshes the data from the control panel | No |
+| `button.reset_alarm_error` | Reset alarm faults (motion, intrusion, tamper) | No |
+| `button.reset_radio_link_error` | Reset radio communication faults between the control panel and sensors | No |
+| `button.reset_battery_error` | Reset battery faults | No |
+| `button.refresh_data` | Refreshes the data from the control panel | No |
 | `button.read_control_panel_date_and_time` | Reads the date and time currently stored in the control panel | Yes |
 | `button.synchronize_control_panel_date_and_time` | Synchronizes the control panel date and time with Home Assistant local date and time | Yes |
 | `button.open_pairing_memory` * | **Open memory** — Puts the central unit into pause mode for up to 2 minutes for maintenance, including battery replacement; also allows device pairing. | Yes |
