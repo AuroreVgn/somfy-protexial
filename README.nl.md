@@ -78,17 +78,17 @@ Deze integratie maakt verbinding met Somfy Protexial-, Protexiom- en Protexial I
 
 ### Geteste modellen
 
-| Model | Versie | Status | Elementen pauzeren |
-| -------------- | --------------- | ------------------ | ------------------ |
-| Protexial IO | `2013 (v10_13)` | :white_check_mark: | :white_check_mark: |
-| Protexiom 5000 | `2013 (v10_3)` | :white_check_mark:  |
-| Protexiom 600 | `2008` | ✅ | ✅ |
-| Protexial | `2013 (v10_13)` | :white_check_mark:  |
-| Protexial | `2013 (v10_14)` | :white_check_mark:  |
-| Protexial | `2013 (v10_15)` | :white_check_mark: | :white_check_mark: |
-| Protexial | `2010 (v7_9)` | :white_check_mark:  |
-| Protexial | `2010 (v8_1)` | :white_check_mark:  |
-| Protexial | `2008` | :white_check_mark:  |
+| Model | Status | Elementen pauzeren |
+| -------------- | ------------------ | ------------------ |
+| Protexial IO | :white_check_mark: | :white_check_mark: |
+| Protexiom 5000 | :white_check_mark:  |
+| Protexiom 600 | ✅ | ✅ |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark: | :white_check_mark: |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
 
 ⚠️ Dat een model hier niet wordt vermeld, betekent **niet** dat het niet wordt ondersteund. Het kan eenvoudigweg nog niet getest zijn of nog niet door gebruikers zijn gemeld.
 
@@ -123,43 +123,43 @@ De taal van de webinterface van de centrale staat los van de taal die in Home As
 
 #### Ondersteunde entiteiten
 
-| Entiteit | Beschrijving | Versie | Installateurscode vereist |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| :---: |
-| `alarm_control_panel.alarme` | Ondersteunt de modi `armed_away`, `armed_home` en `armed_night` | 1.2.4 | Nee |
-| `cover.volets` | Openen, sluiten en stoppen. Positieregeling wordt niet ondersteund. | 1.2.4 | Nee |
-| `light.lumieres` | Aan/uit (de status wordt door de integratie bijgehouden. Er kan niet worden vastgesteld of de verlichting via een afstandsbediening, schakelaar of een andere integratie is bediend). | 1.2.4 | Nee |
-| `binary_sensor.batterie` | Gecombineerde batterijstatus | 1.2.4 | Nee |
-| `binary_sensor.boitier` | Status van de alarmcentrale | 1.2.4 | Nee |
-| `binary_sensor.communication_radio` | Status van de radioverbinding | 1.2.4 | Nee |
-| `binary_sensor.communication_gsm` | Status van de GSM-verbinding | 1.2.4 | Nee |
-| `binary_sensor.mouvement_detecte` | Status van bewegingsdetectie | 1.2.4 | Nee |
-| `binary_sensor.porte_ou_fenetre` | Status van deuren en ramen | 1.2.4 | Nee |
-| `binary_sensor.camera` | Status van de cameraverbinding | 1.2.4 | Nee |
-| `sensor.signal_gsm_5` | GSM-signaalsterkte (/5) | 1.2.6 | Nee |
-| `sensor.operateur_gsma` | GSM-provider | 1.2.6 | Nee |
-| `sensor.alarme_derniere_sync` | Laatste synchronisatie met het alarm (de laatste waarde wordt na een herstart hersteld) | 2.0.7 | Nee |
-| `sensor.datum_en_tijd_van_de_centrale` | Laatste datum en tijd die rechtstreeks uit de centrale zijn gelezen (laatste waarde wordt na een herstart hersteld) | 2.1.x | Nee |
-| `sensor.gebeurtenissenlogboek` | De 10 meest recente gebeurtenissen uit het logboek van de centrale. De status is de laatste gebeurtenis en het attribuut `events` bevat de gedetailleerde lijst | 2.2.0 | Nee |
+| Entiteit | Beschrijving | Installateurscode vereist |
+| ----------------------------------- | ----------------------------------------------------------- | :---: |
+| `alarm_control_panel.alarme` | Ondersteunt de modi `armed_away`, `armed_home` en `armed_night` | Nee |
+| `cover.volets` | Openen, sluiten en stoppen. Positieregeling wordt niet ondersteund. | Nee |
+| `light.lumieres` | Aan/uit (de status wordt door de integratie bijgehouden. Er kan niet worden vastgesteld of de verlichting via een afstandsbediening, schakelaar of een andere integratie is bediend). | Nee |
+| `binary_sensor.batterie` | Gecombineerde batterijstatus | Nee |
+| `binary_sensor.boitier` | Status van de alarmcentrale | Nee |
+| `binary_sensor.communication_radio` | Status van de radioverbinding | Nee |
+| `binary_sensor.communication_gsm` | Status van de GSM-verbinding | Nee |
+| `binary_sensor.mouvement_detecte` | Status van bewegingsdetectie | Nee |
+| `binary_sensor.porte_ou_fenetre` | Status van deuren en ramen | Nee |
+| `binary_sensor.camera` | Status van de cameraverbinding | Nee |
+| `sensor.signal_gsm_5` | GSM-signaalsterkte (/5) | Nee |
+| `sensor.operateur_gsma` | GSM-provider | Nee |
+| `sensor.alarme_derniere_sync` | Laatste synchronisatie met het alarm (de laatste waarde wordt na een herstart hersteld) | Nee |
+| `sensor.datum_en_tijd_van_de_centrale` | Laatste datum en tijd die rechtstreeks uit de centrale zijn gelezen (laatste waarde wordt na een herstart hersteld) | Nee |
+| `sensor.gebeurtenissenlogboek` | De 10 meest recente gebeurtenissen uit het logboek van de centrale. De status is de laatste gebeurtenis en het attribuut `events` bevat de gedetailleerde lijst | Nee |
 
 #### Voor elk alarmapparaat worden de volgende binaire sensoren met attributen aangemaakt:
 
-| Entiteit | Beschrijving – Attributen | Versie | Installateurscode vereist | PAUZE-bediening (installateurscode) |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------- | --------| :---: | :---: |
-| `binary_sensor.do_ouvt_xxx` | Deurcontact - Attributen: batterij, verbinding met de centrale, fout, sabotage, open/gesloten, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.do_vitre_ouvt_xxx` | Raamcontact met glasbreukdetectie - Attributen: batterij, verbinding met de centrale, fout, sabotage, open/gesloten, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.do_vitre_ouvt_xxx` | Akoestische glasbreukdetector - Attributen: batterij, verbinding met de centrale, fout, sabotage, open/gesloten, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.do_gar_xxx` | Garagedeurcontact - Attributen: batterij, verbinding met de centrale, fout, sabotage, open/gesloten, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.dm_image_mvt_xxx` | Bewegingsmelder met beeldopname - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.dm_mvt_xxx` | Bewegingsmelder - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.tr_tel_xxx` | Alarmcentrale - Attributen: batterij, verbinding met de centrale, fout, sabotage | 2.0.0 | Nee | Niet beschikbaar |
-| `binary_sensor.clavier_clv_xxx` | Toetsenbord - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.cl_lcd_clv_xxx` | LCD-toetsenbord - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.sir_ext_xxx` | Buitensirene - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.sir_int_xxx` | Binnensirene - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.d_fumee_fumee_xxx` | Rookmelder - Attributen: batterij, verbinding met de centrale, fout, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.tc_multi_tlcmd_xxx` | Meerkanaals afstandsbediening - Attributen: verbinding met de centrale, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.tc_4_tlcmd_xxx` | Afstandsbediening voor meerdere alarmzones - Attributen: verbinding met de centrale, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
-| `binary_sensor.badge_bdg_axxx` | RFID-badge - Attributen: verbinding met de centrale, gepauzeerd | 2.0.0 | Nee | Ja, indien ondersteund |
+| Entiteit | Beschrijving – Attributen | Installateurscode vereist | PAUZE-bediening (installateurscode) |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------- | :---: | :---: |
+| `binary_sensor.do_ouvt_xxx` | Deurcontact - Attributen: batterij, verbinding met de centrale, fout, sabotage, open/gesloten, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.do_vitre_ouvt_xxx` | Raamcontact met glasbreukdetectie - Attributen: batterij, verbinding met de centrale, fout, sabotage, open/gesloten, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.do_vitre_ouvt_xxx` | Akoestische glasbreukdetector - Attributen: batterij, verbinding met de centrale, fout, sabotage, open/gesloten, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.do_gar_xxx` | Garagedeurcontact - Attributen: batterij, verbinding met de centrale, fout, sabotage, open/gesloten, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.dm_image_mvt_xxx` | Bewegingsmelder met beeldopname - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.dm_mvt_xxx` | Bewegingsmelder - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.tr_tel_xxx` | Alarmcentrale - Attributen: batterij, verbinding met de centrale, fout, sabotage | Nee | Niet beschikbaar |
+| `binary_sensor.clavier_clv_xxx` | Toetsenbord - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.cl_lcd_clv_xxx` | LCD-toetsenbord - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.sir_ext_xxx` | Buitensirene - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.sir_int_xxx` | Binnensirene - Attributen: batterij, verbinding met de centrale, fout, sabotage, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.d_fumee_fumee_xxx` | Rookmelder - Attributen: batterij, verbinding met de centrale, fout, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.tc_multi_tlcmd_xxx` | Meerkanaals afstandsbediening - Attributen: verbinding met de centrale, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.tc_4_tlcmd_xxx` | Afstandsbediening voor meerdere alarmzones - Attributen: verbinding met de centrale, gepauzeerd | Nee | Ja, indien ondersteund |
+| `binary_sensor.badge_bdg_axxx` | RFID-badge - Attributen: verbinding met de centrale, gepauzeerd | Nee | Ja, indien ondersteund |
 
 De attributen zijn zichtbaar in het menu **"Details"**.
 
@@ -169,16 +169,16 @@ De attributen zijn zichtbaar in het menu **"Details"**.
 
 #### Ondersteunde knoppen
 
-| Entiteit | Beschrijving | Versie | Installateurscode vereist |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| :---: |
-| `button.reinitialiser_defaut_alarme` | Alarmfouten resetten (beweging, opening en sabotage) | 2.0.7 | Nee |
-| `button.reinitialiser_defaut_liaison_radio` | Radioverbindingsfouten tussen de centrale en de sensoren resetten | 2.0.7 | Nee |
-| `button.reinitialiser_defaut_piles` | Batterijfouten resetten | 2.0.7 | Nee |
-| `button.refresh` | | 2.0.13 | Nee |
-| `button.datum_en_tijd_van_de_centrale_lezen` | Leest de datum en tijd die momenteel in de centrale zijn opgeslagen | 2.1.x | Nee |
-| `button.datum_en_tijd_synchroniseren` | Synchroniseert datum en tijd van de centrale met de lokale datum en tijd van Home Assistant | 2.1.x | Nee |
-| `button.memory_open` * | **Geheugen openen** — Zet de centrale 2 minuten in de pauzestand voor onderhoud, zoals het vervangen van batterijen; maakt ook het koppelen van nieuwe apparaten mogelijk. | 2.2.2 | Ja |
-| `button.memory_close` * | **Geheugen sluiten** — Beëindigt de geheugen-/pauzestand van de centrale. | 2.2.2 | Ja |
+| Entiteit | Beschrijving | Installateurscode vereist |
+| ----------------------------------- | ----------------------------------------------------------- | :---: |
+| `button.reinitialiser_defaut_alarme` | Alarmfouten resetten (beweging, opening en sabotage) | Nee |
+| `button.reinitialiser_defaut_liaison_radio` | Radioverbindingsfouten tussen de centrale en de sensoren resetten | Nee |
+| `button.reinitialiser_defaut_piles` | Batterijfouten resetten | Nee |
+| `button.refresh` | | Nee |
+| `button.datum_en_tijd_van_de_centrale_lezen` | Leest de datum en tijd die momenteel in de centrale zijn opgeslagen | Nee |
+| `button.datum_en_tijd_synchroniseren` | Synchroniseert datum en tijd van de centrale met de lokale datum en tijd van Home Assistant | Nee |
+| `button.memory_open` * | **Geheugen openen** — Zet de centrale 2 minuten in de pauzestand voor onderhoud, zoals het vervangen van batterijen; maakt ook het koppelen van nieuwe apparaten mogelijk. | Ja |
+| `button.memory_close` * | **Geheugen sluiten** — Beëindigt de geheugen-/pauzestand van de centrale. | Ja |
 
 
 

@@ -60,17 +60,17 @@ This integration provides an interface with Somfy Protexial, Protexiom and Prote
 
 Tested models:
 
-| Model | Version | Status | Element pause |
-| -------------- | --------------- | ------------------ | ------------------ |
-| Protexial IO | `2013 (v10_13)` | :white_check_mark: | :white_check_mark: |
-| Protexiom 5000 | `2013 (v10_3)` | :white_check_mark:  |
-| Protexiom 600 | `2008` | ✅ | ✅ |
-| Protexial | `2013 (v10_13)` | :white_check_mark:  |
-| Protexial | `2013 (v10_14)` | :white_check_mark:  |
-| Protexial | `2013 (v10_15)` | :white_check_mark: | :white_check_mark: |
-| Protexial | `2010 (v7_9)` | :white_check_mark:  |
-| Protexial | `2010 (v8_1)` | :white_check_mark:  |
-| Protexial | `2008` | :white_check_mark:  |
+| Model | Status | Element pause |
+| -------------- | ------------------ | ------------------ |
+| Protexial IO | :white_check_mark: | :white_check_mark: |
+| Protexiom 5000 | :white_check_mark:  |
+| Protexiom 600 | ✅ | ✅ |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark: | :white_check_mark: |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
 
 ⚠️ If your model is not listed here, it does **not** necessarily mean that it is unsupported. It may simply not have been tested yet or reported by users.
 
@@ -105,43 +105,43 @@ The alarm panel interface language is independent from the language used by Home
 
 #### The following entities are supported:
 
-| Entity | Description | Version | Installer code required |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| :---: |
-| `alarm_control_panel.alarme` | Supports `armed_away`, `armed_home`, `armed_night` modes | 1.2.4 | No |
-| `cover.volets` | Open, close and stop. Position control is not supported | 1.2.4 | No |
-| `light.lumieres` | On/Off (state maintained by the integration. It cannot detect whether the lights were switched using another method such as a remote control, wall switch or another integration.) | 1.2.4 | No |
-| `binary_sensor.batterie` | Aggregated battery status | 1.2.4 | No |
-| `binary_sensor.boitier` | Control panel status | 1.2.4 | No |
-| `binary_sensor.communication_radio` | Radio communication status | 1.2.4 | No |
-| `binary_sensor.communication_gsm` | GSM communication status | 1.2.4 | No |
-| `binary_sensor.mouvement_detecte` | Motion detection status | 1.2.4 | No |
-| `binary_sensor.porte_ou_fenetre` | Door or window status | 1.2.4 | No |
-| `binary_sensor.camera` | Camera connection status | 1.2.4 | No |
-| `sensor.signal_gsm_5` | GSM signal strength (/5) | 1.2.6 | No |
-| `sensor.operateur_gsma` | GSM operator | 1.2.6 | No |
-| `sensor.alarme_derniere_sync` | Last synchronization with the alarm (last value is restored after a restart) | 2.0.7 | No |
-| `sensor.control_panel_date_and_time` | Last date and time read directly from the control panel (last value restored after a restart) | 2.1.x | Yes |
-| `sensor.event_journal` | 10 most recent events from the control panel journal. The state is the latest event and the `events` attribute contains the detailed list | 2.2.0 | No |
+| Entity | Description | Installer code required |
+| ----------------------------------- | ----------------------------------------------------------- | :---: |
+| `alarm_control_panel.alarme` | Supports `armed_away`, `armed_home`, `armed_night` modes | No |
+| `cover.volets` | Open, close and stop. Position control is not supported | No |
+| `light.lumieres` | On/Off (state maintained by the integration. It cannot detect whether the lights were switched using another method such as a remote control, wall switch or another integration.) | No |
+| `binary_sensor.batterie` | Aggregated battery status | No |
+| `binary_sensor.boitier` | Control panel status | No |
+| `binary_sensor.communication_radio` | Radio communication status | No |
+| `binary_sensor.communication_gsm` | GSM communication status | No |
+| `binary_sensor.mouvement_detecte` | Motion detection status | No |
+| `binary_sensor.porte_ou_fenetre` | Door or window status | No |
+| `binary_sensor.camera` | Camera connection status | No |
+| `sensor.signal_gsm_5` | GSM signal strength (/5) | No |
+| `sensor.operateur_gsma` | GSM operator | No |
+| `sensor.alarme_derniere_sync` | Last synchronization with the alarm (last value is restored after a restart) | No |
+| `sensor.control_panel_date_and_time` | Last date and time read directly from the control panel (last value restored after a restart) | Yes |
+| `sensor.event_journal` | 10 most recent events from the control panel journal. The state is the latest event and the `events` attribute contains the detailed list | No |
 
 #### The following binary sensors are created to represent every alarm device and expose their attributes:
 
-| Entity | Description - Attributes | Version | Installer code required | PAUSE control (installer code) |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------- | --------| :---: | :---: |
-| `binary_sensor.do_ouvt_xxx` | Door contact - Attributes: battery, panel communication, fault, tamper, open/closed, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.do_vitre_ouvt_xxx` | Window contact with glass-break detection - Attributes: battery, panel communication, fault, tamper, open/closed, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.do_vitre_ouvt_xxx` | Acoustic glass-break detector - Attributes: battery, panel communication, fault, tamper, open/closed, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.do_gar_xxx` | Garage door contact - Attributes: battery, panel communication, fault, tamper, open/closed, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.dm_image_mvt_xxx` | Motion detector with image capture - Attributes: battery, panel communication, fault, tamper, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.dm_mvt_xxx` | Motion detector - Attributes: battery, panel communication, fault, tamper, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.tr_tel_xxx` | Alarm control panel - Attributes: battery, panel communication, fault, tamper | 2.0.0 | No | Not available |
-| `binary_sensor.clavier_clv_xxx` | Keypad - Attributes: battery, panel communication, fault, tamper, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.cl_lcd_clv_xxx` | LCD keypad - Attributes: battery, panel communication, fault, tamper, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.sir_ext_xxx` | Outdoor siren - Attributes: battery, panel communication, fault, tamper, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.sir_int_xxx` | Indoor siren - Attributes: battery, panel communication, fault, tamper, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.d_fumee_fumee_xxx` | Smoke detector - Attributes: battery, panel communication, fault, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.tc_multi_tlcmd_xxx` | Multi-channel remote control - Attributes: panel communication, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.tc_4_tlcmd_xxx` | Multi-zone alarm remote control - Attributes: panel communication, paused | 2.0.0 | No | Yes, if supported |
-| `binary_sensor.badge_bdg_axxx` | RFID badge - Attributes: panel communication, paused | 2.0.0 | No | Yes, if supported |
+| Entity | Description - Attributes | Installer code required | PAUSE control (installer code) |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------- | :---: | :---: |
+| `binary_sensor.do_ouvt_xxx` | Door contact - Attributes: battery, panel communication, fault, tamper, open/closed, paused | No | Yes, if supported |
+| `binary_sensor.do_vitre_ouvt_xxx` | Window contact with glass-break detection - Attributes: battery, panel communication, fault, tamper, open/closed, paused | No | Yes, if supported |
+| `binary_sensor.do_vitre_ouvt_xxx` | Acoustic glass-break detector - Attributes: battery, panel communication, fault, tamper, open/closed, paused | No | Yes, if supported |
+| `binary_sensor.do_gar_xxx` | Garage door contact - Attributes: battery, panel communication, fault, tamper, open/closed, paused | No | Yes, if supported |
+| `binary_sensor.dm_image_mvt_xxx` | Motion detector with image capture - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
+| `binary_sensor.dm_mvt_xxx` | Motion detector - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
+| `binary_sensor.tr_tel_xxx` | Alarm control panel - Attributes: battery, panel communication, fault, tamper | No | Not available |
+| `binary_sensor.clavier_clv_xxx` | Keypad - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
+| `binary_sensor.cl_lcd_clv_xxx` | LCD keypad - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
+| `binary_sensor.sir_ext_xxx` | Outdoor siren - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
+| `binary_sensor.sir_int_xxx` | Indoor siren - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
+| `binary_sensor.d_fumee_fumee_xxx` | Smoke detector - Attributes: battery, panel communication, fault, paused | No | Yes, if supported |
+| `binary_sensor.tc_multi_tlcmd_xxx` | Multi-channel remote control - Attributes: panel communication, paused | No | Yes, if supported |
+| `binary_sensor.tc_4_tlcmd_xxx` | Multi-zone alarm remote control - Attributes: panel communication, paused | No | Yes, if supported |
+| `binary_sensor.badge_bdg_axxx` | RFID badge - Attributes: panel communication, paused | No | Yes, if supported |
 
 Attributes are available in the **Details** panel.
 
@@ -151,16 +151,16 @@ Attributes are available in the **Details** panel.
 
 #### The following buttons are supported:
 
-| Entity | Description | Version | Installer code required |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| :---: |
-| `button.reinitialiser_defaut_alarme` | Reset alarm faults (motion, intrusion, tamper) | 2.0.7 | No |
-| `button.reinitialiser_defaut_liaison_radio` | Reset radio communication faults between the control panel and sensors | 2.0.7 | No |
-| `button.reinitialiser_defaut_piles` | Reset battery faults | 2.0.7 | No |
-| `button.refresh` | Reset battery faults | 2.0.7 | No |
-| `button.read_control_panel_date_and_time` | Reads the date and time currently stored in the control panel | 2.1.x | Yes |
-| `button.synchronize_date_and_time` | Synchronizes the control panel date and time with Home Assistant local date and time | 2.1.x | Yes |
-| `button.memory_open` * | **Open memory** — Puts the central unit into pause mode for up to 2 minutes for maintenance, including battery replacement; also allows device pairing. | 2.2.2 | Yes |
-| `button.memory_close` * | **Close memory** — Ends the central unit's memory/pause mode. | 2.2.2 | Yes |
+| Entity | Description | Installer code required |
+| ----------------------------------- | ----------------------------------------------------------- | :---: |
+| `button.reinitialiser_defaut_alarme` | Reset alarm faults (motion, intrusion, tamper) | No |
+| `button.reinitialiser_defaut_liaison_radio` | Reset radio communication faults between the control panel and sensors | No |
+| `button.reinitialiser_defaut_piles` | Reset battery faults | No |
+| `button.refresh` | Reset battery faults | No |
+| `button.read_control_panel_date_and_time` | Reads the date and time currently stored in the control panel | Yes |
+| `button.synchronize_date_and_time` | Synchronizes the control panel date and time with Home Assistant local date and time | Yes |
+| `button.memory_open` * | **Open memory** — Puts the central unit into pause mode for up to 2 minutes for maintenance, including battery replacement; also allows device pairing. | Yes |
+| `button.memory_close` * | **Close memory** — Ends the central unit's memory/pause mode. | Yes |
 
 
 
