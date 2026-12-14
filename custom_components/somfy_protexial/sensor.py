@@ -227,6 +227,11 @@ class ProtexialEventJournalSensor(CoordinatorEntity, SensorEntity):
         self._native_value = None
         self._events: list[dict] = []
 
+    async def async_added_to_hass(self) -> None:
+        """Initialize from the coordinator's first refresh."""
+        await super().async_added_to_hass()
+        self._handle_coordinator_update()
+
     @property
     def native_value(self):
         """Return a compact representation of the latest event."""
