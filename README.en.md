@@ -108,19 +108,19 @@ The alarm panel interface language is independent from the language used by Home
 
 | Entity | Description | Installer code required |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `alarm_control_panel.alarme` | Supports `armed_away`, `armed_home`, `armed_night` modes | No |
-| `cover.volets` | Open, close and stop. Position control is not supported | No |
-| `light.lumieres` | On/Off (state maintained by the integration. It cannot detect whether the lights were switched using another method such as a remote control, wall switch or another integration.) | No |
-| `binary_sensor.batterie` | Aggregated battery status | No |
-| `binary_sensor.boitier` | Control panel status | No |
-| `binary_sensor.communication_radio` | Radio communication status | No |
-| `binary_sensor.communication_gsm` | GSM communication status | No |
-| `binary_sensor.mouvement_detecte` | Motion detection status | No |
-| `binary_sensor.porte_ou_fenetre` | Door or window status | No |
+| `alarm_control_panel.alarm` | Supports `armed_away`, `armed_home`, `armed_night` modes | No |
+| `cover.shutters` | Open, close and stop. Position control is not supported | No |
+| `light.lights` | On/Off (state maintained by the integration. It cannot detect whether the lights were switched using another method such as a remote control, wall switch or another integration.) | No |
+| `binary_sensor.battery` | Aggregated battery status | No |
+| `binary_sensor.control_panel` | Control panel status | No |
+| `binary_sensor.radio_connection` | Radio communication status | No |
+| `binary_sensor.gsm_connection` | GSM communication status | No |
+| `binary_sensor.motion_detected` | Motion detection status | No |
+| `binary_sensor.door_or_window` | Door or window status | No |
 | `binary_sensor.camera` | Camera connection status | No |
-| `sensor.signal_gsm_5` | GSM signal strength (/5) | No |
-| `sensor.operateur_gsma` | GSM operator | No |
-| `sensor.alarme_derniere_sync` | Last synchronization with the alarm (last value is restored after a restart) | No |
+| `sensor.gsm_signal_5` | GSM signal strength (/5) | No |
+| `sensor.gsm_operator` | GSM operator | No |
+| `sensor.last_alarm_sync` | Last synchronization with the alarm (last value is restored after a restart) | No |
 | `sensor.control_panel_date_and_time` | Last date and time read directly from the control panel (last value restored after a restart) | No |
 | `sensor.event_journal` | 10 most recent events from the control panel journal. The state is the latest event and the `events` attribute contains the detailed list | No |
 
@@ -135,11 +135,11 @@ The alarm panel interface language is independent from the language used by Home
 | `binary_sensor.dm_image_mvt_xxx` | Motion detector with image capture - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
 | `binary_sensor.dm_mvt_xxx` | Motion detector - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
 | `binary_sensor.tr_tel_xxx` | Alarm control panel - Attributes: battery, panel communication, fault, tamper | No | Not available |
-| `binary_sensor.clavier_clv_xxx` | Keypad - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
+| `binary_sensor.keypad_clv_xxx` | Keypad - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
 | `binary_sensor.cl_lcd_clv_xxx` | LCD keypad - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
 | `binary_sensor.sir_ext_xxx` | Outdoor siren - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
 | `binary_sensor.sir_int_xxx` | Indoor siren - Attributes: battery, panel communication, fault, tamper, paused | No | Yes, if supported |
-| `binary_sensor.d_fumee_fumee_xxx` | Smoke detector - Attributes: battery, panel communication, fault, paused | No | Yes, if supported |
+| `binary_sensor.smoke_detector_xxx` | Smoke detector - Attributes: battery, panel communication, fault, paused | No | Yes, if supported |
 | `binary_sensor.tc_multi_tlcmd_xxx` | Multi-channel remote control - Attributes: panel communication, paused | No | Yes, if supported |
 | `binary_sensor.tc_4_tlcmd_xxx` | Multi-zone alarm remote control - Attributes: panel communication, paused | No | Yes, if supported |
 | `binary_sensor.badge_bdg_axxx` | RFID badge - Attributes: panel communication, paused | No | Yes, if supported |
@@ -154,9 +154,9 @@ Attributes are available in the **Details** panel.
 
 | Entity | Description | Installer code required |
 | ----------------------------------- | ----------------------------------------------------------- | :---: |
-| `button.reinitialiser_defaut_alarme` | Reset alarm faults (motion, intrusion, tamper) | No |
-| `button.reinitialiser_defaut_liaison_radio` | Reset radio communication faults between the control panel and sensors | No |
-| `button.reinitialiser_defaut_piles` | Reset battery faults | No |
+| `button.reset_alarm_faults` | Reset alarm faults (motion, intrusion, tamper) | No |
+| `button.reset_radio_connection_faults` | Reset radio communication faults between the control panel and sensors | No |
+| `button.reset_battery_faults` | Reset battery faults | No |
 | `button.refresh` | Refreshes the data from the control panel | No |
 | `button.read_control_panel_date_and_time` | Reads the date and time currently stored in the control panel | Yes |
 | `button.synchronize_date_and_time` | Synchronizes the control panel date and time with Home Assistant local date and time | Yes |
