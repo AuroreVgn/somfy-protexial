@@ -107,18 +107,18 @@ Die Sprache der Weboberfläche der Alarmzentrale ist unabhängig von der in Home
 | Entität | Beschreibung | Installateurcode erforderlich |
 | ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
 | `alarm_control_panel.alarm` | Unterstützt die Modi `armed_away`, `armed_home` und `armed_night` | Nein |
-| `cover.rolllaeden` | Öffnen, Schließen und Stoppen. Keine Positionssteuerung. | Nein |
+| `cover.rollladen` | Öffnen, Schließen und Stoppen. Keine Positionssteuerung. | Nein |
 | `light.lichter` | Ein/Aus (der Status wird von der Integration verwaltet. Es kann nicht erkannt werden, ob das Licht über eine Fernbedienung, einen Schalter oder eine andere Integration geschaltet wurde.) | Nein |
 | `binary_sensor.batterie` | Zusammengefasster Batteriestatus | Nein |
-| `binary_sensor.zentrale` | Status der Alarmzentrale | Nein |
-| `binary_sensor.funkverbindung` | Status der Funkverbindung | Nein |
-| `binary_sensor.gsm_verbindung` | Status der GSM-Verbindung | Nein |
-| `binary_sensor.bewegung_erkannt` | Status der Bewegungserkennung | Nein |
-| `binary_sensor.tuer_oder_fenster` | Status von Türen und Fenstern | Nein |
-| `binary_sensor.camera` | Status der Kameraverbindung |  Nein |
-| `sensor.signal_gsm_5` | GSM-Signalstärke (/5) | Nein |
-| `sensor.gsm_anbieter` | GSM-Netzbetreiber | Nein |
-| `sensor.letzte_alarmsynchronisierung` | Letzte Synchronisierung mit der Alarmanlage (der letzte Wert wird nach einem Neustart wiederhergestellt) | Nein |
+| `binary_sensor.bewegung` | Status der Alarmzentrale | Nein |
+| `binary_sensor.turen_oder_fenster` | Status der Funkverbindung | Nein |
+| `binary_sensor.sabotageschutz` | Status der GSM-Verbindung | Nein |
+| `binary_sensor.kommunikation_zentrale_sensoren` | Status der Bewegungserkennung | Nein |
+| `binary_sensor.gsm_kommunikation` | Status von Türen und Fenstern | Nein |
+| `binary_sensor.kamera` | Status der Kameraverbindung |  Nein |
+| `sensor.gsm_anbieter` | GSM-Signalstärke (/5) | Nein |
+| `sensor.gsm_signal_5` | GSM-Netzbetreiber | Nein |
+| `sensor.letzte_synchronisierung` | Letzte Synchronisierung mit der Alarmanlage (der letzte Wert wird nach einem Neustart wiederhergestellt) | Nein |
 | `sensor.datum_und_uhrzeit_der_zentrale` | Zuletzt direkt aus der Zentrale gelesene Datums- und Uhrzeitangabe (letzter Wert wird nach einem Neustart wiederhergestellt) | Nein |
 | `sensor.ereignisprotokoll` | Die 10 neuesten Ereignisse aus dem Protokoll der Zentrale. Der Zustand entspricht dem letzten Ereignis und das Attribut `events` enthält die detaillierte Liste | Nein |
 
@@ -152,14 +152,14 @@ Die Attribute sind im Menü **„Details“** sichtbar.
 
 | Entität | Beschreibung | Installateurcode erforderlich |
 | ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
-| `button.alarmstoerungen_zuruecksetzen` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
-| `button.funkverbindungsfehler_zuruecksetzen` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
-| `button.batteriefehler_zuruecksetzen` | Batteriestörungen zurücksetzen | Nein |
-| `button.refresh` | Aktualisierung der Daten | Nein |
+| `button.daten_aktualisieren` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
+| `button.batteriefehler_zurucksetzen` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
+| `button.alarmfehler_zurucksetzen` | Batteriestörungen zurücksetzen | Nein |
+| `button.funkverbindungsfehler_zurucksetzen` | Aktualisierung der Daten | Nein |
 | `button.datum_und_uhrzeit_der_zentrale_lesen` | Liest Datum und Uhrzeit, die aktuell in der Zentrale gespeichert sind | Ja |
-| `button.datum_und_uhrzeit_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | Ja |
-| `button.memory_open` * | **Speicher öffnen** — Versetzt die Zentrale für 2 Minuten in den Pausenmodus, etwa zum Batteriewechsel; ermöglicht auch das Anlernen neuer Geräte. | Ja |
-| `button.memory_close` * | **Speicher schließen** — Beendet den Speicher-/Pausenmodus der Zentrale. | Ja |
+| `button.datum_und_uhrzeit_der_zentrale_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | Ja |
+| `button.anlern_speicher_offnen` * | **Speicher öffnen** — Versetzt die Zentrale für 2 Minuten in den Pausenmodus, etwa zum Batteriewechsel; ermöglicht auch das Anlernen neuer Geräte. | Ja |
+| `button.anlern_speicher_schliessen` * | **Speicher schließen** — Beendet den Speicher-/Pausenmodus der Zentrale. | Ja |
 
 
 
@@ -196,11 +196,11 @@ Wenn **Installateur**-Zugangsdaten konfiguriert sind, kann die Integration auße
 
 | Entität | Beschreibung | Somfy-Parameter | Installateurcode erforderlich |
 | ------ | ----------- | --------------- | :---: |
-| `number.eingangsverzoegerung` | Eingangsverzögerung von 1 bis 60 Sekunden | `tempoentree` | Ja |
+| `number.aktualisierungsintervall` | Eingangsverzögerung von 1 bis 60 Sekunden | `tempoentree` | Ja |
 | `switch.ding_dong_auf_innensirene` | Aktiviert oder deaktiviert DING DONG auf der Innensirene | `kiela` | Ja |
-| `switch.signalton_am_sender` | Aktiviert oder deaktiviert den Signalton am Sender | `bipontransmiter` | Ja |
-| `select.signaltonlautstaerke_der_sirenen` | Signaltonlautstärke: Niedrig, Mittel oder Hoch | `biplevel` | Ja |
-| `select.sirenenlautstaerke` | Sirenenlautstärke: Niedrig, Mittel oder Hoch | `sirenlevel` | Ja |
+| `switch.signalton_des_ubertragungsgerats` | Aktiviert oder deaktiviert den Signalton am Sender | `bipontransmiter` | Ja |
+| `select.signaltonlautstarke_der_sirenen` | Signaltonlautstärke: Niedrig, Mittel oder Hoch | `biplevel` | Ja |
+| `select.sirenenlautstarke` | Sirenenlautstärke: Niedrig, Mittel oder Hoch | `sirenlevel` | Ja |
 
 Änderungen erfolgen über das **Installateur**-Konto. Vor jedem Schreibvorgang liest die Integration das aktuelle Konfigurationsformular der Zentrale und ändert nur die angeforderte Einstellung, damit alle anderen Einstellungen erhalten bleiben.
 
