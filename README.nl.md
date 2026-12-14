@@ -47,35 +47,6 @@ Als je deze integratie nuttig vindt en de ontwikkeling en het onderhoud ervan wi
 
 <a name="toc-section-2"></a>
 
-## 🆕 Nieuw
-
-- **[Protexiom 2008 (#30)](https://github.com/AuroreVgn/somfy-protexial/issues/30) :** verbeterde detectie van de aanmeldpagina op oudere Protexiom en Protexiom ALT centrales. De integratie controleert eerst `/login.htm` en het authenticatiekenmerk, vóór de meertalige pagina's. Reeds herkende oudere centrales slaan deze controles over. **Nog te testen op een echte Protexiom 2008.**
-- **PAUZE:** de PAUZE-schakelaar voor de centrale is verwijderd omdat de webinterface deze functie niet aanbiedt; andere compatibele elementen behouden deze functie.
-- **[Geheugen openen (#31)](https://github.com/AuroreVgn/somfy-protexial/issues/31) :** een nieuwe knop zet de centrale gedurende 2 minuten in de pauzestand om onderhoud, zoals het vervangen van batterijen, te vergemakkelijken. Hiermee kunnen ook nieuwe elementen aan het alarmsysteem worden toegevoegd. Het rechtstreeks toevoegen van elementen via de integratie wordt op dit moment niet als een zinvolle functie beschouwd.
-- **[Geheugen sluiten (#31)](https://github.com/AuroreVgn/somfy-protexial/issues/31) :** een nieuwe knop haalt de centrale uit de pauzestand.
-- **Deze twee knoppen zijn alleen beschikbaar als de installateurscode in de integratie is ingesteld.**
-- **Belangrijk:** gebruik deze opdrachten alleen wanneer het alarm uitgeschakeld is. Er is geen werkelijke open-/geslotenstatus beschikbaar.
-
-### Vorige versie
-
-- 🌍 **Meertalige compatibiliteit:** automatische detectie van de taal van de webinterface van de alarmcentrale en ondersteuning voor gelokaliseerde paden (`/fr/`, `/de/`, `/gb/`, `/sp/`, `/it/`, `/nl/`), met behoud van paden zonder taalprefix voor de betreffende modellen.
-- 📋 **Gebeurtenislogboek:** detectie van afgebroken HTML-antwoorden, opnieuw proberen te lezen en behoud van de laatst geldige gebeurtenissen als verversen mislukt.
-- 🔄 **Sessieherstel:** bij verbindingsfouten (`ClientConnectionError`) wordt sessieherstel gestart zonder een mogelijk ongeldige sessie onnodig opnieuw te gebruiken.
-- 🔐 **Fout `0x0903`:** verbeterde herkenning van onvoldoende toegangsrechten, inclusief de Duitse melding `Unzureichende Zugriffsrechte`, zonder de volledige HTML-foutpagina te loggen.
-- 🔒 **Privacy van DEBUG-logboeken:** wachtwoorden, authenticatiecodes, gevoelige POST-gegevens en sessiecookies worden afgeschermd; de challenge blijft zichtbaar voor diagnose.
-
-Dank aan @benztown711 voor tests en feedback met een Duitstalige Protexial ©2010 `v7_9`.
-
-
-🔀 Deze integratie is een **bijgewerkte fork** van de oorspronkelijke integratie van [the8tre](https://github.com/the8tre).
-
-De belangrijkste doelstellingen van deze integratie zijn:
-
-- het **uitfaseren van het 2G-netwerk** opvangen door een betrouwbaar alternatief te bieden, zonder het volledige alarmsysteem te hoeven vervangen. Hierdoor kunnen inbraakmeldingen (of andere meldingen) rechtstreeks via Home Assistant en de smartphone-app worden verzonden, inclusief kritieke meldingen (die ook doorkomen wanneer de telefoon op stil staat).
-- anticiperen op de [**sluiting van de Somfy Protexial/Protexiom-servers**](https://forum.hacf.fr/t/integration-custom-centrale-somfy-protexial/23589/223), hoewel de impact naar verwachting zeer beperkt zal zijn.
-
-Deze integratie maakt verbinding met Somfy Protexial-, Protexiom- en Protexial IO-alarmsystemen.
-
 ### Geteste modellen
 
 | Model | Status | Elementen pauzeren |
