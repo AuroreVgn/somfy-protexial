@@ -196,7 +196,7 @@ Wenn **Installateur**-Zugangsdaten konfiguriert sind, kann die Integration auße
 
 | Entität | Beschreibung | Somfy-Parameter | Installateurcode erforderlich |
 | ------ | ----------- | --------------- | :---: |
-| `number.aktualisierungsintervall` | Eingangsverzögerung von 1 bis 60 Sekunden | `tempoentree` | Ja |
+| `number.eingangsverzogerung` | Eingangsverzögerung von 1 bis 60 Sekunden | `tempoentree` | Ja |
 | `switch.ding_dong_auf_innensirene` | Aktiviert oder deaktiviert DING DONG auf der Innensirene | `kiela` | Ja |
 | `switch.signalton_des_ubertragungsgerats` | Aktiviert oder deaktiviert den Signalton am Sender | `bipontransmiter` | Ja |
 | `select.signaltonlautstarke_der_sirenen` | Signaltonlautstärke: Niedrig, Mittel oder Hoch | `biplevel` | Ja |
