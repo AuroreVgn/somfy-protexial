@@ -47,7 +47,7 @@ Si cette intégration vous est utile et que vous souhaitez soutenir son dévelop
 
 Cette intégration permet d'utiliser une centrale d'alarme **Somfy Protexial, Protexiom ou Protexial IO directement dans Home Assistant**.
 
-🔀 La branche 2.2.x est un [fork](https://github.com/the8tre/somfy-protexial) maintenu et enrichi de l'intégration originale de [the8tre](https://github.com/the8tre), désormais archivée.
+🔀 Cette branche est un [fork](https://github.com/the8tre/somfy-protexial) maintenu et enrichi de l'intégration originale de [the8tre](https://github.com/the8tre), désormais archivée.
 
 Le projet vise notamment à prolonger la durée de vie de ces centrales et à anticiper :
 

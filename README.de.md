@@ -11,6 +11,7 @@
 
 > [!NOTE]
 > 📚 Die ausführliche Projektdokumentation ist im [Wiki](https://github.com/AuroreVgn/somfy-protexial/wiki) verfügbar und wird derzeit auf Französisch gepflegt.
+> Diese README-Datei wurde mit Unterstützung von KI übersetzt. Die französische README-Datei ist die maßgebliche Referenz.
 
 ## 🏠 Meine Home Assistant-Projekte
 
@@ -34,7 +35,7 @@ Wenn diese Integration für dich nützlich ist und du ihre Entwicklung und Pfleg
 
 ## 📑 Inhaltsverzeichnis
 
-- [ℹ️ Über diese Integration](#toc-section-1)
+- [ℹ️ Über diese Integration](#toc-section-2)
 - [📦 Installation](#toc-section-3)
 - [⚙️ Konfiguration](#toc-section-4)
 - [⚠️ Hinweise](#toc-section-5)
@@ -43,9 +44,11 @@ Wenn diese Integration für dich nützlich ist und du ihre Entwicklung und Pfleg
 
 <a name="toc-section-1"></a>
 
+## ℹ️ Über diese Integration
+
 <a name="toc-section-2"></a>
 
-🔀 Diese Version 2.2.x ist ein **aktualisierter Fork** der ursprünglichen Integration von [the8tre](https://github.com/the8tre).
+🔀 Diese Integration ist ein **aktualisierter Fork** der ursprünglichen Integration von [the8tre](https://github.com/the8tre).
 
 Die Hauptziele dieser Integration sind:
 
@@ -56,17 +59,17 @@ Diese Integration ermöglicht die Anbindung einer Somfy Protexial-, Protexiom- o
 
 ### Getestete Modelle
 
-| Modell | Version | Status | Elemente pausieren |
-| -------------- | --------------- | ------------------ | ------------------ |
-| Protexial IO | `2013 (v10_13)` | :white_check_mark: | :white_check_mark: |
-| Protexiom 5000 | `2013 (v10_3)` | :white_check_mark:  |
-| Protexiom 600 | `2008` | ✅ | ✅ |
-| Protexial | `2013 (v10_13)` | :white_check_mark:  |
-| Protexial | `2013 (v10_14)` | :white_check_mark:  |
-| Protexial | `2013 (v10_15)` | :white_check_mark: | :white_check_mark: |
-| Protexial | `2010 (v7_9)` | :white_check_mark:  |
-| Protexial | `2010 (v8_1)` | :white_check_mark:  |
-| Protexial | `2008` | :white_check_mark:  |
+| Modell | Status | Elemente pausieren |
+| -------------- | ------------------ | ------------------ |
+| Protexial IO | :white_check_mark: | :white_check_mark: |
+| Protexiom 5000 | :white_check_mark:  |
+| Protexiom 600 | ✅ | ✅ |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark: | :white_check_mark: |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
 
 ⚠️ Dass ein Modell hier nicht aufgeführt ist, bedeutet **nicht**, dass es nicht unterstützt wird. Es wurde möglicherweise lediglich noch nicht getestet oder gemeldet.
 
@@ -101,43 +104,43 @@ Die Sprache der Weboberfläche der Alarmzentrale ist unabhängig von der in Home
 
 #### Unterstützte Entitäten
 
-| Entität | Beschreibung | Version | Installateurcode erforderlich |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| :---: |
-| `alarm_control_panel.alarme` | Unterstützt die Modi `armed_away`, `armed_home` und `armed_night` | 1.2.4 | Nein |
-| `cover.volets` | Öffnen, Schließen und Stoppen. Keine Positionssteuerung. | 1.2.4 | Nein |
-| `light.lumieres` | Ein/Aus (der Status wird von der Integration verwaltet. Es kann nicht erkannt werden, ob das Licht über eine Fernbedienung, einen Schalter oder eine andere Integration geschaltet wurde.) | 1.2.4 | Nein |
-| `binary_sensor.batterie` | Zusammengefasster Batteriestatus | 1.2.4 | Nein |
-| `binary_sensor.boitier` | Status der Alarmzentrale | 1.2.4 | Nein |
-| `binary_sensor.communication_radio` | Status der Funkverbindung | 1.2.4 | Nein |
-| `binary_sensor.communication_gsm` | Status der GSM-Verbindung | 1.2.4 | Nein |
-| `binary_sensor.mouvement_detecte` | Status der Bewegungserkennung | 1.2.4 | Nein |
-| `binary_sensor.porte_ou_fenetre` | Status von Türen und Fenstern | 1.2.4 | Nein |
-| `binary_sensor.camera` | Status der Kameraverbindung | 1.2.4 | Nein |
-| `sensor.signal_gsm_5` | GSM-Signalstärke (/5) | 1.2.6 | Nein |
-| `sensor.operateur_gsma` | GSM-Netzbetreiber | 1.2.6 | Nein |
-| `sensor.alarme_derniere_sync` | Letzte Synchronisierung mit der Alarmanlage (der letzte Wert wird nach einem Neustart wiederhergestellt) | 2.0.7 | Nein |
-| `sensor.datum_und_uhrzeit_der_zentrale` | Zuletzt direkt aus der Zentrale gelesene Datums- und Uhrzeitangabe (letzter Wert wird nach einem Neustart wiederhergestellt) | 2.1.x | Nein |
-| `sensor.ereignisprotokoll` | Die 10 neuesten Ereignisse aus dem Protokoll der Zentrale. Der Zustand entspricht dem letzten Ereignis und das Attribut `events` enthält die detaillierte Liste | 2.2.0 | Nein |
+| Entität | Beschreibung | Installateurcode erforderlich |
+| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
+| `alarm_control_panel.alarm` | Unterstützt die Modi `armed_away`, `armed_home` und `armed_night` | Nein |
+| `cover.rollladen` | Öffnen, Schließen und Stoppen. Keine Positionssteuerung. | Nein |
+| `light.lichter` | Ein/Aus (der Status wird von der Integration verwaltet. Es kann nicht erkannt werden, ob das Licht über eine Fernbedienung, einen Schalter oder eine andere Integration geschaltet wurde.) | Nein |
+| `binary_sensor.batterie` | Zusammengefasster Batteriestatus | Nein |
+| `binary_sensor.sabotageschutz` | Status der Alarmzentrale | Nein |
+| `binary_sensor.kommunikation_zentrale_sensoren` | Status der Funkverbindung | Nein |
+| `binary_sensor.gsm_kommunikation` | Status der GSM-Verbindung | Nein |
+| `binary_sensor.bewegung` | Status der Bewegungserkennung | Nein |
+| `binary_sensor.turen_oder_fenster` | Status von Türen und Fenstern | Nein |
+| `binary_sensor.kamera` | Status der Kameraverbindung |  Nein |
+| `sensor.gsm_signal_5` | GSM-Signalstärke (/5) | Nein |
+| `sensor.gsm_anbieter` | GSM-Netzbetreiber | Nein |
+| `sensor.letzte_synchronisierung` | Letzte Synchronisierung mit der Alarmanlage (der letzte Wert wird nach einem Neustart wiederhergestellt) | Nein |
+| `sensor.datum_und_uhrzeit_der_zentrale` | Zuletzt direkt aus der Zentrale gelesene Datums- und Uhrzeitangabe (letzter Wert wird nach einem Neustart wiederhergestellt) | Nein |
+| `sensor.ereignisprotokoll` | Die 10 neuesten Ereignisse aus dem Protokoll der Zentrale. Der Zustand entspricht dem letzten Ereignis und das Attribut `events` enthält die detaillierte Liste | Nein |
 
 #### Für jedes Alarmgerät werden folgende Binary Sensoren mit Attributen erstellt:
 
-| Entität | Beschreibung – Attribute | Version | Installateurcode erforderlich | PAUSE-Steuerung (Installateurcode) |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------- | --------| :---: | :---: |
-| `binary_sensor.do_ouvt_xxx` | Türkontakt – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, offen/geschlossen, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.do_vitre_ouvt_xxx` | Fensterkontakt mit Glasbrucherkennung – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, offen/geschlossen, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.do_vitre_ouvt_xxx` | Akustischer Glasbruchmelder – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, offen/geschlossen, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.do_gar_xxx` | Garagentorkontakt – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, offen/geschlossen, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.dm_image_mvt_xxx` | Bewegungsmelder mit Bildaufnahme – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.dm_mvt_xxx` | Bewegungsmelder – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.tr_tel_xxx` | Alarmzentrale – Batterie, Verbindung zur Zentrale, Fehler, Sabotage | 2.0.0 | Nein | Nicht verfügbar |
-| `binary_sensor.clavier_clv_xxx` | Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.cl_lcd_clv_xxx` | LCD-Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.sir_ext_xxx` | Außensirene – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.sir_int_xxx` | Innensirene – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.d_fumee_fumee_xxx` | Rauchmelder – Batterie, Verbindung zur Zentrale, Fehler, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.tc_multi_tlcmd_xxx` | Mehrkanal-Fernbedienung – Verbindung zur Zentrale, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.tc_4_tlcmd_xxx` | Mehrzonen-Fernbedienung – Verbindung zur Zentrale, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
-| `binary_sensor.badge_bdg_axxx` | RFID-Badge – Verbindung zur Zentrale, pausiert | 2.0.0 | Nein | Ja, falls unterstützt |
+| Entität | Beschreibung – Attribute | Installateurcode erforderlich | PAUSE-Steuerung (Installateurcode) |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------- | --------| :---: |
+| `binary_sensor.do_ouvt_xxx` | Türkontakt – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, offen/geschlossen, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.do_vitre_ouvt_xxx` | Fensterkontakt mit Glasbrucherkennung – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, offen/geschlossen, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.do_vitre_ouvt_xxx` | Akustischer Glasbruchmelder – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, offen/geschlossen, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.do_gar_xxx` | Garagentorkontakt – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, offen/geschlossen, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.dm_image_mvt_xxx` | Bewegungsmelder mit Bildaufnahme – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.dm_mvt_xxx` | Bewegungsmelder – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.tr_tel_xxx` | Alarmzentrale – Batterie, Verbindung zur Zentrale, Fehler, Sabotage | Nein | Nicht verfügbar |
+| `binary_sensor.tastatur_clv_xxx` | Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.cl_lcd_clv_xxx` | LCD-Tastatur – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.sir_ext_xxx` | Außensirene – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.sir_int_xxx` | Innensirene – Batterie, Verbindung zur Zentrale, Fehler, Sabotage, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.rauchmelder_xxx` | Rauchmelder – Batterie, Verbindung zur Zentrale, Fehler, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.tc_multi_tlcmd_xxx` | Mehrkanal-Fernbedienung – Verbindung zur Zentrale, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.tc_4_tlcmd_xxx` | Mehrzonen-Fernbedienung – Verbindung zur Zentrale, pausiert | Nein | Ja, falls unterstützt |
+| `binary_sensor.badge_bdg_axxx` | RFID-Badge – Verbindung zur Zentrale, pausiert | Nein | Ja, falls unterstützt |
 
 Die Attribute sind im Menü **„Details“** sichtbar.
 
@@ -147,22 +150,22 @@ Die Attribute sind im Menü **„Details“** sichtbar.
 
 #### Unterstützte Schaltflächen
 
-| Entität | Beschreibung | Version | Installateurcode erforderlich |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| :---: |
-| `button.reinitialiser_defaut_alarme` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | 2.0.7 | Nein |
-| `button.reinitialiser_defaut_liaison_radio` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | 2.0.7 | Nein |
-| `button.reinitialiser_defaut_piles` | Batteriestörungen zurücksetzen | 2.0.7 | Nein |
-| `button.refresh` | Aktualisierung der Daten | 2.0.13 | Nein |
-| `button.datum_und_uhrzeit_der_zentrale_lesen` | Liest Datum und Uhrzeit, die aktuell in der Zentrale gespeichert sind | 2.1.x | Nein |
-| `button.datum_und_uhrzeit_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | 2.1.x | Nein |
-| `button.memory_open` * | **Speicher öffnen** — Versetzt die Zentrale für 2 Minuten in den Pausenmodus, etwa zum Batteriewechsel; ermöglicht auch das Anlernen neuer Geräte. | 2.2.2 | Ja |
-| `button.memory_close` * | **Speicher schließen** — Beendet den Speicher-/Pausenmodus der Zentrale. | 2.2.2 | Ja |
+| Entität | Beschreibung | Installateurcode erforderlich |
+| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------|
+| `button.alarmfehler_zurucksetzen` | Alarmstörungen zurücksetzen (Bewegung, Öffnung, Sabotage) | Nein |
+| `button.funkverbindungsfehler_zurucksetzen` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
+| `button.batteriefehler_zurucksetzen` | Batteriestörungen zurücksetzen | Nein |
+| `button.daten_aktualisieren` | Aktualisierung der Daten | Nein |
+| `button.datum_und_uhrzeit_der_zentrale_lesen` | Liest Datum und Uhrzeit, die aktuell in der Zentrale gespeichert sind | Ja |
+| `button.datum_und_uhrzeit_der_zentrale_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | Ja |
+| `button.anlern_speicher_offnen` * | **Speicher öffnen** — Versetzt die Zentrale für 2 Minuten in den Pausenmodus, etwa zum Batteriewechsel; ermöglicht auch das Anlernen neuer Geräte. | Ja |
+| `button.anlern_speicher_schliessen` * | **Speicher schließen** — Beendet den Speicher-/Pausenmodus der Zentrale. | Ja |
 
 
 
 *Die angegebenen Entitäts-IDs sind Beispiele; Home Assistant kann lokalisierte IDs vergeben. Installateur-Zugangsdaten und deaktivierter Alarm sind erforderlich. Für die Zentrale gibt es keinen PAUSE-Schalter und keinen auslesbaren Speicherstatus.
 
-#### ⏸️ Elemente pausieren / reaktivieren (Version 2.1):
+#### ⏸️ Elemente pausieren / reaktivieren:
 
 Wenn **Installateur**-Zugangsdaten konfiguriert sind, erstellt die Integration für jedes kompatible Element einen `(PAUSE)`-Schalter in der Gerätekategorie **Diagnose**.
 
@@ -181,29 +184,29 @@ Die Symbole entsprechen denen der zugehörigen Binärsensoren.
 | --- | :---: |
 | Nur kompatible Elemente | **Ja** |
 
-#### 🔄 Dynamisches Aktualisierungsintervall (Version 2.1):
+#### 🔄 Dynamisches Aktualisierungsintervall:
 Das Aktualisierungsintervall der Integration ist auch als `number`-Entität verfügbar. Der Wert kann direkt über die Benutzeroberfläche oder durch eine Automatisierung geändert werden, um die Abfragehäufigkeit der Zentrale dynamisch anzupassen und so den [Batterieverbrauch zu reduzieren](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 Der gewählte Wert bleibt nach dem Neuladen der Integration oder einem Neustart von Home Assistant erhalten.
 
 
-#### ⚙️ Allgemeine Einstellungen der Zentrale (Version 2.1):
+#### ⚙️ Allgemeine Einstellungen der Zentrale :
 
 Wenn **Installateur**-Zugangsdaten konfiguriert sind, kann die Integration außerdem mehrere allgemeine Einstellungen der Zentrale über Home Assistant lesen und ändern. Entitäten werden nur erstellt, wenn die entsprechende Einstellung auf der Zentrale vorhanden ist.
 
-| Entité | Description | Paramètre Somfy | Installateurcode erforderlich |
+| Entität | Beschreibung | Somfy-Parameter | Installateurcode erforderlich |
 | ------ | ----------- | --------------- | :---: |
-| `number.eingangsverzoegerung` | Eingangsverzögerung von 1 bis 60 Sekunden | `tempoentree` | Ja |
+| `number.eingangsverzogerung` | Eingangsverzögerung von 1 bis 60 Sekunden | `tempoentree` | Ja |
 | `switch.ding_dong_auf_innensirene` | Aktiviert oder deaktiviert DING DONG auf der Innensirene | `kiela` | Ja |
-| `switch.signalton_am_sender` | Aktiviert oder deaktiviert den Signalton am Sender | `bipontransmiter` | Ja |
-| `select.signaltonlautstaerke_der_sirenen` | Signaltonlautstärke: Niedrig, Mittel oder Hoch | `biplevel` | Ja |
-| `select.sirenenlautstaerke` | Sirenenlautstärke: Niedrig, Mittel oder Hoch | `sirenlevel` | Ja |
+| `switch.signalton_des_ubertragungsgerats` | Aktiviert oder deaktiviert den Signalton am Sender | `bipontransmiter` | Ja |
+| `select.signaltonlautstarke_der_sirenen` | Signaltonlautstärke: Niedrig, Mittel oder Hoch | `biplevel` | Ja |
+| `select.sirenenlautstarke` | Sirenenlautstärke: Niedrig, Mittel oder Hoch | `sirenlevel` | Ja |
 
 Änderungen erfolgen über das **Installateur**-Konto. Vor jedem Schreibvorgang liest die Integration das aktuelle Konfigurationsformular der Zentrale und ändert nur die angeforderte Einstellung, damit alle anderen Einstellungen erhalten bleiben.
 
 Die Schaltfläche **Datum und Uhrzeit der Zentrale lesen** liest die tatsächlich in der Zentrale gespeicherte Zeit und aktualisiert den zugehörigen Sensor. **Datum und Uhrzeit synchronisieren** kopiert die lokale Zeit von Home Assistant auf die Zentrale. Auch diese Funktionen verwenden das **Installateur**-Konto.
 
-#### 📜 Ereignisprotokoll (Version 2.2.0):
+#### 📜 Ereignisprotokoll :
 
 Die Integration stellt das **Ereignisprotokoll** der Zentrale über einen eigenen Sensor bereit. Die **10 neuesten Ereignisse** sind im Attribut `events` mit Datum, Uhrzeit, Ereignis, betroffenem Element und Somfy-Code verfügbar. Der Sensorzustand entspricht dem neuesten Ereignis.
 

@@ -11,6 +11,7 @@
 
 > [!NOTE]
 > 📚 A documentação detalhada do projeto está disponível na [Wiki](https://github.com/AuroreVgn/somfy-protexial/wiki), atualmente mantida em francês.
+> Este README foi traduzido com a ajuda de IA. O README em francês é a versão de referência.
 
 ## 🏠 Os meus projetos Home Assistant
 
@@ -47,7 +48,7 @@ Se esta integração lhe for útil e quiser apoiar o seu desenvolvimento e manut
 
 <a name="toc-section-2"></a>
 
-🔀 Esta versão 2.2.x é um **fork atualizado** da integração original de [the8tre](https://github.com/the8tre).
+🔀 Esta integração é um **fork atualizado** da integração original de [the8tre](https://github.com/the8tre).
 
 Os principais objetivos desta integração são antecipar:
 
@@ -58,17 +59,17 @@ Esta integração permite ligar centrais de alarme Somfy Protexial, Protexiom e 
 
 ### Modelos testados
 
-| Modelo | Versão | Estado | Pausa dos elementos |
-| -------------- | --------------- | ------------------ | ------------------ |
-| Protexial IO | `2013 (v10_13)` | :white_check_mark: | :white_check_mark: |
-| Protexiom 5000 | `2013 (v10_3)` | :white_check_mark:  |
-| Protexiom 600 | `2008` | ✅ | ✅ |
-| Protexial | `2013 (v10_13)` | :white_check_mark:  |
-| Protexial | `2013 (v10_14)` | :white_check_mark:  |
-| Protexial | `2013 (v10_15)` | :white_check_mark: | :white_check_mark: |
-| Protexial | `2010 (v7_9)` | :white_check_mark:  |
-| Protexial | `2010 (v8_1)` | :white_check_mark:  |
-| Protexial | `2008` | :white_check_mark:  |
+| Modelo | Estado | Pausa dos elementos |
+| -------------- | ------------------ | ------------------ |
+| Protexial IO | :white_check_mark: | :white_check_mark: |
+| Protexiom 5000 | :white_check_mark:  |
+| Protexiom 600 | ✅ | ✅ |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark: | :white_check_mark: |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
+| Protexial | :white_check_mark:  |
 
 ⚠️ O facto de um modelo não aparecer nesta lista **não significa** que não seja compatível. Apenas pode ainda não ter sido testado ou comunicado por outros utilizadores.
 
@@ -105,43 +106,43 @@ O idioma da interface web da central é independente do idioma utilizado no Home
 
 #### Entidades suportadas
 
-| Entidade | Descrição | Versão | Código de instalador necessário |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| :---: |
-| `alarm_control_panel.alarme` | Suporta os modos `armed_away`, `armed_home` e `armed_night` | 1.2.4 | Não |
-| `cover.volets` | Abrir, fechar e parar. O controlo de posição não é suportado. | 1.2.4 | Não |
-| `light.lumieres` | Ligar/desligar (o estado é mantido pela integração. Não é possível saber se as luzes foram ligadas ou desligadas através de um comando, interruptor ou outra integração). | 1.2.4 | Não |
-| `binary_sensor.batterie` | Estado agregado das baterias | 1.2.4 | Não |
-| `binary_sensor.boitier` | Estado da central | 1.2.4 | Não |
-| `binary_sensor.communication_radio` | Estado da comunicação por rádio | 1.2.4 | Não |
-| `binary_sensor.communication_gsm` | Estado da comunicação GSM | 1.2.4 | Não |
-| `binary_sensor.mouvement_detecte` | Estado da deteção de movimento | 1.2.4 | Não |
-| `binary_sensor.porte_ou_fenetre` | Estado de portas e janelas | 1.2.4 | Não |
-| `binary_sensor.camera` | Estado da ligação da câmara | 1.2.4 | Não |
-| `sensor.signal_gsm_5` | Intensidade do sinal GSM (/5) | 1.2.6 | Não |
-| `sensor.operateur_gsma` | Operador GSM | 1.2.6 | Não |
-| `sensor.alarme_derniere_sync` | Última sincronização com o alarme (o último valor é restaurado após um reinício) | 2.0.7 | Não |
-| `sensor.data_e_hora_da_central` | Última data e hora lidas diretamente da central (o último valor é restaurado após um reinício) | 2.1.x | Não |
-| `sensor.registo_de_eventos` | Os 10 eventos mais recentes do registo da central. O estado corresponde ao último evento e o atributo `events` contém a lista detalhada | 2.2.0 | Não |
+| Entidade | Descrição | Código de instalador necessário |
+| ----------------------------------- | ----------------------------------------------------------- | :---: |
+| `alarm_control_panel.alarme` | Suporta os modos `armed_away`, `armed_home` e `armed_night` | Não |
+| `cover.estores` | Abrir, fechar e parar. O controlo de posição não é suportado. | Não |
+| `light.luzes` | Ligar/desligar (o estado é mantido pela integração. Não é possível saber se as luzes foram ligadas ou desligadas através de um comando, interruptor ou outra integração). | Não |
+| `binary_sensor.pilha` | Estado agregado das baterias | Não |
+| `binary_sensor.autoprotecao` | Estado da central | Não |
+| `binary_sensor.comunicacao_central_sensores` | Estado da comunicação por rádio | Não |
+| `binary_sensor.comunicacao_gsm` | Estado da comunicação GSM | Não |
+| `binary_sensor.movimento` | Estado da deteção de movimento | Não |
+| `binary_sensor.portas_ou_janelas` | Estado de portas e janelas | Não |
+| `binary_sensor.camara` | Estado da ligação da câmara | Não |
+| `sensor.sinal_gsm_5` | Intensidade do sinal GSM (/5) | Não |
+| `sensor.operador_gsm` | Operador GSM | Não |
+| `sensor.ultima_sincronizacao` | Última sincronização com o alarme (o último valor é restaurado após um reinício) | Não |
+| `sensor.data_e_hora_da_central` | Última data e hora lidas diretamente da central (o último valor é restaurado após um reinício) | Não |
+| `sensor.registo_de_eventos` | Os 10 eventos mais recentes do registo da central. O estado corresponde ao último evento e o atributo `events` contém a lista detalhada | Não |
 
 #### São criados os seguintes sensores binários para representar cada dispositivo do sistema de alarme, incluindo os respetivos atributos:
 
-| Entidade | Descrição – Atributos | Versão | Código de instalador necessário | Controlo PAUSA (código de instalador) |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------- | --------| :---: | :---: |
-| `binary_sensor.do_ouvt_xxx` | Contacto de porta - Atributos: bateria, comunicação com a central, erro, sabotagem, aberta/fechada, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.do_vitre_ouvt_xxx` | Contacto de janela com deteção de quebra de vidro - Atributos: bateria, comunicação com a central, erro, sabotagem, aberta/fechada, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.do_vitre_ouvt_xxx` | Detetor acústico de quebra de vidro - Atributos: bateria, comunicação com a central, erro, sabotagem, aberta/fechada, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.do_gar_xxx` | Contacto da porta da garagem - Atributos: bateria, comunicação com a central, erro, sabotagem, aberta/fechada, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.dm_image_mvt_xxx` | Detetor de movimento com captura de imagem - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.dm_mvt_xxx` | Detetor de movimento - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.tr_tel_xxx` | Central de alarme - Atributos: bateria, comunicação com a central, erro, sabotagem | 2.0.0 | Não | Indisponível |
-| `binary_sensor.clavier_clv_xxx` | Teclado - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.cl_lcd_clv_xxx` | Teclado LCD - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.sir_ext_xxx` | Sirene exterior - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.sir_int_xxx` | Sirene interior - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.d_fumee_fumee_xxx` | Detetor de fumo - Atributos: bateria, comunicação com a central, erro, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.tc_multi_tlcmd_xxx` | Comando multicanal - Atributos: comunicação com a central, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.tc_4_tlcmd_xxx` | Comando para múltiplas zonas - Atributos: comunicação com a central, em pausa | 2.0.0 | Não | Sim, se suportado |
-| `binary_sensor.badge_bdg_axxx` | Identificador RFID - Atributos: comunicação com a central, em pausa | 2.0.0 | Não | Sim, se suportado |
+| Entidade | Descrição – Atributos | Código de instalador necessário | Controlo PAUSA (código de instalador) |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------- | :---: | :---: |
+| `binary_sensor.do_ouvt_xxx` | Contacto de porta - Atributos: bateria, comunicação com a central, erro, sabotagem, aberta/fechada, em pausa | Não | Sim, se suportado |
+| `binary_sensor.do_vitre_ouvt_xxx` | Contacto de janela com deteção de quebra de vidro - Atributos: bateria, comunicação com a central, erro, sabotagem, aberta/fechada, em pausa | Não | Sim, se suportado |
+| `binary_sensor.do_vitre_ouvt_xxx` | Detetor acústico de quebra de vidro - Atributos: bateria, comunicação com a central, erro, sabotagem, aberta/fechada, em pausa | Não | Sim, se suportado |
+| `binary_sensor.do_gar_xxx` | Contacto da porta da garagem - Atributos: bateria, comunicação com a central, erro, sabotagem, aberta/fechada, em pausa | Não | Sim, se suportado |
+| `binary_sensor.dm_image_mvt_xxx` | Detetor de movimento com captura de imagem - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | Não | Sim, se suportado |
+| `binary_sensor.dm_mvt_xxx` | Detetor de movimento - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | Não | Sim, se suportado |
+| `binary_sensor.tr_tel_xxx` | Central de alarme - Atributos: bateria, comunicação com a central, erro, sabotagem | Não | Indisponível |
+| `binary_sensor.teclado_clv_xxx` | Teclado - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | Não | Sim, se suportado |
+| `binary_sensor.cl_lcd_clv_xxx` | Teclado LCD - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | Não | Sim, se suportado |
+| `binary_sensor.sir_ext_xxx` | Sirene exterior - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | Não | Sim, se suportado |
+| `binary_sensor.sir_int_xxx` | Sirene interior - Atributos: bateria, comunicação com a central, erro, sabotagem, em pausa | Não | Sim, se suportado |
+| `binary_sensor.detetor_fumo_xxx` | Detetor de fumo - Atributos: bateria, comunicação com a central, erro, em pausa | Não | Sim, se suportado |
+| `binary_sensor.tc_multi_tlcmd_xxx` | Comando multicanal - Atributos: comunicação com a central, em pausa | Não | Sim, se suportado |
+| `binary_sensor.tc_4_tlcmd_xxx` | Comando para múltiplas zonas - Atributos: comunicação com a central, em pausa | Não | Sim, se suportado |
+| `binary_sensor.badge_bdg_axxx` | Identificador RFID - Atributos: comunicação com a central, em pausa | Não | Sim, se suportado |
 
 Os atributos podem ser consultados no menu **"Detalhes"**.
 
@@ -151,29 +152,29 @@ Os atributos podem ser consultados no menu **"Detalhes"**.
 
 #### Botões suportados
 
-| Entidade | Descrição | Versão | Código de instalador necessário |
-| ----------------------------------- | ----------------------------------------------------------- |-----------------------------------------------------------| :---: |
-| `button.reinitialiser_defaut_alarme` | Repor falhas de alarme (movimento, abertura e sabotagem) | 2.0.7 | Não |
-| `button.reinitialiser_defaut_liaison_radio` | Repor falhas de comunicação por rádio entre a central e os sensores | 2.0.7 | Não |
-| `button.reinitialiser_defaut_piles` | Repor falhas das baterias | 2.0.7 | Não |
-| `button.refresh` | | 2.0.13 | Não |
-| `button.ler_data_e_hora_da_central` | Lê a data e a hora atualmente guardadas na central | 2.1.x | Não |
-| `button.sincronizar_data_e_hora` | Sincroniza a data e a hora da central com a data e hora locais do Home Assistant | 2.1.x | Não |
-| `button.memory_open` * | **Abertura da memória** — Coloca a central em pausa durante 2 minutos para manutenção, como a substituição das pilhas; também permite emparelhar novos dispositivos. | 2.2.2 | Sim |
-| `button.memory_close` * | **Fecho da memória** — Termina o modo de memória/pausa da central. | 2.2.2 | Sim |
+| Entidade | Descrição | Código de instalador necessário |
+| ----------------------------------- | ----------------------------------------------------------- | :---: |
+| `button.repor_erro_do_alarme` | Repor falhas de alarme (movimento, abertura e sabotagem) | Não |
+| `button.repor_erro_da_ligacao_de_radio` | Repor falhas de comunicação por rádio entre a central e os sensores | Não |
+| `button.repor_erro_das_pilhas` | Repor falhas das baterias | Não |
+| `button.atualizar_dados` | Atualiza os dados da central | Não |
+| `button.ler_a_data_e_a_hora_da_central` | Lê a data e a hora atualmente guardadas na central | Sim |
+| `button.sincronizar_a_data_e_a_hora_da_central` | Sincroniza a data e a hora da central com a data e hora locais do Home Assistant | Sim |
+| `button.abrir_memoria_de_emparelhamento` * | **Abertura da memória** — Coloca a central em pausa durante 2 minutos para manutenção, como a substituição das pilhas; também permite emparelhar novos dispositivos. | Sim |
+| `button.fechar_memoria_de_emparelhamento` * | **Fecho da memória** — Termina o modo de memória/pausa da central. | Sim |
 
 
 
 *Os IDs de entidade são exemplos; o Home Assistant pode gerar IDs localizados. São necessárias credenciais de instalador e o alarme desativado. A central não tem interruptor PAUSA nem um estado de memória consultável.
 
-#### ⏸️ Pausa / reativação dos elementos (versão 2.1):
+#### ⏸️ Pausa / reativação dos elementos:
 
 Se as credenciais de **Instalador** estiverem configuradas, a integração cria um switch `(PAUSA)` para cada elemento compatível na categoria **Diagnóstico** do dispositivo.
 
 - **ON**: elemento ativo
 - **OFF**: elemento em pausa
 O comando utiliza temporariamente a conta **Instalador** e depois volta a ligar automaticamente a conta **Utilizador**.
-A página *Lista de elementos* do utilizador **Instalador** é detetada com fallback entre `/fr/i_listelmt.htm` e `/i_listelmt.htm` para melhorar a compatibilidade entre gerações de centrais.
+A página *Lista de elementos* do utilizador **Instalador** é detetada com um mecanismo alternativo entre `/fr/i_listelmt.htm` e `/i_listelmt.htm` para melhorar a compatibilidade entre gerações de centrais.
 
 ⚠️ Se o URL da sua central for diferente, informe-me para que eu possa atualizar a integração.
 
@@ -185,29 +186,29 @@ Os ícones correspondem aos dos respetivos sensores binários.
 | --- | :---: |
 | Apenas elementos compatíveis | **Sim** |
 
-#### 🔄 Intervalo de atualização dinâmico (versão 2.1):
+#### 🔄 Intervalo de atualização dinâmico:
 O intervalo de atualização da integração também está disponível como uma entidade `number`. O seu valor pode ser alterado diretamente na interface ou através de uma automatização para adaptar dinamicamente a frequência de consulta da central e assim [reduzir o consumo das pilhas](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 O valor selecionado é mantido após recarregar a integração ou reiniciar o Home Assistant.
 
 
-#### ⚙️ Definições gerais da central (versão 2.1):
+#### ⚙️ Definições gerais da central:
 
 Se as credenciais de **Instalador** estiverem configuradas, a integração também permite ler e alterar várias definições gerais da central através do Home Assistant. As entidades só são criadas se a definição correspondente estiver disponível na central.
 
-| Entité | Description | Paramètre Somfy | Código de instalador necessário |
+| Entidade | Descrição | Parâmetro Somfy | Código de instalador necessário |
 | ------ | ----------- | --------------- | :---: |
 | `number.temporizacao_de_entrada` | Temporização de entrada, de 1 a 60 segundos | `tempoentree` | Sim |
 | `switch.ding_dong_na_sirene_interior` | Ativa ou desativa o DING DONG na sirene interior | `kiela` | Sim |
-| `switch.bip_do_transmissor` | Ativa ou desativa o bip do transmissor | `bipontransmiter` | Sim |
-| `select.nivel_dos_bips_das_sirenes` | Nível dos bips: Baixo, Médio ou Alto | `biplevel` | Sim |
+| `switch.sinal_sonoro_do_transmissor` | Ativa ou desativa o bip do transmissor | `bipontransmiter` | Sim |
+| `select.nivel_dos_sinais_sonoros_das_sirenes` | Nível dos bips: Baixo, Médio ou Alto | `biplevel` | Sim |
 | `select.nivel_sonoro_das_sirenes` | Nível sonoro das sirenes: Baixo, Médio ou Alto | `sirenlevel` | Sim |
 
 As alterações são efetuadas através da conta **Instalador**. Antes de cada escrita, a integração volta a ler o formulário de configuração atual da central e altera apenas a definição solicitada, preservando todas as restantes definições.
 
 O botão **Ler data e hora da central** lê a hora realmente guardada na central e atualiza o sensor dedicado. **Sincronizar data e hora** copia a data e a hora locais do Home Assistant para a central. Estas funções também utilizam a conta **Instalador**.
 
-#### 📜 Registo de eventos (versão 2.2.0):
+#### 📜 Registo de eventos:
 
 A integração disponibiliza o **registo de eventos** da central através de um sensor dedicado. Os **10 eventos mais recentes** estão disponíveis no atributo `events`, com data, hora, evento, elemento relacionado e código Somfy. O estado do sensor corresponde ao evento mais recente.
 
