@@ -198,7 +198,7 @@ When **Installer** credentials are configured, the integration can also read and
 
 | Entity | Description | Somfy parameter | Installer code required |
 | ------ | ----------- | --------------- | :---: |
-| `number.refresh_interval` | Entry delay, from 1 to 60 seconds | `tempoentree` | Yes |
+| `number.entry_delay` | Entry delay, from 1 to 60 seconds | `tempoentree` | Yes |
 | `switch.ding_dong_on_indoor_siren` | Enables or disables DING DONG on the indoor siren | `kiela` | Yes |
 | `switch.transmitter_beep` | Enables or disables the transmitter beep | `bipontransmiter` | Yes |
 | `select.siren_beep_level` | Siren beep level: Low, Medium or High | `biplevel` | Yes |
