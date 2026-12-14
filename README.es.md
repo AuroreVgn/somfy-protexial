@@ -187,7 +187,7 @@ Los iconos coinciden con los de los sensores binarios correspondientes.
 | Solo elementos compatibles | **Sí** |
 
 #### 🔄 Intervalo de actualización dinámico:
-El intervalo de actualización de la integración también está disponible como una entidad `number`. Su valor puede modificarse directamente desde la interfaz o mediante una automatización para adaptar dinámicamente la frecuencia de consulta de la central y así [reducir el consumo de sus pilas](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
+Los intervalos de actualización para los estados de alarma armada y desarmada también están disponibles como dos entidades `number`. Sus valores pueden modificarse directamente desde la interfaz o mediante una automatización para adaptar dinámicamente la frecuencia de consulta de la central y así [reducir el consumo de sus pilas](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 El valor seleccionado se conserva después de recargar la integración o reiniciar Home Assistant.
 
