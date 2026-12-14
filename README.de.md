@@ -185,7 +185,7 @@ Die Symbole entsprechen denen der zugehörigen Binärsensoren.
 | Nur kompatible Elemente | **Ja** |
 
 #### 🔄 Dynamisches Aktualisierungsintervall:
-Das Aktualisierungsintervall der Integration ist auch als `number`-Entität verfügbar. Der Wert kann direkt über die Benutzeroberfläche oder durch eine Automatisierung geändert werden, um die Abfragehäufigkeit der Zentrale dynamisch anzupassen und so den [Batterieverbrauch zu reduzieren](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
+Die Aktualisierungsintervalle für den scharf- und unscharfgeschalteten Zustand sind als zwei `number`-Entitäten verfügbar. Ihre Werte können direkt über die Benutzeroberfläche oder durch eine Automatisierung geändert werden, um die Abfragehäufigkeit der Zentrale dynamisch anzupassen und so den [Batterieverbrauch zu reduzieren](https://github.com/AuroreVgn/somfy-protexial/wiki/Optimisation-de-la-dur%C3%A9e-de-vie-des-piles-de-la-Centrale#avec-un-intervalle-de-rafraichissement-variable).
 
 Der gewählte Wert bleibt nach dem Neuladen der Integration oder einem Neustart von Home Assistant erhalten.
 
