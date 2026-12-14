@@ -155,8 +155,8 @@ Die Attribute sind im Menü **„Details“** sichtbar.
 | `button.reinitialiser_defaut_liaison_radio` | Funkverbindungsfehler zwischen Zentrale und Sensoren zurücksetzen | Nein |
 | `button.reinitialiser_defaut_piles` | Batteriestörungen zurücksetzen | Nein |
 | `button.refresh` | Aktualisierung der Daten | Nein |
-| `button.datum_und_uhrzeit_der_zentrale_lesen` | Liest Datum und Uhrzeit, die aktuell in der Zentrale gespeichert sind | Nein |
-| `button.datum_und_uhrzeit_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | Nein |
+| `button.datum_und_uhrzeit_der_zentrale_lesen` | Liest Datum und Uhrzeit, die aktuell in der Zentrale gespeichert sind | Ja |
+| `button.datum_und_uhrzeit_synchronisieren` | Synchronisiert Datum und Uhrzeit der Zentrale mit der lokalen Zeit von Home Assistant | Ja |
 | `button.memory_open` * | **Speicher öffnen** — Versetzt die Zentrale für 2 Minuten in den Pausenmodus, etwa zum Batteriewechsel; ermöglicht auch das Anlernen neuer Geräte. | Ja |
 | `button.memory_close` * | **Speicher schließen** — Beendet den Speicher-/Pausenmodus der Zentrale. | Ja |
 
