@@ -233,21 +233,21 @@ async def async_setup_entry(
         # 1) Aggregated sensor (single binary per element)
         sensors.append(SomfyElementAggregateBinarySensor(coordinator, el, device_info))
 
-        # 2) Detailed sensors (disabled by design, keep commented)
+        # 2) Dedicated opening sensor: expose only the physical door state
+        # for elements whose type mapping explicitly includes the "door" flag.
+        # This reuses the existing coordinator data and does not add polling.
         fields = _fields_for_label(el.get("label"))
-        if not fields:
-            continue
-
-        # for field in fields:
-        #     cfg = FIELD_CONFIG[field].copy()
-        #     # If label contains "vitre" and this is a door flag, prefer WINDOW class
-        #     if field == "door" and "vitre" in (el.get("label", "").lower()):
-        #         cfg["class"] = BinarySensorDeviceClass.WINDOW
-        #     sensors.append(
-        #         SomfyElementBinarySensor(
-        #             coordinator, el, field, cfg, device_info
-        #         )
-        #     )
+        if fields and "door" in fields:
+            cfg = FIELD_CONFIG["door"].copy()
+            # Glass-break/opening detector labels use the WINDOW device class.
+            label = (el.get("label") or "").lower()
+            if "vitre" in label or "window" in label or "raam" in label:
+                cfg["class"] = BinarySensorDeviceClass.WINDOW
+            sensors.append(
+                SomfyElementBinarySensor(
+                    coordinator, el, "door", cfg, device_info
+                )
+            )
 
     async_add_entities(sensors)
 
@@ -327,6 +327,16 @@ class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
         return None
 
     @property
+    def available(self) -> bool:
+        """Do not report an opening state when the centrale omits the door flag."""
+        if not super().available:
+            return False
+        if self._field == "door":
+            el = self._find_element()
+            return el is not None and bool(get_raw_flag("door", el))
+        return self._find_element() is not None
+
+    @property
     def is_on(self) -> bool:
         """Interpret this flag for the element: True means 'problem', unless noted."""
         el = self._find_element()
@@ -353,7 +363,8 @@ class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
             return raw != "itemboxok"
 
         if self._field == "door":
-            # True when door/window is open (itemdoorok = closed)
+            # True when door/window is open (itemdoorok = closed).
+            # Missing values are handled as unavailable below, not as open.
             return raw != "itemdoorok"
 
         if self._field == "pause":
