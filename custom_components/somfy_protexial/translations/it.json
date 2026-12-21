@@ -14,6 +14,9 @@
           "username": "Nome utente",
           "password": "Password",
           "code": "Codice"
+        },
+        "data_description": {
+          "username": "Predefinito: non modificare per la stragrande maggioranza delle centrali."
         }
       },
       "admin_login": {
@@ -31,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»\n\nQuesta opzione aggiunge un sensore separato per ogni rilevatore di apertura e indica se è aperto o chiuso.",
+        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»\n\nSensori dedicati all'apertura: questa opzione aggiunge un sensore aggiuntivo e separato che indica se ogni apertura è aperta o chiusa.",
         "data": {
           "night_zones": "Inserisci zona/e notte",
           "home_zones": "Inserisci zona/e casa",
@@ -42,6 +45,10 @@
           "installer_password": "Password installatore (opzionale)",
           "arm_code_required": "Richiedi il codice per l’inserimento (il disinserimento resta protetto)",
           "enable_opening_sensors": "Sensori dedicati per l'apertura"
+        },
+        "data_description": {
+          "installer_password": "Inserire la password dell'installatore consente di accedere alle impostazioni avanzate, come la regolazione dell'ora e soprattutto la messa in pausa dei singoli elementi.",
+          "installer_username": "Predefinito: non modificare per la stragrande maggioranza delle centrali."
         }
       },
       "reauth_confirm": {
@@ -62,7 +69,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»\n\nQuesta opzione aggiunge un sensore separato per ogni rilevatore di apertura e indica se è aperto o chiuso.",
+        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»\n\nSensori dedicati all'apertura: questa opzione aggiunge un sensore aggiuntivo e separato che indica se ogni apertura è aperta o chiusa.",
         "data": {
           "night_zones": "Inserisci zona/e notte",
           "home_zones": "Inserisci zona/e casa",
@@ -72,6 +79,10 @@
           "installer_password": "Password installatore (opzionale)",
           "arm_code_required": "Richiedi il codice per l’inserimento (il disinserimento resta protetto)",
           "enable_opening_sensors": "Sensori dedicati per l'apertura"
+        },
+        "data_description": {
+          "installer_password": "Inserire la password dell'installatore consente di accedere alle impostazioni avanzate, come la regolazione dell'ora e soprattutto la messa in pausa dei singoli elementi.",
+          "installer_username": "Predefinito: non modificare per la stragrande maggioranza delle centrali."
         }
       }
     },
