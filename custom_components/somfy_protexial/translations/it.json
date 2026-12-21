@@ -40,7 +40,11 @@
           "idle_scan_interval": "Intervallo di aggiornamento con allarme disinserito, in secondi — 0 disabilita l'aggiornamento automatico",
           "installer_username": "Nome utente installatore (opzionale)",
           "installer_password": "Password installatore (opzionale)",
-          "arm_code_required": "Richiedi il codice per l’inserimento (il disinserimento resta protetto)"
+          "arm_code_required": "Richiedi il codice per l’inserimento (il disinserimento resta protetto)",
+          "enable_opening_sensors": "Sensori dedicati per l'apertura"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Crea un sensore separato che indica se ogni rilevatore compatibile è aperto o chiuso."
         }
       },
       "reauth_confirm": {
@@ -69,7 +73,11 @@
           "scan_interval": "Intervallo di scansione (secondi)",
           "installer_username": "Nome utente installatore (opzionale)",
           "installer_password": "Password installatore (opzionale)",
-          "arm_code_required": "Richiedi il codice per l’inserimento (il disinserimento resta protetto)"
+          "arm_code_required": "Richiedi il codice per l’inserimento (il disinserimento resta protetto)",
+          "enable_opening_sensors": "Sensori dedicati per l'apertura"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Crea un sensore separato che indica se ogni rilevatore compatibile è aperto o chiuso."
         }
       }
     },
