@@ -44,12 +44,11 @@
           "installer_username": "Installateur-Benutzername (optional)",
           "installer_password": "Installateur-Passwort (optional)",
           "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
-          "enable_opening_sensors": "Eigene Öffnungssensoren"
+          "enable_opening_sensors": "Eigene Öffnungssensoren (fügt einen separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist)"
         },
         "data_description": {
           "installer_password": "Die Eingabe des Installateurpassworts ermöglicht den Zugriff auf erweiterte Einstellungen, z. B. die Einstellung der Uhrzeit und vor allem das Pausieren einzelner Elemente.",
-          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern.",
-          "enable_opening_sensors": "Eigene Öffnungssensoren: Diese Option fügt einen zusätzlichen, separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist."
+          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
         }
       },
       "reauth_confirm": {
@@ -79,12 +78,11 @@
           "installer_username": "Installateur-Benutzername (optional)",
           "installer_password": "Installateur-Passwort (optional)",
           "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
-          "enable_opening_sensors": "Eigene Öffnungssensoren"
+          "enable_opening_sensors": "Eigene Öffnungssensoren (fügt einen separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist)"
         },
         "data_description": {
           "installer_password": "Die Eingabe des Installateurpassworts ermöglicht den Zugriff auf erweiterte Einstellungen, z. B. die Einstellung der Uhrzeit und vor allem das Pausieren einzelner Elemente.",
-          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern.",
-          "enable_opening_sensors": "Eigene Öffnungssensoren: Diese Option fügt einen zusätzlichen, separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist."
+          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
         }
       }
     },
