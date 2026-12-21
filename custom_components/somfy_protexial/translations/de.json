@@ -31,7 +31,7 @@
         }
       },
       "config": {
-        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'",
+        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'\n\nDiese Option erstellt für jeden Öffnungsmelder einen eigenen Sensor, der anzeigt, ob er geöffnet oder geschlossen ist.",
         "data": {
           "night_zones": "Nachtzone(n) scharf",
           "home_zones": "Anwesend-Zone(n) scharf",
@@ -43,9 +43,7 @@
           "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
           "enable_opening_sensors": "Eigene Öffnungssensoren"
         },
-        "data_description": {
-          "enable_opening_sensors": "Erstellt für jeden unterstützten Öffnungsmelder einen eigenen Sensor für den geöffneten oder geschlossenen Zustand."
-        }
+
       },
       "reauth_confirm": {
         "title": "Reauthentication",
@@ -65,7 +63,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'",
+        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'\n\nDiese Option erstellt für jeden Öffnungsmelder einen eigenen Sensor, der anzeigt, ob er geöffnet oder geschlossen ist.",
         "data": {
           "night_zones": "Nachtzone(n) scharf",
           "home_zones": "Anwesend-Zone(n) scharf",
@@ -76,9 +74,7 @@
           "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
           "enable_opening_sensors": "Eigene Öffnungssensoren"
         },
-        "data_description": {
-          "enable_opening_sensors": "Erstellt für jeden unterstützten Öffnungsmelder einen eigenen Sensor für den geöffneten oder geschlossenen Zustand."
-        }
+
       }
     },
     "error": {
