@@ -44,12 +44,11 @@
           "installer_username": "Installer username (optional)",
           "installer_password": "Installer password (optional)",
           "arm_code_required": "Require code for arming (disarming remains protected)",
-          "enable_opening_sensors": "Dedicated opening sensors"
+          "enable_opening_sensors": "Dedicated opening sensors (adds a separate sensor indicating whether each opening is open or closed)"
         },
         "data_description": {
           "installer_password": "Entering the installer password provides access to advanced settings, such as setting the time and, most importantly, pausing individual devices.",
-          "installer_username": "Default: do not change this for the vast majority of control panels.",
-          "enable_opening_sensors": "Dedicated opening sensors: this option adds an additional, separate sensor indicating whether each opening is open or closed."
+          "installer_username": "Default: do not change this for the vast majority of control panels."
         }
       },
       "reauth_confirm": {
@@ -79,12 +78,11 @@
           "installer_username": "Installer username (optional)",
           "installer_password": "Installer password (optional)",
           "arm_code_required": "Require code for arming (disarming remains protected)",
-          "enable_opening_sensors": "Dedicated opening sensors"
+          "enable_opening_sensors": "Dedicated opening sensors (adds a separate sensor indicating whether each opening is open or closed)"
         },
         "data_description": {
           "installer_password": "Entering the installer password provides access to advanced settings, such as setting the time and, most importantly, pausing individual devices.",
-          "installer_username": "Default: do not change this for the vast majority of control panels.",
-          "enable_opening_sensors": "Dedicated opening sensors: this option adds an additional, separate sensor indicating whether each opening is open or closed."
+          "installer_username": "Default: do not change this for the vast majority of control panels."
         }
       }
     },
