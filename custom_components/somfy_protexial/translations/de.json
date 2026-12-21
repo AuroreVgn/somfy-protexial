@@ -14,6 +14,9 @@
           "username": "Benutzername",
           "password": "Passwort",
           "code": "Code"
+        },
+        "data_description": {
+          "username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
         }
       },
       "admin_login": {
@@ -31,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'\n\nDiese Option erstellt für jeden Öffnungsmelder einen eigenen Sensor, der anzeigt, ob er geöffnet oder geschlossen ist.",
+        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'\n\nEigene Öffnungssensoren: Diese Option fügt einen zusätzlichen, separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist.",
         "data": {
           "night_zones": "Nachtzone(n) scharf",
           "home_zones": "Anwesend-Zone(n) scharf",
@@ -42,6 +45,10 @@
           "installer_password": "Installateur-Passwort (optional)",
           "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
           "enable_opening_sensors": "Eigene Öffnungssensoren"
+        },
+        "data_description": {
+          "installer_password": "Die Eingabe des Installateurpassworts ermöglicht den Zugriff auf erweiterte Einstellungen, z. B. die Einstellung der Uhrzeit und vor allem das Pausieren einzelner Elemente.",
+          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
         }
       },
       "reauth_confirm": {
@@ -62,7 +69,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'\n\nDiese Option erstellt für jeden Öffnungsmelder einen eigenen Sensor, der anzeigt, ob er geöffnet oder geschlossen ist.",
+        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'\n\nEigene Öffnungssensoren: Diese Option fügt einen zusätzlichen, separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist.",
         "data": {
           "night_zones": "Nachtzone(n) scharf",
           "home_zones": "Anwesend-Zone(n) scharf",
@@ -72,6 +79,10 @@
           "installer_password": "Installateur-Passwort (optional)",
           "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
           "enable_opening_sensors": "Eigene Öffnungssensoren"
+        },
+        "data_description": {
+          "installer_password": "Die Eingabe des Installateurpassworts ermöglicht den Zugriff auf erweiterte Einstellungen, z. B. die Einstellung der Uhrzeit und vor allem das Pausieren einzelner Elemente.",
+          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
         }
       }
     },
