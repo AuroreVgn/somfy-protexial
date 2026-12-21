@@ -14,6 +14,9 @@
           "username": "Username",
           "password": "Password",
           "code": "Code"
+        },
+        "data_description": {
+          "username": "Default: do not change this for the vast majority of control panels."
         }
       },
       "admin_login": {
@@ -40,7 +43,12 @@
           "idle_scan_interval": "Refresh interval when disarmed, in seconds — 0 disables automatic refresh",
           "installer_username": "Installer username (optional)",
           "installer_password": "Installer password (optional)",
-          "arm_code_required": "Require code for arming (disarming remains protected)"
+          "arm_code_required": "Require code for arming (disarming remains protected)",
+          "enable_opening_sensors": "Dedicated opening sensors (adds a separate sensor indicating whether each opening is open or closed)"
+        },
+        "data_description": {
+          "installer_password": "Entering the installer password provides access to advanced settings, such as setting the time and, most importantly, pausing individual devices.",
+          "installer_username": "Default: do not change this for the vast majority of control panels."
         }
       },
       "reauth_confirm": {
@@ -69,7 +77,12 @@
           "scan_interval": "Scan interval (seconds)",
           "installer_username": "Installer username (optional)",
           "installer_password": "Installer password (optional)",
-          "arm_code_required": "Require code for arming (disarming remains protected)"
+          "arm_code_required": "Require code for arming (disarming remains protected)",
+          "enable_opening_sensors": "Dedicated opening sensors (adds a separate sensor indicating whether each opening is open or closed)"
+        },
+        "data_description": {
+          "installer_password": "Entering the installer password provides access to advanced settings, such as setting the time and, most importantly, pausing individual devices.",
+          "installer_username": "Default: do not change this for the vast majority of control panels."
         }
       }
     },

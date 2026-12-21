@@ -14,6 +14,9 @@
           "username": "Benutzername",
           "password": "Passwort",
           "code": "Code"
+        },
+        "data_description": {
+          "username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
         }
       },
       "admin_login": {
@@ -40,7 +43,12 @@
           "idle_scan_interval": "Aktualisierungsintervall bei unscharfer Alarmanlage, in Sekunden — 0 deaktiviert die automatische Aktualisierung",
           "installer_username": "Installateur-Benutzername (optional)",
           "installer_password": "Installateur-Passwort (optional)",
-          "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)"
+          "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
+          "enable_opening_sensors": "Eigene Öffnungssensoren (fügt einen separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist)"
+        },
+        "data_description": {
+          "installer_password": "Die Eingabe des Installateurpassworts ermöglicht den Zugriff auf erweiterte Einstellungen, z. B. die Einstellung der Uhrzeit und vor allem das Pausieren einzelner Elemente.",
+          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
         }
       },
       "reauth_confirm": {
@@ -69,7 +77,12 @@
           "scan_interval": "Abfrageintervall (Sekunden)",
           "installer_username": "Installateur-Benutzername (optional)",
           "installer_password": "Installateur-Passwort (optional)",
-          "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)"
+          "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
+          "enable_opening_sensors": "Eigene Öffnungssensoren (fügt einen separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist)"
+        },
+        "data_description": {
+          "installer_password": "Die Eingabe des Installateurpassworts ermöglicht den Zugriff auf erweiterte Einstellungen, z. B. die Einstellung der Uhrzeit und vor allem das Pausieren einzelner Elemente.",
+          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
         }
       }
     },

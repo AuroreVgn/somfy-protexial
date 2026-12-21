@@ -284,6 +284,8 @@ Os diferentes modos de ativação utilizam as zonas configuradas na central Somf
 - **Modo presença** (opcional): zonas A, B, C, A+B, B+C ou A+C
 
 
+**Sensores dedicados à abertura** (ativados por predefinição): esta opção cria um sensor binário separado para cada dispositivo de abertura compatível. O respetivo ID de entidade reutiliza o do sensor geral, acrescentando o sufixo `_opening`. Indica apenas o estado físico: `on` quando a abertura está aberta e `off` quando está fechada. O sensor geral mantém o comportamento atual, incluindo as falhas e a memória de intrusão. Esta opção pode ser alterada durante a configuração inicial ou mais tarde no menu da roda dentada da integração. Reutiliza os dados já obtidos pela integração e não acrescenta pedidos à central.
+
 **Código de ativação/desativação:** se especificar um código, este continua sempre obrigatório para desativar. A opção **Exigir código para ativar** permite escolher se também deve ser introduzido ao ativar.
 
 **Intervalos de atualização:** dois intervalos, cada um de 0 segundos* a 24 horas (86 400 segundos):

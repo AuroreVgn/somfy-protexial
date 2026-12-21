@@ -284,6 +284,8 @@ The available arming modes are based on the zones configured in your Somfy alarm
 - **Home mode** (optional): Any combination of A, B, C, A+B, B+C or A+C
 
 
+**Dedicated opening sensors** (enabled by default): this option creates a separate binary sensor for each compatible opening device. Its entity ID reuses the general sensor's entity ID with the `_opening` suffix. It reports only the physical state: `on` when the opening is open and `off` when it is closed. The general sensor keeps its existing behavior, including faults and intrusion memory. You can change this option during initial setup or later from the integration's gear menu. It reuses data already retrieved by the integration and does not add any requests to the control panel.
+
 **Arm/Disarm Code:** If you specify a code, it always remains required for disarming. The **Require code for arming** option lets you choose whether it must also be entered when arming.
 
 **Refresh intervals:** two intervals, each from 0 second* to 24 hours (86,400 seconds):

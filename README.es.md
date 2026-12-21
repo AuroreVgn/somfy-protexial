@@ -284,6 +284,8 @@ Los distintos modos de armado utilizan las zonas configuradas en la central Somf
 - **Modo presencia** (opcional): zonas A, B, C, A+B, B+C o A+C
 
 
+**Sensores de apertura específicos** (activados de forma predeterminada): esta opción crea un sensor binario independiente para cada dispositivo de apertura compatible. Su ID de entidad reutiliza el del sensor general y añade el sufijo `_opening`. Solo indica el estado físico: `on` cuando la abertura está abierta y `off` cuando está cerrada. El sensor general conserva su comportamiento actual, incluidos los fallos y la memoria de intrusión. Esta opción se puede modificar durante la configuración inicial o más adelante desde el menú del engranaje de la integración. Reutiliza los datos que la integración ya ha obtenido y no añade solicitudes a la central.
+
 **Código de armado/desarmado:** si especificas un código, seguirá siendo siempre obligatorio para desarmar. La opción **Exigir código para armar** permite elegir si también debe introducirse al armar.
 
 **Intervalos de actualización:** dos intervalos, cada uno de 0 segundos* a 24 horas (86.400 segundos):

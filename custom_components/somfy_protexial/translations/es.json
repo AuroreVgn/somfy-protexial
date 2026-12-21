@@ -14,6 +14,9 @@
           "username": "Nombre de usuario",
           "password": "Contraseña",
           "code": "Código"
+        },
+        "data_description": {
+          "username": "Por defecto: no modificar en la inmensa mayoría de las centrales."
         }
       },
       "admin_login": {
@@ -40,7 +43,12 @@
           "idle_scan_interval": "Intervalo de actualización con la alarma desactivada, en segundos — 0 desactiva la actualización automática",
           "installer_username": "Nombre de usuario del instalador (opcional)",
           "installer_password": "Contraseña del instalador (opcional)",
-          "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)"
+          "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)",
+          "enable_opening_sensors": "Sensores de apertura dedicados (añade un sensor independiente que indica si cada abertura está abierta o cerrada)"
+        },
+        "data_description": {
+          "installer_password": "Introducir la contraseña del instalador permite acceder a los ajustes avanzados, como configurar la hora y, sobre todo, poner en pausa los distintos elementos.",
+          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales."
         }
       },
       "reauth_confirm": {
@@ -69,7 +77,12 @@
           "scan_interval": "Intervalo de consulta (segundos)",
           "installer_username": "Nombre de usuario del instalador (opcional)",
           "installer_password": "Contraseña del instalador (opcional)",
-          "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)"
+          "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)",
+          "enable_opening_sensors": "Sensores de apertura dedicados (añade un sensor independiente que indica si cada abertura está abierta o cerrada)"
+        },
+        "data_description": {
+          "installer_password": "Introducir la contraseña del instalador permite acceder a los ajustes avanzados, como configurar la hora y, sobre todo, poner en pausa los distintos elementos.",
+          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales."
         }
       }
     },

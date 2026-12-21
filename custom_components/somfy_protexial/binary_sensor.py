@@ -8,11 +8,20 @@ from homeassistant.components.binary_sensor import (
 )
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
+from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.entity import EntityCategory
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
+from homeassistant.util import slugify
 
-from .const import BINARY_SENSORS, COORDINATOR, DEVICE_INFO, DOMAIN
+from .const import (
+    BINARY_SENSORS,
+    CONF_ENABLE_OPENING_SENSORS,
+    COORDINATOR,
+    DEFAULT_ENABLE_OPENING_SENSORS,
+    DEVICE_INFO,
+    DOMAIN,
+)
 from .element_icons import get_element_icon
 
 _LOGGER = logging.getLogger(__name__)
@@ -214,6 +223,7 @@ async def async_setup_entry(
     coordinator = hass.data[DOMAIN][config_entry.entry_id][COORDINATOR]
     device_info = hass.data[DOMAIN][config_entry.entry_id][DEVICE_INFO]
     sensors = []
+    entity_registry = er.async_get(hass)
 
     # Static binary sensors from status.xml
     for sensor in BINARY_SENSORS:
@@ -231,23 +241,40 @@ async def async_setup_entry(
     elements = (coordinator.data or {}).get("elements", [])
     for el in elements:
         # 1) Aggregated sensor (single binary per element)
+        aggregate_unique_id = f"{DOMAIN}_elt_{el.get('code') or ''}_aggregate"
+        aggregate_entity_id = entity_registry.async_get_entity_id(
+            "binary_sensor", DOMAIN, aggregate_unique_id
+        )
+        aggregate_object_id = (
+            aggregate_entity_id.split(".", 1)[1]
+            if aggregate_entity_id
+            else slugify(f"{el.get('label') or ''} {el.get('name') or ''}")
+        )
         sensors.append(SomfyElementAggregateBinarySensor(coordinator, el, device_info))
 
-        # 2) Detailed sensors (disabled by design, keep commented)
+        # 2) Dedicated opening sensor: expose only the physical door state
+        # for elements whose type mapping explicitly includes the "door" flag.
+        # This reuses the existing coordinator data and does not add polling.
         fields = _fields_for_label(el.get("label"))
-        if not fields:
-            continue
-
-        # for field in fields:
-        #     cfg = FIELD_CONFIG[field].copy()
-        #     # If label contains "vitre" and this is a door flag, prefer WINDOW class
-        #     if field == "door" and "vitre" in (el.get("label", "").lower()):
-        #         cfg["class"] = BinarySensorDeviceClass.WINDOW
-        #     sensors.append(
-        #         SomfyElementBinarySensor(
-        #             coordinator, el, field, cfg, device_info
-        #         )
-        #     )
+        opening_sensors_enabled = config_entry.data.get(
+            CONF_ENABLE_OPENING_SENSORS, DEFAULT_ENABLE_OPENING_SENSORS
+        )
+        if opening_sensors_enabled and fields and "door" in fields:
+            cfg = FIELD_CONFIG["door"].copy()
+            # Glass-break/opening detector labels use the WINDOW device class.
+            label = (el.get("label") or "").lower()
+            if "vitre" in label or "window" in label or "raam" in label:
+                cfg["class"] = BinarySensorDeviceClass.WINDOW
+            sensors.append(
+                SomfyElementBinarySensor(
+                    coordinator,
+                    el,
+                    "door",
+                    cfg,
+                    device_info,
+                    suggested_object_id=f"{aggregate_object_id}_opening",
+                )
+            )
 
     async_add_entities(sensors)
 
@@ -289,7 +316,15 @@ class ProtexialBinarySensor(CoordinatorEntity, BinarySensorEntity):
 class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
     """One binary sensor per flag (battery/comm/house/tamper/door) for each element."""
 
-    def __init__(self, coordinator, element, field: str, cfg: dict, device_info):
+    def __init__(
+        self,
+        coordinator,
+        element,
+        field: str,
+        cfg: dict,
+        device_info,
+        suggested_object_id: str | None = None,
+    ):
         """Build a detailed per-flag sensor tied to one element."""
         super().__init__(coordinator)
         self._code = element.get("code") or ""
@@ -299,23 +334,28 @@ class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
         self._cfg = cfg
 
         self._attr_unique_id = f"{DOMAIN}_elt_{self._code}_{self._field}"
+        if suggested_object_id:
+            self._attr_suggested_object_id = suggested_object_id
         self._attr_device_info = device_info
         human_field = {
             "battery": "batterie",
             "comm": "radio",
             "house": "défaut",
             "tamper": "arrachement",
-            "door": "ouverture",
+            "door": "OUVERTURE",
         }.get(self._field, self._field)
         self._attr_name = f"{self._label} - {self._name_part} ({human_field})".strip(
             " -"
         )
         self._attr_device_class = cfg.get("class")
         self._icon = cfg.get("icon")
+        self._element = element
 
     @property
     def icon(self):
-        """Return the icon configured for this flag."""
+        """Return an element-specific icon for opening sensors."""
+        if self._field == "door":
+            return get_element_icon(self._element, alert=self.is_on)
         return self._icon
 
     def _find_element(self) -> dict | None:
@@ -325,6 +365,16 @@ class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
             if e.get("code") == self._code:
                 return e
         return None
+
+    @property
+    def available(self) -> bool:
+        """Do not report an opening state when the centrale omits the door flag."""
+        if not super().available:
+            return False
+        if self._field == "door":
+            el = self._find_element()
+            return el is not None and bool(get_raw_flag("door", el))
+        return self._find_element() is not None
 
     @property
     def is_on(self) -> bool:
@@ -353,7 +403,8 @@ class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
             return raw != "itemboxok"
 
         if self._field == "door":
-            # True when door/window is open (itemdoorok = closed)
+            # True when door/window is open (itemdoorok = closed).
+            # Missing values are handled as unavailable below, not as open.
             return raw != "itemdoorok"
 
         if self._field == "pause":
