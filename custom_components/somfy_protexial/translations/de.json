@@ -34,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'\n\nEigene Öffnungssensoren: Diese Option fügt einen zusätzlichen, separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist.",
+        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'",
         "data": {
           "night_zones": "Nachtzone(n) scharf",
           "home_zones": "Anwesend-Zone(n) scharf",
@@ -48,7 +48,8 @@
         },
         "data_description": {
           "installer_password": "Die Eingabe des Installateurpassworts ermöglicht den Zugriff auf erweiterte Einstellungen, z. B. die Einstellung der Uhrzeit und vor allem das Pausieren einzelner Elemente.",
-          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
+          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern.",
+          "enable_opening_sensors": "Eigene Öffnungssensoren: Diese Option fügt einen zusätzlichen, separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist."
         }
       },
       "reauth_confirm": {
@@ -69,7 +70,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'\n\nEigene Öffnungssensoren: Diese Option fügt einen zusätzlichen, separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist.",
+        "description": "Wählen Sie zusätzliche optionale Scharfstellungsmodi neben 'Abwesend scharf (Zonen A+B+C)'",
         "data": {
           "night_zones": "Nachtzone(n) scharf",
           "home_zones": "Anwesend-Zone(n) scharf",
@@ -82,7 +83,8 @@
         },
         "data_description": {
           "installer_password": "Die Eingabe des Installateurpassworts ermöglicht den Zugriff auf erweiterte Einstellungen, z. B. die Einstellung der Uhrzeit und vor allem das Pausieren einzelner Elemente.",
-          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern."
+          "installer_username": "Standard: Bei der überwiegenden Mehrheit der Zentralen nicht ändern.",
+          "enable_opening_sensors": "Eigene Öffnungssensoren: Diese Option fügt einen zusätzlichen, separaten Sensor hinzu, der anzeigt, ob jeder Öffnungskontakt geöffnet oder geschlossen ist."
         }
       }
     },
