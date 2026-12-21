@@ -282,6 +282,8 @@ De verschillende inschakelmodi zijn gebaseerd op de zones die in de Somfy-alarmc
 - **Aanwezigheidsmodus** (optioneel): zones A, B, C, A+B, B+C of A+C
 
 
+**Afzonderlijke openingssensoren** (standaard ingeschakeld): deze optie maakt voor elk compatibel openingsapparaat een aparte binaire sensor aan. De entity-ID is gebaseerd op die van de algemene sensor, met het achtervoegsel `_opening`. De sensor geeft uitsluitend de fysieke status weer: `on` wanneer de opening open is en `off` wanneer deze gesloten is. De algemene sensor behoudt zijn huidige werking, inclusief storingen en het intrusiegeheugen. Je kunt deze optie wijzigen tijdens de eerste configuratie of later via het tandwielmenu van de integratie. De optie gebruikt gegevens die de integratie al heeft opgehaald en voegt geen extra verzoeken aan de centrale toe.
+
 **In-/uitschakelcode:** als je een code opgeeft, blijft deze altijd vereist voor het uitschakelen. Met de optie **Code vereisen voor inschakelen** kun je kiezen of de code ook bij het inschakelen moet worden ingevoerd.
 
 **Vernieuwingsintervallen:** twee intervallen, elk van 0 seconden* tot 24 uur (86.400 seconden):
