@@ -40,7 +40,11 @@
           "idle_scan_interval": "Intervalle d’actualisation alarme désactivée, en secondes — 0 désactive l’actualisation automatique",
           "installer_username": "Nom d’utilisateur Installateur (optionnel)",
           "installer_password": "Mot de passe Installateur (optionnel)",
-          "arm_code_required": "Code requis pour l’armement (le désarmement reste protégé)"
+          "arm_code_required": "Code requis pour l’armement (le désarmement reste protégé)",
+          "enable_opening_sensors": "Capteurs dédiés à l’ouverture"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Ajoute un capteur distinct indiquant si chaque ouvrant compatible est ouvert ou fermé."
         }
       },
       "reauth_confirm": {
@@ -69,7 +73,11 @@
           "scan_interval": "Intervalle de rafraîchissement (secondes)",
           "installer_username": "Nom d’utilisateur Installateur (optionnel)",
           "installer_password": "Mot de passe Installateur (optionnel)",
-          "arm_code_required": "Code requis pour l’armement (le désarmement reste protégé)"
+          "arm_code_required": "Code requis pour l’armement (le désarmement reste protégé)",
+          "enable_opening_sensors": "Capteurs dédiés à l’ouverture"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Ajoute un capteur distinct indiquant si chaque ouvrant compatible est ouvert ou fermé."
         }
       }
     },
