@@ -232,8 +232,8 @@ class ProtexialConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                         CONF_ARM_CODE: arm_code,
                         CONF_ARM_CODE_REQUIRED: user_input[CONF_ARM_CODE_REQUIRED],
                         CONF_ENABLE_OPENING_SENSORS: user_input[
-                        CONF_ENABLE_OPENING_SENSORS
-                    ],
+                            CONF_ENABLE_OPENING_SENSORS
+                        ],
                         CONF_SCAN_INTERVAL: user_input.get(
                             CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL
                         ),
