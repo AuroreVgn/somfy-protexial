@@ -231,7 +231,9 @@ class ProtexialConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                         CONF_HOME_ZONES: home_zones,
                         CONF_ARM_CODE: arm_code,
                         CONF_ARM_CODE_REQUIRED: user_input[CONF_ARM_CODE_REQUIRED],
-                        CONF_ENABLE_OPENING_SENSORS: user_input[CONF_ENABLE_OPENING_SENSORS],
+                        CONF_ENABLE_OPENING_SENSORS: user_input[
+                            CONF_ENABLE_OPENING_SENSORS
+                        ],
                         CONF_SCAN_INTERVAL: user_input.get(
                             CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL
                         ),
@@ -413,7 +415,9 @@ class ProtexialOptionsFlowHandler(config_entries.OptionsFlow):
                     CONF_HOME_ZONES: home_zones,
                     CONF_ARM_CODE: arm_code,
                     CONF_ARM_CODE_REQUIRED: user_input[CONF_ARM_CODE_REQUIRED],
-                    CONF_ENABLE_OPENING_SENSORS: user_input[CONF_ENABLE_OPENING_SENSORS],
+                    CONF_ENABLE_OPENING_SENSORS: user_input[
+                            CONF_ENABLE_OPENING_SENSORS
+                        ],
                     # Keep the original setup values for backward compatibility.
                     # Runtime changes are managed by the refresh interval entities.
                     CONF_SCAN_INTERVAL: self._config_entry.data.get(
