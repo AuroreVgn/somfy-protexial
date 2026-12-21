@@ -42,8 +42,7 @@
           "installer_password": "Installer password (optional)",
           "arm_code_required": "Require code for arming (disarming remains protected)",
           "enable_opening_sensors": "Dedicated opening sensors"
-        },
-
+        }
       },
       "reauth_confirm": {
         "title": "Reauthentication",
@@ -73,8 +72,7 @@
           "installer_password": "Installer password (optional)",
           "arm_code_required": "Require code for arming (disarming remains protected)",
           "enable_opening_sensors": "Dedicated opening sensors"
-        },
-
+        }
       }
     },
     "error": {
