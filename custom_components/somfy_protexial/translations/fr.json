@@ -34,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Choisissez d'autres modes optionnels d'armement en plus de 'Armer en absence (Zones A+B+C)'\n\nCapteurs dédiés à l'ouverture : cette option ajoute un capteur supplémentaire distinct indiquant si chaque ouvrant est ouvert ou fermé.",
+        "description": "Choisissez d'autres modes optionnels d'armement en plus de 'Armer en absence (Zones A+B+C)'",
         "data": {
           "night_zones": "Zone(s) Nuit",
           "home_zones": "Zone(s) en présence",
@@ -48,7 +48,8 @@
         },
         "data_description": {
           "installer_password": "Saisir le mot de passe installateur permet d'accéder aux réglages avancés tels que la mise à l'heure, mais surtout à la mise en pause des différents éléments.",
-          "installer_username": "Par défaut : ne pas modifier pour l'immense majorité des centrales."
+          "installer_username": "Par défaut : ne pas modifier pour l'immense majorité des centrales.",
+          "enable_opening_sensors": "Capteurs dédiés à l'ouverture : cette option ajoute un capteur supplémentaire distinct indiquant si chaque ouvrant est ouvert ou fermé."
         }
       },
       "reauth_confirm": {
@@ -69,7 +70,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Choisissez d'autres modes optionnels d'armement en plus de 'Armer en absence (Zones A+B+C)'\n\nCapteurs dédiés à l'ouverture : cette option ajoute un capteur supplémentaire distinct indiquant si chaque ouvrant est ouvert ou fermé.",
+        "description": "Choisissez d'autres modes optionnels d'armement en plus de 'Armer en absence (Zones A+B+C)'",
         "data": {
           "night_zones": "Zone(s) Nuit",
           "home_zones": "Zone(s) en présence",
@@ -82,7 +83,8 @@
         },
         "data_description": {
           "installer_password": "Saisir le mot de passe installateur permet d'accéder aux réglages avancés tels que la mise à l'heure, mais surtout à la mise en pause des différents éléments.",
-          "installer_username": "Par défaut : ne pas modifier pour l'immense majorité des centrales."
+          "installer_username": "Par défaut : ne pas modifier pour l'immense majorité des centrales.",
+          "enable_opening_sensors": "Capteurs dédiés à l'ouverture : cette option ajoute un capteur supplémentaire distinct indiquant si chaque ouvrant est ouvert ou fermé."
         }
       }
     },
