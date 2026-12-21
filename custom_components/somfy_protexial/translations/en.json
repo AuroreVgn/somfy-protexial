@@ -34,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Choose other optional arm modes in addition to 'Arm away (Zones A+B+C)'\n\nDedicated opening sensors: this option adds an additional, separate sensor indicating whether each opening is open or closed.",
+        "description": "Choose other optional arm modes in addition to 'Arm away (Zones A+B+C)'",
         "data": {
           "night_zones": "Arm night zone(s)",
           "home_zones": "Arm home zone(s)",
@@ -48,7 +48,8 @@
         },
         "data_description": {
           "installer_password": "Entering the installer password provides access to advanced settings, such as setting the time and, most importantly, pausing individual devices.",
-          "installer_username": "Default: do not change this for the vast majority of control panels."
+          "installer_username": "Default: do not change this for the vast majority of control panels.",
+          "enable_opening_sensors": "Dedicated opening sensors: this option adds an additional, separate sensor indicating whether each opening is open or closed."
         }
       },
       "reauth_confirm": {
@@ -69,7 +70,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Choose other optional arm modes in addition to 'Arm away (Zones A+B+C)'\n\nDedicated opening sensors: this option adds an additional, separate sensor indicating whether each opening is open or closed.",
+        "description": "Choose other optional arm modes in addition to 'Arm away (Zones A+B+C)'",
         "data": {
           "night_zones": "Arm night zone(s)",
           "home_zones": "Arm home zone(s)",
@@ -82,7 +83,8 @@
         },
         "data_description": {
           "installer_password": "Entering the installer password provides access to advanced settings, such as setting the time and, most importantly, pausing individual devices.",
-          "installer_username": "Default: do not change this for the vast majority of control panels."
+          "installer_username": "Default: do not change this for the vast majority of control panels.",
+          "enable_opening_sensors": "Dedicated opening sensors: this option adds an additional, separate sensor indicating whether each opening is open or closed."
         }
       }
     },
