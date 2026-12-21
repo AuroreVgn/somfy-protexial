@@ -31,7 +31,7 @@
         }
       },
       "config": {
-        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»",
+        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»\n\nEsta opção cria um sensor separado para cada detetor de abertura e indica se está aberto ou fechado.",
         "data": {
           "night_zones": "Ativar zona(s) noturna(s)",
           "home_zones": "Ativar zona(s) em casa",
@@ -43,9 +43,7 @@
           "arm_code_required": "Exigir código para ativar (a desativação continua protegida)",
           "enable_opening_sensors": "Sensores dedicados de abertura"
         },
-        "data_description": {
-          "enable_opening_sensors": "Cria um sensor separado que indica se cada detetor compatível está aberto ou fechado."
-        }
+
       },
       "reauth_confirm": {
         "title": "Reauthentication",
@@ -65,7 +63,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»",
+        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»\n\nEsta opção cria um sensor separado para cada detetor de abertura e indica se está aberto ou fechado.",
         "data": {
           "night_zones": "Ativar zona(s) noturna(s)",
           "home_zones": "Ativar zona(s) em casa",
@@ -76,9 +74,7 @@
           "arm_code_required": "Exigir código para ativar (a desativação continua protegida)",
           "enable_opening_sensors": "Sensores dedicados de abertura"
         },
-        "data_description": {
-          "enable_opening_sensors": "Cria um sensor separado que indica se cada detetor compatível está aberto ou fechado."
-        }
+
       }
     },
     "error": {
