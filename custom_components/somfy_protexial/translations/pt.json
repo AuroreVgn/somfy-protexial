@@ -34,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»\n\nSensores dedicados de abertura: esta opção adiciona um sensor adicional e separado que indica se cada abertura está aberta ou fechada.",
+        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»",
         "data": {
           "night_zones": "Ativar zona(s) noturna(s)",
           "home_zones": "Ativar zona(s) em casa",
@@ -48,7 +48,8 @@
         },
         "data_description": {
           "installer_password": "Introduzir a palavra-passe do instalador permite aceder às definições avançadas, como acertar a hora e, sobretudo, colocar os vários elementos em pausa.",
-          "installer_username": "Por predefinição: não alterar na grande maioria das centrais."
+          "installer_username": "Por predefinição: não alterar na grande maioria das centrais.",
+          "enable_opening_sensors": "Sensores dedicados de abertura: esta opção adiciona um sensor adicional e separado que indica se cada abertura está aberta ou fechada."
         }
       },
       "reauth_confirm": {
@@ -69,7 +70,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»\n\nSensores dedicados de abertura: esta opção adiciona um sensor adicional e separado que indica se cada abertura está aberta ou fechada.",
+        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»",
         "data": {
           "night_zones": "Ativar zona(s) noturna(s)",
           "home_zones": "Ativar zona(s) em casa",
@@ -82,7 +83,8 @@
         },
         "data_description": {
           "installer_password": "Introduzir a palavra-passe do instalador permite aceder às definições avançadas, como acertar a hora e, sobretudo, colocar os vários elementos em pausa.",
-          "installer_username": "Por predefinição: não alterar na grande maioria das centrais."
+          "installer_username": "Por predefinição: não alterar na grande maioria das centrais.",
+          "enable_opening_sensors": "Sensores dedicados de abertura: esta opção adiciona um sensor adicional e separado que indica se cada abertura está aberta ou fechada."
         }
       }
     },
