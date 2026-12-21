@@ -40,7 +40,11 @@
           "idle_scan_interval": "Vernieuwingsinterval bij uitgeschakeld alarm, in seconden — 0 schakelt automatische vernieuwing uit",
           "installer_username": "Gebruikersnaam installateur (optioneel)",
           "installer_password": "Wachtwoord installateur (optioneel)",
-          "arm_code_required": "Code vereisen voor inschakelen (uitschakelen blijft beveiligd)"
+          "arm_code_required": "Code vereisen voor inschakelen (uitschakelen blijft beveiligd)",
+          "enable_opening_sensors": "Aparte openingssensoren"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Maakt een aparte sensor die aangeeft of elke ondersteunde openingsdetector open of gesloten is."
         }
       },
       "reauth_confirm": {
@@ -69,7 +73,11 @@
           "scan_interval": "Scaninterval (seconden)",
           "installer_username": "Gebruikersnaam installateur (optioneel)",
           "installer_password": "Wachtwoord installateur (optioneel)",
-          "arm_code_required": "Code vereisen voor inschakelen (uitschakelen blijft beveiligd)"
+          "arm_code_required": "Code vereisen voor inschakelen (uitschakelen blijft beveiligd)",
+          "enable_opening_sensors": "Aparte openingssensoren"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Maakt een aparte sensor die aangeeft of elke ondersteunde openingsdetector open of gesloten is."
         }
       }
     },
