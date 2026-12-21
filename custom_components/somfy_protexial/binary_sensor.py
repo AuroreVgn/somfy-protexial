@@ -14,7 +14,14 @@ from homeassistant.util import slugify
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from .const import BINARY_SENSORS, COORDINATOR, DEVICE_INFO, DOMAIN
+from .const import (
+    BINARY_SENSORS,
+    CONF_ENABLE_OPENING_SENSORS,
+    COORDINATOR,
+    DEFAULT_ENABLE_OPENING_SENSORS,
+    DEVICE_INFO,
+    DOMAIN,
+)
 from .element_icons import get_element_icon
 
 _LOGGER = logging.getLogger(__name__)
@@ -249,7 +256,10 @@ async def async_setup_entry(
         # for elements whose type mapping explicitly includes the "door" flag.
         # This reuses the existing coordinator data and does not add polling.
         fields = _fields_for_label(el.get("label"))
-        if fields and "door" in fields:
+        opening_sensors_enabled = config_entry.data.get(
+            CONF_ENABLE_OPENING_SENSORS, DEFAULT_ENABLE_OPENING_SENSORS
+        )
+        if opening_sensors_enabled and fields and "door" in fields:
             cfg = FIELD_CONFIG["door"].copy()
             # Glass-break/opening detector labels use the WINDOW device class.
             label = (el.get("label") or "").lower()
