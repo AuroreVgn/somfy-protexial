@@ -44,12 +44,11 @@
           "installer_username": "Nombre de usuario del instalador (opcional)",
           "installer_password": "Contraseña del instalador (opcional)",
           "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)",
-          "enable_opening_sensors": "Sensores de apertura dedicados"
+          "enable_opening_sensors": "Sensores de apertura dedicados (añade un sensor independiente que indica si cada abertura está abierta o cerrada)"
         },
         "data_description": {
           "installer_password": "Introducir la contraseña del instalador permite acceder a los ajustes avanzados, como configurar la hora y, sobre todo, poner en pausa los distintos elementos.",
-          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales.",
-          "enable_opening_sensors": "Sensores dedicados de apertura: esta opción añade un sensor adicional e independiente que indica si cada abertura está abierta o cerrada."
+          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales."
         }
       },
       "reauth_confirm": {
@@ -79,12 +78,11 @@
           "installer_username": "Nombre de usuario del instalador (opcional)",
           "installer_password": "Contraseña del instalador (opcional)",
           "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)",
-          "enable_opening_sensors": "Sensores de apertura dedicados"
+          "enable_opening_sensors": "Sensores de apertura dedicados (añade un sensor independiente que indica si cada abertura está abierta o cerrada)"
         },
         "data_description": {
           "installer_password": "Introducir la contraseña del instalador permite acceder a los ajustes avanzados, como configurar la hora y, sobre todo, poner en pausa los distintos elementos.",
-          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales.",
-          "enable_opening_sensors": "Sensores dedicados de apertura: esta opción añade un sensor adicional e independiente que indica si cada abertura está abierta o cerrada."
+          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales."
         }
       }
     },
