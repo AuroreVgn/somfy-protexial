@@ -14,6 +14,9 @@
           "username": "Nome de utilizador",
           "password": "Palavra-passe",
           "code": "Código"
+        },
+        "data_description": {
+          "username": "Por predefinição: não alterar na grande maioria das centrais."
         }
       },
       "admin_login": {
@@ -31,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»\n\nEsta opção cria um sensor separado para cada detetor de abertura e indica se está aberto ou fechado.",
+        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»\n\nSensores dedicados de abertura: esta opção adiciona um sensor adicional e separado que indica se cada abertura está aberta ou fechada.",
         "data": {
           "night_zones": "Ativar zona(s) noturna(s)",
           "home_zones": "Ativar zona(s) em casa",
@@ -42,6 +45,10 @@
           "installer_password": "Palavra-passe do instalador (opcional)",
           "arm_code_required": "Exigir código para ativar (a desativação continua protegida)",
           "enable_opening_sensors": "Sensores dedicados de abertura"
+        },
+        "data_description": {
+          "installer_password": "Introduzir a palavra-passe do instalador permite aceder às definições avançadas, como acertar a hora e, sobretudo, colocar os vários elementos em pausa.",
+          "installer_username": "Por predefinição: não alterar na grande maioria das centrais."
         }
       },
       "reauth_confirm": {
@@ -62,7 +69,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»\n\nEsta opção cria um sensor separado para cada detetor de abertura e indica se está aberto ou fechado.",
+        "description": "Escolha outros modos de ativação opcionais além de «Ativar ausente (Zonas A+B+C)»\n\nSensores dedicados de abertura: esta opção adiciona um sensor adicional e separado que indica se cada abertura está aberta ou fechada.",
         "data": {
           "night_zones": "Ativar zona(s) noturna(s)",
           "home_zones": "Ativar zona(s) em casa",
@@ -72,6 +79,10 @@
           "installer_password": "Palavra-passe do instalador (opcional)",
           "arm_code_required": "Exigir código para ativar (a desativação continua protegida)",
           "enable_opening_sensors": "Sensores dedicados de abertura"
+        },
+        "data_description": {
+          "installer_password": "Introduzir a palavra-passe do instalador permite aceder às definições avançadas, como acertar a hora e, sobretudo, colocar os vários elementos em pausa.",
+          "installer_username": "Por predefinição: não alterar na grande maioria das centrais."
         }
       }
     },
