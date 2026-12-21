@@ -31,7 +31,7 @@
         }
       },
       "config": {
-        "description": "Elige otros modos de armado opcionales además de «Armado ausente (Zonas A+B+C)»",
+        "description": "Elige otros modos de armado opcionales además de «Armado ausente (Zonas A+B+C)»\n\nEsta opción crea un sensor independiente para cada detector de apertura e indica si está abierto o cerrado.",
         "data": {
           "night_zones": "Armar zona(s) nocturna(s)",
           "home_zones": "Armar zona(s) en casa",
@@ -43,9 +43,7 @@
           "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)",
           "enable_opening_sensors": "Sensores de apertura dedicados"
         },
-        "data_description": {
-          "enable_opening_sensors": "Crea un sensor independiente que indica si cada detector compatible está abierto o cerrado."
-        }
+
       },
       "reauth_confirm": {
         "title": "Reauthentication",
@@ -65,7 +63,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Elige otros modos de armado opcionales además de «Armado ausente (Zonas A+B+C)»",
+        "description": "Elige otros modos de armado opcionales además de «Armado ausente (Zonas A+B+C)»\n\nEsta opción crea un sensor independiente para cada detector de apertura e indica si está abierto o cerrado.",
         "data": {
           "night_zones": "Armar zona(s) nocturna(s)",
           "home_zones": "Armar zona(s) en casa",
@@ -76,9 +74,7 @@
           "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)",
           "enable_opening_sensors": "Sensores de apertura dedicados"
         },
-        "data_description": {
-          "enable_opening_sensors": "Crea un sensor independiente que indica si cada detector compatible está abierto o cerrado."
-        }
+
       }
     },
     "error": {
