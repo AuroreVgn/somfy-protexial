@@ -42,8 +42,7 @@
           "installer_password": "Installateur-Passwort (optional)",
           "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
           "enable_opening_sensors": "Eigene Öffnungssensoren"
-        },
-
+        }
       },
       "reauth_confirm": {
         "title": "Reauthentication",
@@ -73,8 +72,7 @@
           "installer_password": "Installateur-Passwort (optional)",
           "arm_code_required": "Code zum Scharfschalten erforderlich (Unscharfschalten bleibt geschützt)",
           "enable_opening_sensors": "Eigene Öffnungssensoren"
-        },
-
+        }
       }
     },
     "error": {
