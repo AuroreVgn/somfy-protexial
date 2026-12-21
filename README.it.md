@@ -283,6 +283,8 @@ Le diverse modalità di inserimento utilizzano le zone configurate nella central
 - **Modalità presenza** (opzionale): zone A, B, C, A+B, B+C o A+C
 
 
+**Sensori dedicati all’apertura** (attivati per impostazione predefinita): questa opzione crea un sensore binario separato per ogni dispositivo di apertura compatibile. Il suo ID entità riprende quello del sensore generale aggiungendo il suffisso `_opening`. Indica esclusivamente lo stato fisico: `on` quando l’apertura è aperta e `off` quando è chiusa. Il sensore generale mantiene il comportamento attuale, inclusi i guasti e la memoria di intrusione. L’opzione può essere modificata durante la configurazione iniziale o successivamente dal menu con l’icona a ingranaggio dell’integrazione. Riutilizza i dati già acquisiti dall’integrazione e non aggiunge richieste alla centrale.
+
 **Codice di inserimento/disinserimento:** se specifichi un codice, resta sempre obbligatorio per il disinserimento. L’opzione **Richiedi il codice per l’inserimento** permette di scegliere se deve essere richiesto anche durante l’inserimento.
 
 **Intervalli di aggiornamento:** due intervalli, ciascuno da 0 secondi* a 24 ore (86.400 secondi):
