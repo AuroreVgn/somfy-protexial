@@ -34,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Elige otros modos de armado opcionales además de «Armado ausente (Zonas A+B+C)»\n\nSensores dedicados de apertura: esta opción añade un sensor adicional e independiente que indica si cada abertura está abierta o cerrada.",
+        "description": "Elige otros modos de armado opcionales además de «Armado ausente (Zonas A+B+C)»",
         "data": {
           "night_zones": "Armar zona(s) nocturna(s)",
           "home_zones": "Armar zona(s) en casa",
@@ -48,7 +48,8 @@
         },
         "data_description": {
           "installer_password": "Introducir la contraseña del instalador permite acceder a los ajustes avanzados, como configurar la hora y, sobre todo, poner en pausa los distintos elementos.",
-          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales."
+          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales.",
+          "enable_opening_sensors": "Sensores dedicados de apertura: esta opción añade un sensor adicional e independiente que indica si cada abertura está abierta o cerrada."
         }
       },
       "reauth_confirm": {
@@ -69,7 +70,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Elige otros modos de armado opcionales además de «Armado ausente (Zonas A+B+C)»\n\nSensores dedicados de apertura: esta opción añade un sensor adicional e independiente que indica si cada abertura está abierta o cerrada.",
+        "description": "Elige otros modos de armado opcionales además de «Armado ausente (Zonas A+B+C)»",
         "data": {
           "night_zones": "Armar zona(s) nocturna(s)",
           "home_zones": "Armar zona(s) en casa",
@@ -82,7 +83,8 @@
         },
         "data_description": {
           "installer_password": "Introducir la contraseña del instalador permite acceder a los ajustes avanzados, como configurar la hora y, sobre todo, poner en pausa los distintos elementos.",
-          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales."
+          "installer_username": "Por defecto: no modificar en la inmensa mayoría de las centrales.",
+          "enable_opening_sensors": "Sensores dedicados de apertura: esta opción añade un sensor adicional e independiente que indica si cada abertura está abierta o cerrada."
         }
       }
     },
