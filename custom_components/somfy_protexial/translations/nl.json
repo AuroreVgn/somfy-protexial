@@ -31,7 +31,7 @@
         }
       },
       "config": {
-        "description": "Kies andere optionele inschakelmodi naast ‘Afwezig inschakelen (zones A+B+C)’",
+        "description": "Kies andere optionele inschakelmodi naast ‘Afwezig inschakelen (zones A+B+C)’\n\nDeze optie maakt voor elke openingsdetector een aparte sensor die aangeeft of deze open of gesloten is.",
         "data": {
           "night_zones": "Nachtzone(s) inschakelen",
           "home_zones": "Thuiszone(s) inschakelen",
@@ -43,9 +43,7 @@
           "arm_code_required": "Code vereisen voor inschakelen (uitschakelen blijft beveiligd)",
           "enable_opening_sensors": "Aparte openingssensoren"
         },
-        "data_description": {
-          "enable_opening_sensors": "Maakt een aparte sensor die aangeeft of elke ondersteunde openingsdetector open of gesloten is."
-        }
+
       },
       "reauth_confirm": {
         "title": "Reauthentication",
@@ -65,7 +63,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Kies andere optionele inschakelmodi naast ‘Afwezig inschakelen (zones A+B+C)’",
+        "description": "Kies andere optionele inschakelmodi naast ‘Afwezig inschakelen (zones A+B+C)’\n\nDeze optie maakt voor elke openingsdetector een aparte sensor die aangeeft of deze open of gesloten is.",
         "data": {
           "night_zones": "Nachtzone(s) inschakelen",
           "home_zones": "Thuiszone(s) inschakelen",
@@ -76,9 +74,7 @@
           "arm_code_required": "Code vereisen voor inschakelen (uitschakelen blijft beveiligd)",
           "enable_opening_sensors": "Aparte openingssensoren"
         },
-        "data_description": {
-          "enable_opening_sensors": "Maakt een aparte sensor die aangeeft of elke ondersteunde openingsdetector open of gesloten is."
-        }
+
       }
     },
     "error": {
