@@ -191,6 +191,8 @@ Les modes d'armement utilisent les zones définies dans la centrale :
 - **Nuit** : combinaison de zones configurable ;
 - **Présence** : combinaison de zones configurable.
 
+**Capteurs dédiés à l’ouverture** (activés par défaut) : cette option ajoute, pour chaque ouvrant compatible, un capteur binaire distinct dont l’identifiant reprend celui du capteur général avec le suffixe `_opening`. Il indique uniquement l’état physique de l’ouvrant : `on` lorsqu’il est ouvert et `off` lorsqu’il est fermé. Le capteur général conserve son fonctionnement actuel, notamment pour les défauts et la mémoire d’intrusion. Cette option peut être modifiée lors de la configuration initiale ou ultérieurement depuis la roue dentée de l’intégration. Elle réutilise les données déjà récupérées par l’intégration et n’ajoute aucune requête à la centrale.
+
 **Code d'armement :** si un code est configuré, il reste requis pour le désarmement. L'option **Code requis pour l'armement** détermine s'il doit également être demandé lors de l'armement.
 
 **Intervalles de rafraîchissement :** deux intervalles configurables de `0` à 86 400 secondes :
