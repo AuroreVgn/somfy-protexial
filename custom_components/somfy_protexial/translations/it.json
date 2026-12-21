@@ -31,7 +31,7 @@
         }
       },
       "config": {
-        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»",
+        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»\n\nQuesta opzione aggiunge un sensore separato per ogni rilevatore di apertura e indica se è aperto o chiuso.",
         "data": {
           "night_zones": "Inserisci zona/e notte",
           "home_zones": "Inserisci zona/e casa",
@@ -43,9 +43,7 @@
           "arm_code_required": "Richiedi il codice per l’inserimento (il disinserimento resta protetto)",
           "enable_opening_sensors": "Sensori dedicati per l'apertura"
         },
-        "data_description": {
-          "enable_opening_sensors": "Crea un sensore separato che indica se ogni rilevatore compatibile è aperto o chiuso."
-        }
+
       },
       "reauth_confirm": {
         "title": "Reauthentication",
@@ -65,7 +63,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»",
+        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»\n\nQuesta opzione aggiunge un sensore separato per ogni rilevatore di apertura e indica se è aperto o chiuso.",
         "data": {
           "night_zones": "Inserisci zona/e notte",
           "home_zones": "Inserisci zona/e casa",
@@ -76,9 +74,7 @@
           "arm_code_required": "Richiedi il codice per l’inserimento (il disinserimento resta protetto)",
           "enable_opening_sensors": "Sensori dedicati per l'apertura"
         },
-        "data_description": {
-          "enable_opening_sensors": "Crea un sensore separato che indica se ogni rilevatore compatibile è aperto o chiuso."
-        }
+
       }
     },
     "error": {
