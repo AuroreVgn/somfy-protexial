@@ -42,8 +42,7 @@
           "installer_password": "Palavra-passe do instalador (opcional)",
           "arm_code_required": "Exigir código para ativar (a desativação continua protegida)",
           "enable_opening_sensors": "Sensores dedicados de abertura"
-        },
-
+        }
       },
       "reauth_confirm": {
         "title": "Reauthentication",
@@ -73,8 +72,7 @@
           "installer_password": "Palavra-passe do instalador (opcional)",
           "arm_code_required": "Exigir código para ativar (a desativação continua protegida)",
           "enable_opening_sensors": "Sensores dedicados de abertura"
-        },
-
+        }
       }
     },
     "error": {
