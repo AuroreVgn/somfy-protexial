@@ -40,7 +40,11 @@
           "idle_scan_interval": "Refresh interval when disarmed, in seconds — 0 disables automatic refresh",
           "installer_username": "Installer username (optional)",
           "installer_password": "Installer password (optional)",
-          "arm_code_required": "Require code for arming (disarming remains protected)"
+          "arm_code_required": "Require code for arming (disarming remains protected)",
+          "enable_opening_sensors": "Dedicated opening sensors"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Creates a separate sensor showing whether each supported opening detector is open or closed."
         }
       },
       "reauth_confirm": {
@@ -69,7 +73,11 @@
           "scan_interval": "Scan interval (seconds)",
           "installer_username": "Installer username (optional)",
           "installer_password": "Installer password (optional)",
-          "arm_code_required": "Require code for arming (disarming remains protected)"
+          "arm_code_required": "Require code for arming (disarming remains protected)",
+          "enable_opening_sensors": "Dedicated opening sensors"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Creates a separate sensor showing whether each supported opening detector is open or closed."
         }
       }
     },
