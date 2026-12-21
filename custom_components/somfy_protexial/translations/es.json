@@ -40,7 +40,11 @@
           "idle_scan_interval": "Intervalo de actualización con la alarma desactivada, en segundos — 0 desactiva la actualización automática",
           "installer_username": "Nombre de usuario del instalador (opcional)",
           "installer_password": "Contraseña del instalador (opcional)",
-          "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)"
+          "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)",
+          "enable_opening_sensors": "Sensores de apertura dedicados"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Crea un sensor independiente que indica si cada detector compatible está abierto o cerrado."
         }
       },
       "reauth_confirm": {
@@ -69,7 +73,11 @@
           "scan_interval": "Intervalo de consulta (segundos)",
           "installer_username": "Nombre de usuario del instalador (opcional)",
           "installer_password": "Contraseña del instalador (opcional)",
-          "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)"
+          "arm_code_required": "Exigir código para armar (el desarmado sigue protegido)",
+          "enable_opening_sensors": "Sensores de apertura dedicados"
+        },
+        "data_description": {
+          "enable_opening_sensors": "Crea un sensor independiente que indica si cada detector compatible está abierto o cerrado."
         }
       }
     },
