@@ -31,7 +31,7 @@
         }
       },
       "config": {
-        "description": "Choose other optional arm modes in addition to 'Arm away (Zones A+B+C)'",
+        "description": "Choose other optional arm modes in addition to 'Arm away (Zones A+B+C)'\n\nThis option creates a separate sensor for each opening detector, showing whether it is open or closed.",
         "data": {
           "night_zones": "Arm night zone(s)",
           "home_zones": "Arm home zone(s)",
@@ -43,9 +43,7 @@
           "arm_code_required": "Require code for arming (disarming remains protected)",
           "enable_opening_sensors": "Dedicated opening sensors"
         },
-        "data_description": {
-          "enable_opening_sensors": "Creates a separate sensor showing whether each supported opening detector is open or closed."
-        }
+
       },
       "reauth_confirm": {
         "title": "Reauthentication",
@@ -65,7 +63,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Choose other optional arm modes in addition to 'Arm away (Zones A+B+C)'",
+        "description": "Choose other optional arm modes in addition to 'Arm away (Zones A+B+C)'\n\nThis option creates a separate sensor for each opening detector, showing whether it is open or closed.",
         "data": {
           "night_zones": "Arm night zone(s)",
           "home_zones": "Arm home zone(s)",
@@ -76,9 +74,7 @@
           "arm_code_required": "Require code for arming (disarming remains protected)",
           "enable_opening_sensors": "Dedicated opening sensors"
         },
-        "data_description": {
-          "enable_opening_sensors": "Creates a separate sensor showing whether each supported opening detector is open or closed."
-        }
+
       }
     },
     "error": {
