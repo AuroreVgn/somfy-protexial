@@ -34,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»\n\nSensori dedicati all'apertura: questa opzione aggiunge un sensore aggiuntivo e separato che indica se ogni apertura è aperta o chiusa.",
+        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»",
         "data": {
           "night_zones": "Inserisci zona/e notte",
           "home_zones": "Inserisci zona/e casa",
@@ -48,7 +48,8 @@
         },
         "data_description": {
           "installer_password": "Inserire la password dell'installatore consente di accedere alle impostazioni avanzate, come la regolazione dell'ora e soprattutto la messa in pausa dei singoli elementi.",
-          "installer_username": "Predefinito: non modificare per la stragrande maggioranza delle centrali."
+          "installer_username": "Predefinito: non modificare per la stragrande maggioranza delle centrali.",
+          "enable_opening_sensors": "Sensori dedicati all'apertura: questa opzione aggiunge un sensore aggiuntivo e separato che indica se ogni apertura è aperta o chiusa."
         }
       },
       "reauth_confirm": {
@@ -69,7 +70,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»\n\nSensori dedicati all'apertura: questa opzione aggiunge un sensore aggiuntivo e separato che indica se ogni apertura è aperta o chiusa.",
+        "description": "Scegli altre modalità di inserimento opzionali oltre a «Inserimento fuori casa (Zone A+B+C)»",
         "data": {
           "night_zones": "Inserisci zona/e notte",
           "home_zones": "Inserisci zona/e casa",
@@ -82,7 +83,8 @@
         },
         "data_description": {
           "installer_password": "Inserire la password dell'installatore consente di accedere alle impostazioni avanzate, come la regolazione dell'ora e soprattutto la messa in pausa dei singoli elementi.",
-          "installer_username": "Predefinito: non modificare per la stragrande maggioranza delle centrali."
+          "installer_username": "Predefinito: non modificare per la stragrande maggioranza delle centrali.",
+          "enable_opening_sensors": "Sensori dedicati all'apertura: questa opzione aggiunge un sensore aggiuntivo e separato che indica se ogni apertura è aperta o chiusa."
         }
       }
     },
