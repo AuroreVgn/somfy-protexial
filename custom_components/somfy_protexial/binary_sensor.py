@@ -342,17 +342,20 @@ class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
             "comm": "radio",
             "house": "défaut",
             "tamper": "arrachement",
-            "door": "ouverture",
+            "door": "OUVERTURE",
         }.get(self._field, self._field)
         self._attr_name = f"{self._label} - {self._name_part} ({human_field})".strip(
             " -"
         )
         self._attr_device_class = cfg.get("class")
         self._icon = cfg.get("icon")
+        self._element = element
 
     @property
     def icon(self):
-        """Return the icon configured for this flag."""
+        """Return an element-specific icon for opening sensors."""
+        if self._field == "door":
+            return get_element_icon(self._element, alert=self.is_on)
         return self._icon
 
     def _find_element(self) -> dict | None:
