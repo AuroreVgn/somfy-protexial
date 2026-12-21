@@ -33,12 +33,14 @@ from .const import (
     CONF_ARM_CODE_REQUIRED,
     CONF_CODE,
     CONF_CODES,
+    CONF_ENABLE_OPENING_SENSORS,
     CONF_HOME_ZONES,
     CONF_IDLE_SCAN_INTERVAL,
     CONF_INSTALLER_PASSWORD,
     CONF_INSTALLER_USERNAME,
     CONF_NIGHT_ZONES,
     CONF_SW_VERSION,
+    DEFAULT_ENABLE_OPENING_SENSORS,
     DEFAULT_IDLE_SCAN_INTERVAL,
     DEFAULT_SCAN_INTERVAL,
     DOMAIN,
@@ -229,6 +231,7 @@ class ProtexialConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                         CONF_HOME_ZONES: home_zones,
                         CONF_ARM_CODE: arm_code,
                         CONF_ARM_CODE_REQUIRED: user_input[CONF_ARM_CODE_REQUIRED],
+                        CONF_ENABLE_OPENING_SENSORS: user_input[CONF_ENABLE_OPENING_SENSORS],
                         CONF_SCAN_INTERVAL: user_input.get(
                             CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL
                         ),
@@ -268,6 +271,10 @@ class ProtexialConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                         TextSelectorConfig(type=TextSelectorType.PASSWORD)
                     ),
                     vol.Required(CONF_ARM_CODE_REQUIRED, default=True): cv.boolean,
+                    vol.Required(
+                        CONF_ENABLE_OPENING_SENSORS,
+                        default=DEFAULT_ENABLE_OPENING_SENSORS,
+                    ): cv.boolean,
                     vol.Optional(CONF_INSTALLER_USERNAME, default="i"): cv.string,
                     vol.Optional(CONF_INSTALLER_PASSWORD): TextSelector(
                         TextSelectorConfig(type=TextSelectorType.PASSWORD)
@@ -406,6 +413,7 @@ class ProtexialOptionsFlowHandler(config_entries.OptionsFlow):
                     CONF_HOME_ZONES: home_zones,
                     CONF_ARM_CODE: arm_code,
                     CONF_ARM_CODE_REQUIRED: user_input[CONF_ARM_CODE_REQUIRED],
+                    CONF_ENABLE_OPENING_SENSORS: user_input[CONF_ENABLE_OPENING_SENSORS],
                     # Keep the original setup values for backward compatibility.
                     # Runtime changes are managed by the refresh interval entities.
                     CONF_SCAN_INTERVAL: self._config_entry.data.get(
@@ -456,6 +464,13 @@ class ProtexialOptionsFlowHandler(config_entries.OptionsFlow):
                         CONF_ARM_CODE_REQUIRED,
                         default=self._config_entry.data.get(
                             CONF_ARM_CODE_REQUIRED, True
+                        ),
+                    ): cv.boolean,
+                    vol.Required(
+                        CONF_ENABLE_OPENING_SENSORS,
+                        default=self._config_entry.data.get(
+                            CONF_ENABLE_OPENING_SENSORS,
+                            DEFAULT_ENABLE_OPENING_SENSORS,
                         ),
                     ): cv.boolean,
                     vol.Optional(
