@@ -8,7 +8,9 @@ from homeassistant.components.binary_sensor import (
 )
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
+from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.entity import EntityCategory
+from homeassistant.util import slugify
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
@@ -214,6 +216,7 @@ async def async_setup_entry(
     coordinator = hass.data[DOMAIN][config_entry.entry_id][COORDINATOR]
     device_info = hass.data[DOMAIN][config_entry.entry_id][DEVICE_INFO]
     sensors = []
+    entity_registry = er.async_get(hass)
 
     # Static binary sensors from status.xml
     for sensor in BINARY_SENSORS:
@@ -231,6 +234,15 @@ async def async_setup_entry(
     elements = (coordinator.data or {}).get("elements", [])
     for el in elements:
         # 1) Aggregated sensor (single binary per element)
+        aggregate_unique_id = f"{DOMAIN}_elt_{el.get('code') or ''}_aggregate"
+        aggregate_entity_id = entity_registry.async_get_entity_id(
+            "binary_sensor", DOMAIN, aggregate_unique_id
+        )
+        aggregate_object_id = (
+            aggregate_entity_id.split(".", 1)[1]
+            if aggregate_entity_id
+            else slugify(f"{el.get('label') or ''} {el.get('name') or ''}")
+        )
         sensors.append(SomfyElementAggregateBinarySensor(coordinator, el, device_info))
 
         # 2) Dedicated opening sensor: expose only the physical door state
@@ -245,7 +257,12 @@ async def async_setup_entry(
                 cfg["class"] = BinarySensorDeviceClass.WINDOW
             sensors.append(
                 SomfyElementBinarySensor(
-                    coordinator, el, "door", cfg, device_info
+                    coordinator,
+                    el,
+                    "door",
+                    cfg,
+                    device_info,
+                    suggested_object_id=f"{aggregate_object_id}_opening",
                 )
             )
 
@@ -289,7 +306,15 @@ class ProtexialBinarySensor(CoordinatorEntity, BinarySensorEntity):
 class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
     """One binary sensor per flag (battery/comm/house/tamper/door) for each element."""
 
-    def __init__(self, coordinator, element, field: str, cfg: dict, device_info):
+    def __init__(
+        self,
+        coordinator,
+        element,
+        field: str,
+        cfg: dict,
+        device_info,
+        suggested_object_id: str | None = None,
+    ):
         """Build a detailed per-flag sensor tied to one element."""
         super().__init__(coordinator)
         self._code = element.get("code") or ""
@@ -299,6 +324,8 @@ class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
         self._cfg = cfg
 
         self._attr_unique_id = f"{DOMAIN}_elt_{self._code}_{self._field}"
+        if suggested_object_id:
+            self._attr_suggested_object_id = suggested_object_id
         self._attr_device_info = device_info
         human_field = {
             "battery": "batterie",
