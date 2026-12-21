@@ -34,7 +34,7 @@
         }
       },
       "config": {
-        "description": "Kies andere optionele inschakelmodi naast ‘Afwezig inschakelen (zones A+B+C)’\n\nSpeciale openingssensoren: deze optie voegt een extra, afzonderlijke sensor toe die aangeeft of elke opening open of gesloten is.",
+        "description": "Kies andere optionele inschakelmodi naast ‘Afwezig inschakelen (zones A+B+C)’",
         "data": {
           "night_zones": "Nachtzone(s) inschakelen",
           "home_zones": "Thuiszone(s) inschakelen",
@@ -48,7 +48,8 @@
         },
         "data_description": {
           "installer_password": "Door het installateurswachtwoord in te voeren krijgt u toegang tot geavanceerde instellingen, zoals het instellen van de tijd en vooral het pauzeren van afzonderlijke elementen.",
-          "installer_username": "Standaard: niet wijzigen voor de overgrote meerderheid van de centrales."
+          "installer_username": "Standaard: niet wijzigen voor de overgrote meerderheid van de centrales.",
+          "enable_opening_sensors": "Speciale openingssensoren: deze optie voegt een extra, afzonderlijke sensor toe die aangeeft of elke opening open of gesloten is."
         }
       },
       "reauth_confirm": {
@@ -69,7 +70,7 @@
   "options": {
     "step": {
       "init": {
-        "description": "Kies andere optionele inschakelmodi naast ‘Afwezig inschakelen (zones A+B+C)’\n\nSpeciale openingssensoren: deze optie voegt een extra, afzonderlijke sensor toe die aangeeft of elke opening open of gesloten is.",
+        "description": "Kies andere optionele inschakelmodi naast ‘Afwezig inschakelen (zones A+B+C)’",
         "data": {
           "night_zones": "Nachtzone(s) inschakelen",
           "home_zones": "Thuiszone(s) inschakelen",
@@ -82,7 +83,8 @@
         },
         "data_description": {
           "installer_password": "Door het installateurswachtwoord in te voeren krijgt u toegang tot geavanceerde instellingen, zoals het instellen van de tijd en vooral het pauzeren van afzonderlijke elementen.",
-          "installer_username": "Standaard: niet wijzigen voor de overgrote meerderheid van de centrales."
+          "installer_username": "Standaard: niet wijzigen voor de overgrote meerderheid van de centrales.",
+          "enable_opening_sensors": "Speciale openingssensoren: deze optie voegt een extra, afzonderlijke sensor toe die aangeeft of elke opening open of gesloten is."
         }
       }
     },
