@@ -282,6 +282,8 @@ Die verschiedenen Scharfschaltungsmodi basieren auf den in der Somfy-Zentrale ko
 - **Anwesenheitsmodus** (optional): Zonen A, B, C, A+B, B+C oder A+C
 
 
+**Separate Öffnungssensoren** (standardmäßig aktiviert): Diese Option erstellt für jedes kompatible Öffnungselement einen eigenen Binary Sensor. Seine Entity-ID entspricht der des allgemeinen Sensors mit dem Suffix `_opening`. Er zeigt ausschließlich den physischen Zustand an: `on`, wenn das Element geöffnet ist, und `off`, wenn es geschlossen ist. Der allgemeine Sensor behält sein bisheriges Verhalten bei, insbesondere für Störungen und den Einbruchspeicher. Die Option kann bei der Ersteinrichtung oder später über das Zahnradmenü der Integration geändert werden. Sie verwendet bereits abgerufene Integrationsdaten und erzeugt keine zusätzlichen Abfragen an die Zentrale.
+
 **Scharf-/Unscharf-Code:** Wenn Sie einen Code angeben, bleibt er zum Unscharfschalten immer erforderlich. Mit der Option **Code zum Scharfschalten erforderlich** können Sie festlegen, ob er auch beim Scharfschalten eingegeben werden muss.
 
 **Aktualisierungsintervalle:** zwei Intervalle, jeweils von 0 Sekunden* bis 24 Stunden (86.400 Sekunden):
