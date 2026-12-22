@@ -12,11 +12,11 @@ on:
     - cron: "0 0 * * *"
 
 env:
-  DEFAULT_PYTHON: 3.11
+  DEFAULT_PYTHON: "3.13"
 
 jobs:
   pre-commit:
-    runs-on: "ubuntu-latest"
+    runs-on: ubuntu-latest
     name: Pre-commit
     steps:
       - name: Check out the repository
@@ -29,7 +29,7 @@ jobs:
 
       - name: Upgrade pip
         run: |
-          pip install --constraint=.github/workflows/constraints.txt pip
+          python -m pip install --upgrade pip
           pip --version
 
       - name: Install Python modules
@@ -41,44 +41,50 @@ jobs:
           pre-commit run --all-files --show-diff-on-failure --color=always
 
   hacs:
-    runs-on: "ubuntu-latest"
+    runs-on: ubuntu-latest
     name: HACS
     steps:
       - name: Check out the repository
-        uses: "actions/checkout@v7"
+        uses: actions/checkout@v7
 
       - name: HACS validation
-        uses: "hacs/action@22.5.0"
+        uses: hacs/action@22.5.0
         with:
-          category: "integration"
+          category: integration
+
   hassfest:
-    runs-on: "ubuntu-latest"
+    runs-on: ubuntu-latest
     name: Hassfest
     steps:
       - name: Check out the repository
-        uses: "actions/checkout@v7"
+        uses: actions/checkout@v7
 
       - name: Hassfest validation
-        uses: "home-assistant/actions/hassfest@master"
-  # tests:
-  #   runs-on: "ubuntu-latest"
-  #   name: Run tests
-  #   steps:
-  #     - name: Check out code from GitHub
-  #       uses: "actions/checkout@v7"
-  #     - name: Setup Python ${{ env.DEFAULT_PYTHON }}
-  #       uses: "actions/setup-python@v6"
-  #       with:
-  #         python-version: ${{ env.DEFAULT_PYTHON }}
-  #     - name: Install requirements
-  #       run: |
-  #         pip install --constraint=.github/workflows/constraints.txt pip
-  #         pip install -r requirements_test.txt
-  #     - name: Tests suite
-  #       run: |
-  #         pytest \
-  #           --timeout=9 \
-  #           --durations=10 \
-  #           -n auto \
-  #           -p no:sugar \
-  #           tests
+        uses: home-assistant/actions/hassfest@master
+
+  tests:
+    runs-on: ubuntu-latest
+    name: Run tests
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python ${{ env.DEFAULT_PYTHON }}
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.DEFAULT_PYTHON }}
+
+      - name: Upgrade pip
+        run: python -m pip install --upgrade pip
+
+      - name: Install test dependencies
+        run: pip install -r requirements_test.txt
+
+      - name: Run regression tests
+        run: |
+          pytest \
+            --timeout=9 \
+            --durations=10 \
+            -n auto \
+            -p no:sugar \
+            tests
