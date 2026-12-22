@@ -1,5 +1,5 @@
 # Home Assistant version used by the development container.
-homeassistant==2026.12.2
+homeassistant==2026.12.3
 
 # Runtime dependencies declared by custom_components/somfy_protexial/manifest.json.
 pyquery>=2.0.2,<2.1
