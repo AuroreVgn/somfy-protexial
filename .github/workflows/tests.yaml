@@ -60,6 +60,6 @@ jobs:
       - name: Upgrade pip
         run: python -m pip install --upgrade pip
       - name: Install test dependencies
-        run: pip install -r requirements_test.txt
+        run: python -m pip install -r requirements_test.txt
       - name: Run regression tests
-        run: pytest --timeout=9 --durations=10 -n auto -p no:sugar tests
+        run: python -m pytest --timeout=9 --durations=10 -n auto -p no:sugar tests
