@@ -348,6 +348,8 @@ class SomfyElementBinarySensor(CoordinatorEntity, BinarySensorEntity):
             " -"
         )
         self._attr_device_class = cfg.get("class")
+        if self._field == "door":
+            self._attr_entity_category = EntityCategory.DIAGNOSTIC
         self._icon = cfg.get("icon")
         self._element = element
 
